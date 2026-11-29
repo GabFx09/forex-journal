@@ -1,91 +1,124 @@
 {
-  "generated": "29 Nov 2026 07:01 WIB",
+  "generated": "29 Nov 2026 22:01 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
+      "pair": "USD/JPY",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.357,
+      "count": 13
+    },
+    {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.323,
-      "count": 10
+      "score": -0.357,
+      "count": 13
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.248,
-      "count": 9
-    },
-    {
-      "pair": "USD/JPY",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.248,
-      "count": 9
+      "score": -0.345,
+      "count": 12
     },
     {
       "pair": "EUR/USD",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.067,
-      "count": 4
+      "direction": "Netral →",
+      "score": -0.034,
+      "count": 5
     },
     {
       "pair": "GBP/USD",
+      "direction": "Netral →",
+      "score": 0.046,
+      "count": 4
+    },
+    {
+      "pair": "CAD/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.244,
-      "count": 3
+      "score": 0.574,
+      "count": 1
+    },
+    {
+      "pair": "NOK/USD",
+      "direction": "Tekanan Naik ▲",
+      "score": 0.574,
+      "count": 1
     },
     {
       "pair": "USD/RUB",
       "direction": "Tekanan Turun ▼",
-      "score": -1.0,
-      "count": 1
-    },
-    {
-      "pair": "CAD/JPY",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.832,
-      "count": 1
-    },
-    {
-      "pair": "NOK/SEK",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.832,
+      "score": -0.353,
       "count": 1
     }
   ],
   "items": [
     {
-      "source": "ForexLive",
-      "title": "EWZ Brazil naik 13% karena Lula menyerahkan kementerian keuangan kepada seorang bankir",
-      "url": "https://investinglive.com/stocks/brazil-s-ewz-up-13-as-lula-hands-the-finance-ministry-to-a-banker/",
-      "summary": "Markets are pricing a Brazil without a fiscal crisis The iShares MSCI Brazil ETF is up 13% in premarket trading after Lula named Bradesco chairman Luiz Carlos Trabuco Cappi as his finance minister for the term starting in January. After Lula's surprise win in October, USD/BRL rose above 6.00 and was",
-      "published": "27 Nov 2026 21:15 WIB",
+      "source": "Bloomberg Markets",
+      "title": "Raksasa Hiburan Menggandakan Skalanya",
+      "url": "https://www.bloomberg.com/news/videos/2026-11-29/entertainment-giants-double-down-on-scale-video",
+      "summary": "Caleb Silver, chief business editor at People Inc. and editor in chief of Investopedia, is on Bloomberg This Weekend to discuss Hollywood’s push toward bigger budgets, blockbuster franchises and live streaming, alongside renewed interest in independent films and human-made entertainment. Silver tell",
+      "published": "29 Nov 2026 19:57 WIB",
       "sentiment": "Bullish",
-      "score": 0.732,
+      "score": 0.83,
       "emoji": "🟢",
       "impact": "high"
     },
     {
-      "source": "Investing.com Forex",
-      "title": "Tawaran Argentina untuk menghentikan aktivitas minyak Inggris di dekat Falklands ditolak oleh pengadilan internasional",
-      "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
-      "summary": "",
-      "published": "29 Nov 2026 03:54 WIB",
-      "sentiment": "Bearish",
-      "score": -0.67,
-      "emoji": "🔴",
+      "source": "Bloomberg Markets",
+      "title": "OPEC+ Akan Jaga Kuota Tetap Tetap Dengan Pertarungan Audit yang Bergemuruh",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+      "summary": "OPEC+ has an agreement in principle to keep oil production quotas unchanged in the first quarter, according to two delegates, while the group continues to wrangle a long-term review that is testing its unity.",
+      "published": "29 Nov 2026 16:43 WIB",
+      "sentiment": "Bullish",
+      "score": 0.574,
+      "emoji": "🟢",
       "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Pemimpin Israel-Arab Mengindikasikan Dia Melihat Hamas sebagai Kelompok Teroris",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
-      "summary": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.",
-      "published": "29 Nov 2026 04:37 WIB",
-      "sentiment": "Bearish",
-      "score": -0.827,
-      "emoji": "🔴",
+      "title": "Militer Tiongkok Melakukan Patroli di Dekat Scarborough Shoal",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
+      "summary": "China’s People’s Liberation Army Southern Theater Command conducted naval and air readiness patrols in the waters and airspace around Scarborough Shoal on Nov. 29, according to a military statement Sunday.",
+      "published": "29 Nov 2026 16:32 WIB",
+      "sentiment": "Bullish",
+      "score": 0.25,
+      "emoji": "🟢",
       "impact": "low"
+    },
+    {
+      "source": "Google News Geopolitik",
+      "title": "Rial Iran mencapai rekor terendah mendekati 3 juta per dolar karena inflasi dan sanksi yang ketat - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+      "summary": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite Reuters",
+      "published": "29 Nov 2026 02:34 WIB",
+      "sentiment": "Bearish",
+      "score": -0.353,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC World",
+      "title": "Warga Spanyol memberikan suaranya dalam pemilihan umum dan PM Sanchez bersaing ketat",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
+      "published": "29 Nov 2026 15:04 WIB",
+      "sentiment": "Bearish",
+      "score": -0.511,
+      "emoji": "🔴",
+      "impact": "medium"
+    },
+    {
+      "source": "BBC World",
+      "title": "Swiss memberikan suara untuk melonggarkan aturan ketat ekspor senjata, berdasarkan hasil jajak pendapat",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "published": "29 Nov 2026 21:09 WIB",
+      "sentiment": "Bearish",
+      "score": -0.723,
+      "emoji": "🔴",
+      "impact": "high"
     },
     {
       "source": "BBC World",
@@ -111,98 +144,142 @@
     },
     {
       "source": "BBC World",
-      "title": "Zelensky mengkritik persahabatan Trump-Putin yang 'aneh' dalam wawancara BBC",
-      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "published": "28 Nov 2026 01:00 WIB",
-      "sentiment": "Bearish",
-      "score": -0.607,
-      "emoji": "🔴",
-      "impact": "high"
+      "title": "Mengapa pemilu Spanyol sangat penting",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "published": "29 Nov 2026 15:41 WIB",
+      "sentiment": "Bullish",
+      "score": 0.333,
+      "emoji": "🟢",
+      "impact": "medium"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "'Tidak ada hadiah yang sebanding dengan sebuah buku,' kata Ratu Camilla dalam surat terbuka kepada bangsanya",
-      "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
-      "published": "29 Nov 2026 05:03 WIB",
+      "source": "BBC Business",
+      "title": "Musim dingin yang keras di Eropa dapat mendorong harga energi 'bahkan lebih tinggi', kata bos badan tersebut memperingatkan",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "published": "29 Nov 2026 15:54 WIB",
       "sentiment": "Bullish",
-      "score": 0.476,
+      "score": 0.17,
       "emoji": "🟢",
       "impact": "high"
     },
     {
       "source": "BBC Top Stories",
-      "title": "Eksekutif Channel 4 membela film dokumenter Huw Edwards",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3z8y0nxdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The broadcaster defends its decision to interview the disgraced ex-BBC newsreader in an upcoming documentary.",
-      "published": "28 Nov 2026 21:42 WIB",
+      "title": "Huw Edwards mengatakan dia terkadang menyesal karena mengaku bersalah membuat gambar anak-anak yang tidak senonoh",
+      "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+      "published": "29 Nov 2026 18:00 WIB",
       "sentiment": "Bearish",
-      "score": -0.539,
+      "score": -0.958,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Banjir El Nino melanda Peru dan Ekuador, memaksa penyelamatan dan evakuasi",
-      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-      "published": "29 Nov 2026 05:52 WIB",
+      "source": "BBC Top Stories",
+      "title": "Reaksi terhadap anjing bantuan 'palsu'",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss",
+      "summary": "More people are using medical assistance dogs - but it's creating tensions",
+      "published": "29 Nov 2026 07:42 WIB",
       "sentiment": "Bearish",
-      "score": -0.637,
+      "score": -0.501,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Akankah Spanyol memilih sayap kanan untuk pertama kalinya dalam 50 tahun?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-      "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
-      "published": "29 Nov 2026 03:47 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
+      "title": "Eisenkot, Netanyahu mengadakan pembicaraan: Bisakah mereka menyetujui pemerintahan persatuan?",
+      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
+      "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
+      "published": "29 Nov 2026 20:26 WIB",
+      "sentiment": "Bullish",
+      "score": 0.361,
+      "emoji": "🟢",
       "impact": "medium"
     },
     {
       "source": "Al Jazeera",
-      "title": "Rusia dan Ukraina menyerang infrastruktur energi, dan serangan tersebut menewaskan 10 orang",
-      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-      "published": "29 Nov 2026 01:06 WIB",
+      "title": "Hilangnya Sudan: Pengungsian dan penahanan memecah-belah keluarga",
+      "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
+      "summary": "Thousands of Sudanese have gone missing in a war that has divided the country.",
+      "published": "29 Nov 2026 20:14 WIB",
+      "sentiment": "Bearish",
+      "score": -0.951,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Bosnia dan Herzegovina mengusir empat warga negara Iran karena dugaan spionase",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
+      "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
+      "published": "29 Nov 2026 19:50 WIB",
+      "sentiment": "Bearish",
+      "score": -0.542,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Apakah Iran menggunakan Starlink milik Musk dalam serangan terhadap pasukan AS?",
+      "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
+      "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
+      "published": "29 Nov 2026 19:05 WIB",
+      "sentiment": "Bearish",
+      "score": -0.858,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Rekonstruksi: Bagaimana Amerika menulis ulang akhir perbudakan",
+      "url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
+      "summary": "Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?",
+      "published": "29 Nov 2026 18:26 WIB",
+      "sentiment": "Bearish",
+      "score": -0.907,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Pahlawan penyerang Pantai Bondi menerima penghargaan keberanian tertinggi di Australia",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
+      "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.",
+      "published": "29 Nov 2026 17:38 WIB",
+      "sentiment": "Bullish",
+      "score": 0.764,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Pakistan mengirim pasukan ke Arab Saudi untuk meningkatkan pertahanan melawan Houthi",
+      "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
+      "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
+      "published": "29 Nov 2026 17:19 WIB",
+      "sentiment": "Bearish",
+      "score": -0.153,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "CNBC World",
+      "title": "Koalisi yang dipimpin Saudi menyerang sasaran-sasaran Houthi ketika kelompok yang didukung Iran berjanji untuk menyerang pelabuhan-pelabuhan utama",
+      "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
+      "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
+      "published": "29 Nov 2026 21:28 WIB",
       "sentiment": "Bearish",
       "score": -1.0,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Video menunjukkan dampak serangan udara mematikan di tempat pernikahan Myanmar",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-      "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-      "published": "28 Nov 2026 22:59 WIB",
-      "sentiment": "Bearish",
-      "score": -0.791,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
       "source": "CNBC World",
-      "title": "Perang Iran dapat menghancurkan ekspektasi surplus pasokan minyak dalam beberapa bulan mendatang",
-      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-      "published": "28 Nov 2026 21:34 WIB",
-      "sentiment": "Bearish",
-      "score": -0.832,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Terpilihnya Spanyol bisa mendekatkan Madrid ke Washington di bawah pemerintahan Trump",
+      "title": "Pemungutan suara sedang berlangsung dalam pemilu Spanyol yang dapat mendekatkan Madrid ke Washington yang dipimpin Trump",
       "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
       "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-      "published": "27 Nov 2026 20:00 WIB",
+      "published": "29 Nov 2026 16:49 WIB",
       "sentiment": "Netral",
       "score": 0.0,
       "emoji": "⚪",
@@ -216,28 +293,6 @@
       "published": "28 Nov 2026 20:46 WIB",
       "sentiment": "Bullish",
       "score": 0.545,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Perusahaan perangkat lunak Jerman SAP dilaporkan memangkas setidaknya 10.000 pekerjaan dalam upaya AI",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "summary": "SAP is reportedly considering cutting 10,000 jobs as it reshapes its software business around AI.",
-      "published": "27 Nov 2026 21:52 WIB",
-      "sentiment": "Bearish",
-      "score": -0.33,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Bahkan harga mainan pun sedang naik daun. Bagaimana masyarakat Amerika mengurangi rencana liburannya",
-      "url": "https://www.cnbc.com/2026/11/25/holiday-inflation-thanksgiving-travel-food-gifts.html",
-      "summary": "U.S. consumers face higher food, travel and gift costs in 2026 as inflation and Iran-war energy shocks pressure holiday budgets.",
-      "published": "28 Nov 2026 04:45 WIB",
-      "sentiment": "Bullish",
-      "score": 0.36,
       "emoji": "🟢",
       "impact": "high"
     }
