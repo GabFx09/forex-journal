@@ -1,55 +1,55 @@
 {
-  "generated": "28 Nov 2026 22:02 WIB",
+  "generated": "29 Nov 2026 07:01 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
-      "pair": "USD/JPY",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.456,
-      "count": 13
-    },
-    {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.456,
-      "count": 13
+      "score": -0.323,
+      "count": 10
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.488,
-      "count": 12
+      "score": -0.248,
+      "count": 9
+    },
+    {
+      "pair": "USD/JPY",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.248,
+      "count": 9
     },
     {
       "pair": "EUR/USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.282,
-      "count": 3
+      "direction": "Tekanan Turun ▼",
+      "score": -0.067,
+      "count": 4
     },
     {
       "pair": "GBP/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.282,
+      "score": 0.244,
       "count": 3
+    },
+    {
+      "pair": "USD/RUB",
+      "direction": "Tekanan Turun ▼",
+      "score": -1.0,
+      "count": 1
     },
     {
       "pair": "CAD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.341,
+      "score": -0.832,
       "count": 1
     },
     {
       "pair": "NOK/SEK",
       "direction": "Tekanan Turun ▼",
-      "score": -0.341,
-      "count": 1
-    },
-    {
-      "pair": "EUR",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.679,
+      "score": -0.832,
       "count": 1
     }
   ],
@@ -66,35 +66,35 @@
       "impact": "high"
     },
     {
-      "source": "ForexLive",
-      "title": "Minyak mentah melanjutkan pemulihannya seiring meredanya kekhawatiran pertumbuhan dan ketegangan AS-Iran memberikan dukungan",
-      "url": "https://investinglive.com/commodities/crude-oil-extends-the-rebound-as-growth-concerns-ease-and-us-iran-tensions-provide-support/",
-      "summary": "Crude oil has been rallying steadily since Wednesday as growth concerns reached a near-term peak. Keep in mind that growth fears could still push oil prices lower in the future, but we will likely need a bigger selloff in the stock market, an even more hawkish Fed or weak economic data to increase t",
-      "published": "27 Nov 2026 17:09 WIB",
-      "sentiment": "Bearish",
-      "score": -0.341,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Emas naik menuju tertinggi mingguan karena risiko Fed semakin dekat - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPamtYbENVdE5uTmk1WVkwWWFWMVNBb21aVjJJUVNfclgwOXJ6OVZyeGczSG9HUVFHVEJsMDVlTXlxUE00a05rck4yakMzS0lVWV9uLVpjeE42el9jbDJzcS1qUFdnX2FOd0pNX19hdTNrb0ZVVkhuNFBPSWptbU5uVzl2WFlrVV9SX1NETXRSbnN6OGYwLVFYa1hFUXBGaVhIeDVvNTdMbEVFNHJpQjVQVm56c05BYzVhSkk1eG1lWEtEakk?oc=5",
-      "summary": "Gold climbs toward weekly high as Fed risks loom FXStreet",
-      "published": "27 Nov 2026 15:46 WIB",
-      "sentiment": "Bearish",
-      "score": -0.619,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
       "source": "Investing.com Forex",
       "title": "Tawaran Argentina untuk menghentikan aktivitas minyak Inggris di dekat Falklands ditolak oleh pengadilan internasional",
       "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314",
       "summary": "",
-      "published": "28 Nov 2026 20:24 WIB",
+      "published": "29 Nov 2026 03:54 WIB",
       "sentiment": "Bearish",
       "score": -0.67,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Pemimpin Israel-Arab Mengindikasikan Dia Melihat Hamas sebagai Kelompok Teroris",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+      "summary": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.",
+      "published": "29 Nov 2026 04:37 WIB",
+      "sentiment": "Bearish",
+      "score": -0.827,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Puluhan orang tewas dalam serangan militer Myanmar di tempat pernikahan dan sekolah",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "published": "28 Nov 2026 23:53 WIB",
+      "sentiment": "Bearish",
+      "score": -0.932,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -121,15 +121,15 @@
       "impact": "high"
     },
     {
-      "source": "BBC World",
-      "title": "'Mustahil': Kaum muda Spanyol membutuhkan perumahan menjelang pemilu hari Minggu",
-      "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
-      "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
-      "published": "27 Nov 2026 13:09 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "medium"
+      "source": "BBC Top Stories",
+      "title": "'Tidak ada hadiah yang sebanding dengan sebuah buku,' kata Ratu Camilla dalam surat terbuka kepada bangsanya",
+      "url": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Queen shares an open letter warning that children are \"missing out on the joy and magic\" of reading.",
+      "published": "29 Nov 2026 05:03 WIB",
+      "sentiment": "Bullish",
+      "score": 0.476,
+      "emoji": "🟢",
+      "impact": "high"
     },
     {
       "source": "BBC Top Stories",
@@ -144,73 +144,62 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "Iran menunjuk pada peran perang Eropa setelah warga Italia tewas dalam serangan di Kuwait",
-      "url": "https://www.aljazeera.com/news/2026/11/28/iran-points-to-europes-war-role-after-italians-killed-in-kuwait-strike?traffic_source=rss",
-      "summary": "Italy and Kuwait say an Iranian drone was involved, but Tehran says the US and Israel may be looking to escalate war.",
-      "published": "28 Nov 2026 20:42 WIB",
+      "title": "Banjir El Nino melanda Peru dan Ekuador, memaksa penyelamatan dan evakuasi",
+      "url": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+      "published": "29 Nov 2026 05:52 WIB",
       "sentiment": "Bearish",
-      "score": -0.976,
+      "score": -0.637,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Putin meluncurkan kapal selam nuklir baru",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/putin-unveils-new-nuclear-submarine?traffic_source=rss",
-      "summary": "Russian President Vladimir Putin attended the commissioning of the nuclear-powered submarine in Russia.",
-      "published": "28 Nov 2026 20:32 WIB",
+      "title": "Akankah Spanyol memilih sayap kanan untuk pertama kalinya dalam 50 tahun?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+      "published": "29 Nov 2026 03:47 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "medium"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Rusia dan Ukraina menyerang infrastruktur energi, dan serangan tersebut menewaskan 10 orang",
+      "url": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+      "published": "29 Nov 2026 01:06 WIB",
       "sentiment": "Bearish",
-      "score": -0.08,
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Video menunjukkan dampak serangan udara mematikan di tempat pernikahan Myanmar",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+      "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+      "published": "28 Nov 2026 22:59 WIB",
+      "sentiment": "Bearish",
+      "score": -0.791,
       "emoji": "🔴",
       "impact": "low"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Badai sempurna di balik wabah Ebola paling mematikan di Kongo",
-      "url": "https://www.aljazeera.com/features/longform/2026/11/28/the-perfect-storm-behind-congos-deadliest-ebola-outbreak?traffic_source=rss",
-      "summary": "Patients and health workers pay a staggering cost as war and a failing health system collide with a deadly virus.",
-      "published": "28 Nov 2026 18:27 WIB",
+      "source": "CNBC World",
+      "title": "Perang Iran dapat menghancurkan ekspektasi surplus pasokan minyak dalam beberapa bulan mendatang",
+      "url": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
+      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
+      "published": "28 Nov 2026 21:34 WIB",
       "sentiment": "Bearish",
-      "score": -0.717,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Dua visi Spanyol bertabrakan ketika para pemilih mempertimbangkan rekam jejak PM Sanchez",
-      "url": "https://www.aljazeera.com/news/2026/11/28/two-visions-of-spain-collide-as-voters-weigh-sanchez-record?traffic_source=rss",
-      "summary": "Socialist PM Sanchez seeks re-election but polls suggest conservative PP and far-right Vox could reach majority.",
-      "published": "28 Nov 2026 17:36 WIB",
-      "sentiment": "Bullish",
-      "score": 0.115,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Saham-saham teknologi ini memungkinkan Anda bermain bertahan tanpa menyerah pada AI",
-      "url": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-      "summary": "Amphenol, CDW, Sensata Technologies and TE Connectivity stood out when an Evercore analyst did a stress test of the hardware-related stocks he covers.",
-      "published": "28 Nov 2026 19:30 WIB",
-      "sentiment": "Bearish",
-      "score": -0.315,
+      "score": -0.832,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "CNBC World",
-      "title": "AS menyangkal klaim Iran atas serangan kapal USS Abraham Lincoln dan korban jiwa di Hormuz",
-      "url": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-      "published": "28 Nov 2026 21:06 WIB",
-      "sentiment": "Bearish",
-      "score": -0.982,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Terpilihnya Spanyol bisa mendekatkan Madrid ke Washington yang dipimpin Trump",
+      "title": "Terpilihnya Spanyol bisa mendekatkan Madrid ke Washington di bawah pemerintahan Trump",
       "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
       "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
       "published": "27 Nov 2026 20:00 WIB",
@@ -228,17 +217,6 @@
       "sentiment": "Bullish",
       "score": 0.545,
       "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Dua warga Italia tewas dalam serangan drone Kuwait; Trump mengatakan perang Iran berakhir 'kapan pun saya menginginkannya'",
-      "url": "https://www.cnbc.com/2026/11/27/us-iran-war-trump-hormuz-italian-killed-trump.html",
-      "summary": "Iran's foreign minister Abbas Araghchi said \"The incident is suspicious and looks like a precooked recipe for war.\"",
-      "published": "27 Nov 2026 10:30 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
-      "emoji": "🔴",
       "impact": "high"
     },
     {
@@ -262,17 +240,6 @@
       "score": 0.36,
       "emoji": "🟢",
       "impact": "high"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "‘Siap menghadapi badai apa pun’: Menteri UEA optimis terhadap perekonomian karena IMF menaikkan perkiraannya",
-      "url": "https://www.cnbc.com/2026/11/25/uae-iran-war-economy-oil.html",
-      "summary": "The UAE is optimistic about achieving 7%-8% economic growth next year, banking on a \"different\" economic model.",
-      "published": "27 Nov 2026 15:47 WIB",
-      "sentiment": "Bullish",
-      "score": 0.679,
-      "emoji": "🟢",
-      "impact": "low"
     }
   ]
 }
