@@ -1,5 +1,5 @@
 {
-  "generated": "29 Nov 2026 22:01 WIB",
+  "generated": "30 Nov 2026 07:01 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
@@ -7,32 +7,32 @@
     {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.357,
-      "count": 13
+      "score": -0.203,
+      "count": 12
     },
     {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.357,
-      "count": 13
+      "score": -0.271,
+      "count": 11
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.345,
-      "count": 12
+      "score": -0.248,
+      "count": 10
     },
     {
       "pair": "EUR/USD",
-      "direction": "Netral →",
-      "score": -0.034,
-      "count": 5
+      "direction": "Tekanan Naik ▲",
+      "score": 0.122,
+      "count": 7
     },
     {
       "pair": "GBP/USD",
-      "direction": "Netral →",
-      "score": 0.046,
-      "count": 4
+      "direction": "Tekanan Turun ▼",
+      "score": -0.055,
+      "count": 5
     },
     {
       "pair": "CAD/USD",
@@ -48,12 +48,45 @@
     },
     {
       "pair": "USD/RUB",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.353,
+      "direction": "Tekanan Naik ▲",
+      "score": 0.591,
       "count": 1
     }
   ],
   "items": [
+    {
+      "source": "Bloomberg Markets",
+      "title": "Berita dan Analisis Pasar Minyak Terkini untuk 30 November",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+      "summary": "Oil headed for its first monthly decline since June as supply from the Middle East recovers to near pre-Iran war levels, raising the possibility of a glut later this year.",
+      "published": "30 Nov 2026 06:08 WIB",
+      "sentiment": "Bearish",
+      "score": -0.759,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "BlackRock Jepang Optimis terhadap JGB karena Pembeli Global Mengincar Hasil Tinggi",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
+      "summary": "BlackRock Inc.’s Japan team sees higher Japanese government bond yields drawing greater global investor interest in one of the world’s largest sovereign debt markets.",
+      "published": "30 Nov 2026 04:00 WIB",
+      "sentiment": "Bullish",
+      "score": 0.539,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Wall Street Brasil Bersenang-senang dalam Mendapatkan Bankirnya di Dalam",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-29/brazil-s-wall-street-revels-in-getting-its-banker-on-the-inside",
+      "summary": "After weeks of brushing aside warnings — from investors, economists and even some of his closest advisers — as Brazil’s financial markets cratered, President Luiz Inacio Lula da Silva couldn’t afford to stand by any longer.",
+      "published": "30 Nov 2026 03:00 WIB",
+      "sentiment": "Bearish",
+      "score": -0.376,
+      "emoji": "🔴",
+      "impact": "high"
+    },
     {
       "source": "Bloomberg Markets",
       "title": "Raksasa Hiburan Menggandakan Skalanya",
@@ -77,48 +110,37 @@
       "impact": "low"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Militer Tiongkok Melakukan Patroli di Dekat Scarborough Shoal",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-29/china-s-military-conducts-patrols-near-scarborough-shoal",
-      "summary": "China’s People’s Liberation Army Southern Theater Command conducted naval and air readiness patrols in the waters and airspace around Scarborough Shoal on Nov. 29, according to a military statement Sunday.",
-      "published": "29 Nov 2026 16:32 WIB",
-      "sentiment": "Bullish",
-      "score": 0.25,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
       "source": "Google News Geopolitik",
-      "title": "Rial Iran mencapai rekor terendah mendekati 3 juta per dolar karena inflasi dan sanksi yang ketat - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-      "summary": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite Reuters",
-      "published": "29 Nov 2026 02:34 WIB",
-      "sentiment": "Bearish",
-      "score": -0.353,
-      "emoji": "🔴",
+      "title": "Rial Iran mencapai rekor terendah mendekati 3 juta per dolar karena sanksi yang ketat - Free Malaysia Today",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTZOYzdiSXYyeTZKSmRTVmU1NFV1UW52Tlg3TERSZ1RQOWZRTklNLWlPdzk3RFNzT1JaQUFiT1FvclVyRjNjWHhWanhpVE1yV1BpTzRnTlZsMXVfcnZsbGUwU084ZEE5RGo1bjRTTHd5RVFyS1Z6ZzBXMmRZc2FnX3J4RVNtX0g0bVVlYkw1VlRrVGVvUk5tYkowSEFDWU5ubE1RSU5CY3FRTkZLdDQySkpmNDlGbDJRaWxPN19qWGNaREV3RTUtaUI5T3d2SG50?oc=5",
+      "summary": "Iranian rial hits record low near 3 million per dollar as sanctions bite Free Malaysia Today",
+      "published": "29 Nov 2026 06:42 WIB",
+      "sentiment": "Bullish",
+      "score": 0.591,
+      "emoji": "🟢",
       "impact": "high"
     },
     {
       "source": "BBC World",
-      "title": "Warga Spanyol memberikan suaranya dalam pemilihan umum dan PM Sanchez bersaing ketat",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg29m9393do?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister called a snap election after MPs rejected planned changes to the country's housing laws.",
-      "published": "29 Nov 2026 15:04 WIB",
-      "sentiment": "Bearish",
-      "score": -0.511,
-      "emoji": "🔴",
-      "impact": "medium"
-    },
-    {
-      "source": "BBC World",
-      "title": "Swiss memberikan suara untuk melonggarkan aturan ketat ekspor senjata, berdasarkan hasil jajak pendapat",
+      "title": "Swiss memilih untuk melonggarkan aturan ketat ekspor senjata",
       "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
-      "summary": "The move would allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
+      "summary": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
       "published": "29 Nov 2026 21:09 WIB",
       "sentiment": "Bearish",
       "score": -0.723,
       "emoji": "🔴",
       "impact": "high"
+    },
+    {
+      "source": "BBC World",
+      "title": "Houthi mengatakan mereka menargetkan fasilitas gas Saudi dan pelabuhan Jeddah",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "published": "30 Nov 2026 04:25 WIB",
+      "sentiment": "Bearish",
+      "score": -0.557,
+      "emoji": "🔴",
+      "impact": "low"
     },
     {
       "source": "BBC World",
@@ -133,20 +155,9 @@
     },
     {
       "source": "BBC World",
-      "title": "Dua staf tewas dalam serangan Israel di klinik medis Gaza, kata MSF",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-      "published": "28 Nov 2026 17:34 WIB",
-      "sentiment": "Bearish",
-      "score": -0.926,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
       "title": "Mengapa pemilu Spanyol sangat penting",
       "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
       "published": "29 Nov 2026 15:41 WIB",
       "sentiment": "Bullish",
       "score": 0.333,
@@ -166,13 +177,24 @@
     },
     {
       "source": "BBC Top Stories",
-      "title": "Huw Edwards mengatakan dia terkadang menyesal karena mengaku bersalah membuat gambar anak-anak yang tidak senonoh",
-      "url": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
-      "published": "29 Nov 2026 18:00 WIB",
+      "title": "DWP mengerahkan staf tambahan dengan layanan yang masih offline setelah serangan dunia maya",
+      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+      "published": "30 Nov 2026 05:13 WIB",
       "sentiment": "Bearish",
-      "score": -0.958,
+      "score": -0.852,
       "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Film dokumenter Huw Edwards tidak banyak membantu dia - dan meninggalkan pertanyaan untuk Channel 4",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+      "published": "30 Nov 2026 03:01 WIB",
+      "sentiment": "Bullish",
+      "score": 0.341,
+      "emoji": "🟢",
       "impact": "high"
     },
     {
@@ -188,101 +210,90 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "Eisenkot, Netanyahu mengadakan pembicaraan: Bisakah mereka menyetujui pemerintahan persatuan?",
-      "url": "https://www.aljazeera.com/news/2026/11/29/eisenkot-netanyahu-hold-talks-can-they-agree-on-a-unity-government?traffic_source=rss",
-      "summary": "The talks come a month after October 27 elections left neither political bloc with majority to form government.",
-      "published": "29 Nov 2026 20:26 WIB",
-      "sentiment": "Bullish",
-      "score": 0.361,
-      "emoji": "🟢",
+      "title": "Trump memuji kekalahan PM Spanyol Sanchez dalam pemilu sebagai ‘berita bagus’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+      "summary": "US President Donald Trump has welcomed the election loss for Spanish Prime Minister Pedro Sanchez.",
+      "published": "30 Nov 2026 05:59 WIB",
+      "sentiment": "Bearish",
+      "score": -0.52,
+      "emoji": "🔴",
       "impact": "medium"
     },
     {
       "source": "Al Jazeera",
-      "title": "Hilangnya Sudan: Pengungsian dan penahanan memecah-belah keluarga",
-      "url": "https://www.aljazeera.com/features/2026/11/29/sudans-disappeared-displacement-and-detainment-tears-families-apart?traffic_source=rss",
-      "summary": "Thousands of Sudanese have gone missing in a war that has divided the country.",
-      "published": "29 Nov 2026 20:14 WIB",
+      "title": "Bukele mengancam anggota geng Haiti jika mereka tidak menyerah",
+      "url": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+      "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
+      "published": "30 Nov 2026 05:18 WIB",
       "sentiment": "Bearish",
-      "score": -0.951,
+      "score": -0.94,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Bosnia dan Herzegovina mengusir empat warga negara Iran karena dugaan spionase",
-      "url": "https://www.aljazeera.com/news/2026/11/29/bosnia-and-herzegovina-expels-four-iran-nationals-over-suspected-espionage?traffic_source=rss",
-      "summary": "Three of the four Iranians hold diplomatic status at the Iranian embassy in Sarajevo.",
-      "published": "29 Nov 2026 19:50 WIB",
+      "title": "Apakah AIPAC kehilangan kekuasaan di AS?",
+      "url": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+      "summary": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
+      "published": "30 Nov 2026 03:00 WIB",
       "sentiment": "Bearish",
-      "score": -0.542,
+      "score": -0.382,
       "emoji": "🔴",
-      "impact": "low"
+      "impact": "medium"
     },
     {
       "source": "Al Jazeera",
-      "title": "Apakah Iran menggunakan Starlink milik Musk dalam serangan terhadap pasukan AS?",
-      "url": "https://www.aljazeera.com/news/2026/11/29/did-iran-use-musks-starlink-in-attacks-against-us-forces?traffic_source=rss",
-      "summary": "The Washington Post reports Iran used the Starlink satellite internet service in the early days of the war.",
-      "published": "29 Nov 2026 19:05 WIB",
+      "title": "Mantan kolonel ditangkap karena dugaan kekejaman selama perang saudara di Guatemala",
+      "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss",
+      "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+      "published": "30 Nov 2026 02:34 WIB",
       "sentiment": "Bearish",
-      "score": -0.858,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Rekonstruksi: Bagaimana Amerika menulis ulang akhir perbudakan",
-      "url": "https://www.aljazeera.com/video/deja-vu-2/2026/11/29/reconstruction-how-america-rewrote-the-end-of-slavery?traffic_source=rss",
-      "summary": "Deja Vu revisits the aftermath of the Civil War with Nikole Hannah-Jones: How was freedom stolen from Black Americans?",
-      "published": "29 Nov 2026 18:26 WIB",
-      "sentiment": "Bearish",
-      "score": -0.907,
+      "score": -0.887,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Pahlawan penyerang Pantai Bondi menerima penghargaan keberanian tertinggi di Australia",
-      "url": "https://www.aljazeera.com/news/2026/11/29/bondi-beach-attack-hero-receives-australias-highest-bravery-award?traffic_source=rss",
-      "summary": "Governor-General Sam Mostyn says Ahmed al-Ahmed awarded Cross of Valour for displaying 'the most conspicuous courage'.",
-      "published": "29 Nov 2026 17:38 WIB",
+      "title": "Perang kata-kata: perdebatan ‘terorisme Yahudi’ di Israel",
+      "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss",
+      "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+      "published": "30 Nov 2026 02:30 WIB",
+      "sentiment": "Bearish",
+      "score": -0.92,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Koalisi pimpinan Arab Saudi mendesak Houthi untuk kembali melakukan perundingan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss",
+      "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+      "published": "30 Nov 2026 02:14 WIB",
+      "sentiment": "Bearish",
+      "score": -0.679,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Pembaruan pemilu Spanyol: Partai Rakyat menang karena Pedro Sanchez mengakuinya",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race?traffic_source=rss",
+      "summary": "Millions cast ballots in a snap general election called by Prime Minister Pedro Sanchez.",
+      "published": "30 Nov 2026 01:27 WIB",
       "sentiment": "Bullish",
-      "score": 0.764,
+      "score": 0.751,
       "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Pakistan mengirim pasukan ke Arab Saudi untuk meningkatkan pertahanan melawan Houthi",
-      "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss",
-      "summary": "Announcement comes as Houthi media report Saudi attack on Yemen's Ras Isa port.",
-      "published": "29 Nov 2026 17:19 WIB",
-      "sentiment": "Bearish",
-      "score": -0.153,
-      "emoji": "🔴",
-      "impact": "low"
+      "impact": "medium"
     },
     {
       "source": "CNBC World",
-      "title": "Koalisi yang dipimpin Saudi menyerang sasaran-sasaran Houthi ketika kelompok yang didukung Iran berjanji untuk menyerang pelabuhan-pelabuhan utama",
-      "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html",
-      "summary": "The latest attacks and hostile rhetoric signaled that the war initiated by the U.S. and Israel in February continues to smolder across the Middle East.",
-      "published": "29 Nov 2026 21:28 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Pemungutan suara sedang berlangsung dalam pemilu Spanyol yang dapat mendekatkan Madrid ke Washington yang dipimpin Trump",
+      "title": "Sanchez dari Spanyol mengakui kekalahan dalam pemilu yang dapat mendekatkan Madrid ke Washington yang dipimpin Trump",
       "url": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
-      "summary": "Spanish voters head to the polls on Sunday for a snap election that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
-      "published": "29 Nov 2026 16:49 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
+      "summary": "Polls closed on Sunday for a snap election in Spain that could bring socialist Prime Minister Pedro Sánchez's eight years in power to an end.",
+      "published": "30 Nov 2026 05:26 WIB",
+      "sentiment": "Bearish",
+      "score": -0.459,
+      "emoji": "🔴",
       "impact": "medium"
     },
     {
