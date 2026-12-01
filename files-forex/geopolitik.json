@@ -1,62 +1,95 @@
 {
-  "generated": "30 Nov 2026 22:02 WIB",
+  "generated": "01 Dec 2026 07:02 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
-      "pair": "XAU/USD",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.112,
-      "count": 16
-    },
-    {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.077,
-      "count": 15
+      "score": -0.418,
+      "count": 18
+    },
+    {
+      "pair": "XAU/USD",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.418,
+      "count": 18
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.083,
-      "count": 14
+      "score": -0.494,
+      "count": 13
     },
     {
       "pair": "EUR/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.118,
-      "count": 8
+      "score": 0.16,
+      "count": 12
     },
     {
       "pair": "GBP/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.077,
-      "count": 5
+      "score": 0.312,
+      "count": 6
     },
     {
       "pair": "CAD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.345,
-      "count": 4
+      "score": -0.434,
+      "count": 2
     },
     {
       "pair": "NOK/SEK",
       "direction": "Tekanan Turun ▼",
-      "score": -0.345,
-      "count": 4
+      "score": -0.434,
+      "count": 2
     },
     {
-      "pair": "CAD/USD",
+      "pair": "AUD/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.212,
+      "score": 0.577,
       "count": 2
     }
   ],
   "items": [
     {
       "source": "ForexLive",
-      "title": "Investing Penutupan sesi Eropa secara live: Dolar menguat seiring pasar menantikan penutupan bulan November",
+      "title": "Minyak mentah WTI menetap di $82,40. Penjual bersandar pada MA 100-bar pada grafik 4 jam",
+      "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-82-40-sellers-lean-against-the-100-bar-ma-on-the-4-hour-chart/",
+      "summary": "WTI crude oil futures settled at $82.40 a barrel, down $0.68 or 0.82%. Crude gave up its earlier gains and ended November with its first monthly decline since June. The price is down nearly 20% on the month. The June decline was 20.2%. In October, crude oil rose 13.96%. Gulf exports pick up despite ",
+      "published": "01 Dec 2026 03:01 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Trump dan Netanyahu telah berbicara tentang Iran",
+      "url": "https://investinglive.com/news/trump-and-netanyahu-have-been-talking-about-iran/",
+      "summary": "I don't trust any reporting about the Iran war anymore, as virtually every source has proven themselves to be wrong or some kind of mouthpiece for an agenda. That said, the Iran war has grinded to a stalemate that I don't think anyone wants. Iran is firing on ships and today, the US evidently struck",
+      "published": "01 Dec 2026 01:35 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Saham-saham Eropa sebagian besar ditutup lebih rendah seiring meredanya inflasi Jerman dan euro terus melemah",
+      "url": "https://investinglive.com/stocks/european-stocks-close-mostly-lower-as-german-inflation-cools-and-the-euro-extends-losses/",
+      "summary": "As London and European traders head home on the final trading day of November, the major indices are mixed. Germany’s DAX led the declines, while France’s CAC 40 and the UK’s FTSE 100 slipped. Spain’s IBEX 35 had been up as much as 1% after Sunday’s election, but most of that gain was gone by the cl",
+      "published": "01 Dec 2026 00:52 WIB",
+      "sentiment": "Bullish",
+      "score": 0.505,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Investing Penutupan sesi Eropa secara live: Dolar menguat seiring pasar mengincar penutupan bulan November",
       "url": "https://investinglive.com/news/investinglive-european-session-wrap-dollar-stands-firm-as-markets-eye-the-november-close/",
       "summary": "Headlines: US futures push higher but dip buyers still have a point to prove Gold's rebound pauses as traders shift focus to key US data and the FOMC decision Gold chart of the day: Buyers find their feet but $3,700 stands in the way Crude oil remains supported by Middle East tensions as growth conc",
       "published": "30 Nov 2026 19:46 WIB",
@@ -67,7 +100,7 @@
     },
     {
       "source": "ForexLive",
-      "title": "Rupee India mendekati support utama ketika negosiasi perdagangan AS-India dilanjutkan dan harga minyak berkonsolidasi",
+      "title": "Rupee India berada di dekat titik support utama ketika negosiasi perdagangan AS-India dilanjutkan dan harga minyak berkonsolidasi",
       "url": "https://investinglive.com/forex/indian-rupee-holds-near-key-support-as-us-india-trade-negotiations-resume-oil-prices-consolidate/",
       "summary": "The USD/INR pair is now consolidating near the key 92.50 support zone as crude oil has also been struggling amid growth concerns. India is heavily dependent on imported crude, so higher oil prices require Indian importers to buy more dollars to pay for energy, increasing demand for USD and worsening",
       "published": "30 Nov 2026 18:57 WIB",
@@ -75,50 +108,6 @@
       "score": -0.74,
       "emoji": "🔴",
       "impact": "low"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Grafik FX hari ini: USD/JPY kembali mendekati 160, tapi apa risikonya?",
-      "url": "https://investinglive.com/technical-analysis/fx-chart-of-the-day-usd-jpy-knocks-on-the-door-of-160-again-but-at-what-risk/",
-      "summary": "Well, the dollar doesn't seem to have received the memo about the improving risk mood. The greenback continues to hold its own today, pushing slight gains against the rest of the major currencies as we start to draw the curtains on November trading. That sees USD/JPY start to inch closer back toward",
-      "published": "30 Nov 2026 18:17 WIB",
-      "sentiment": "Bullish",
-      "score": 0.685,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Minyak mentah masih didukung oleh ketegangan di Timur Tengah seiring dengan meredanya kekhawatiran terhadap pertumbuhan. Apa selanjutnya?",
-      "url": "https://investinglive.com/commodities/crude-oil-remains-supported-by-middle-east-tensions-as-growth-concerns-ease-what-s-next/",
-      "summary": "Crude oil has rebounded recently as growth concerns reached a near-term peak. Keep in mind that growth fears could still push oil prices lower in the future, but we will likely need a bigger selloff in the stock market, an even more hawkish Fed or weak economic data to increase the bearish momentum.",
-      "published": "30 Nov 2026 17:22 WIB",
-      "sentiment": "Bearish",
-      "score": -0.665,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Penawaran perdagangan Cyber ​​Monday 2026: TradingView, Bookmap, Finviz, dan perusahaan prop",
-      "url": "https://investinglive.com/news/cyber-monday-trading-deals-2026-tradingview-bookmap-finviz-and-prop-firms/",
-      "summary": "Black Friday may officially be behind us, but Cyber Monday 2026 still offers some substantial discounts on trading platforms, stock research services, backtesting software, trading journals and prop-firm evaluations. Some of these deals are genuinely attractive. Others deserve a closer look at the r",
-      "published": "30 Nov 2026 16:40 WIB",
-      "sentiment": "Bullish",
-      "score": 0.872,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Apa acara utama hari ini?",
-      "url": "https://investinglive.com/news/what-are-the-main-events-for-today-96/",
-      "summary": "EUROPEAN SESSION In the European session, the main highlight is the German inflation data which is expected to ease due to the significant selloff in energy prices during November. The data won't change anything for the ECB, though, as the central bank will still deliver a 25 bps rate hike in Decemb",
-      "published": "30 Nov 2026 14:31 WIB",
-      "sentiment": "Bullish",
-      "score": 0.778,
-      "emoji": "🟢",
-      "impact": "high"
     },
     {
       "source": "FXStreet",
@@ -132,46 +121,46 @@
       "impact": "high"
     },
     {
+      "source": "Investing.com Forex",
+      "title": "Pekerja di wilayah Bombardier Montreal akan memberikan suara pada hari Kamis mengenai tawaran perusahaan baru",
+      "url": "https://www.investing.com/news/stock-market-news/bombardier-montrealarea-workers-to-vote-thursday-on-new-company-offer-5057066",
+      "summary": "",
+      "published": "01 Dec 2026 05:54 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "low"
+    },
+    {
       "source": "Bloomberg Markets",
-      "title": "Penurunan Gas Alam AS karena Prakiraan Hangat di Midwest, Timur Laut",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/us-natural-gas-drop-on-warmer-forecasts-in-midwest-northeast",
-      "summary": "US natural gas futures fell as outlooks showed warmer weather in the coming weeks. Milder temperatures during the winter heating season lower demand for the furnace and power-plant fuel as consumers dial back their heating needs.",
-      "published": "30 Nov 2026 21:41 WIB",
+      "title": "Nutrien Targetkan Peningkatan Produksi Pupuk Kalium sebesar 9% pada tahun 2029",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/nutrien-targets-9-boost-in-potash-fertilizer-output-by-2029",
+      "summary": "Fertilizer producer Nutrien Ltd. is looking to increase sales volumes by two million metric tons by 2029, marking the latest major North American player to boost output as geopolitical conflicts threaten global trade flows.",
+      "published": "30 Nov 2026 23:30 WIB",
       "sentiment": "Bullish",
-      "score": 0.477,
+      "score": 0.281,
       "emoji": "🟢",
-      "impact": "high"
+      "impact": "medium"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Zelenskyy Bertemu dengan Panglima Komando Eropa AS untuk Mencari Jaminan Keamanan",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/top-us-general-in-europe-visits-kyiv-to-talk-security-guarantees-with-zelenskyy",
+      "summary": "The top US general in Europe visited Volodymyr Zelenskyy in Kyiv on Monday to discuss security guarantees, the Ukrainian president said, as the Trump administration attempts to negotiate an end to the conflict with Russia.",
+      "published": "01 Dec 2026 04:23 WIB",
+      "sentiment": "Bullish",
+      "score": 0.611,
+      "emoji": "🟢",
+      "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
       "title": "Berita dan Analisis Pasar Minyak Terkini untuk 30 November",
       "url": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
-      "summary": "Oil headed for its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut despite ongoing tanker attacks.",
+      "summary": "Oil posted its first monthly drop since June as a continued recovery in Middle East exports raised the possibility of a global supply glut despite ongoing tanker attacks.",
       "published": "30 Nov 2026 06:08 WIB",
       "sentiment": "Bullish",
       "score": 0.079,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Kelangsungan Hidup OPEC Menghadapi Dua Ujian Setelah Kesepakatan yang Gagal",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-11-30/opec-s-survival-faces-two-tests-after-fumbled-deal",
-      "summary": "Iraq’s ambitions and a looming oil glut will challenge whether the fractured alliance can hold together.",
-      "published": "30 Nov 2026 20:02 WIB",
-      "sentiment": "Bearish",
-      "score": -0.052,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Google News Forex",
-      "title": "Rupee India menunggu keputusan suku bunga RBI karena harga minyak dan arus asing tetap menjadi fokus - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTHhBeFdkSUpDWGRiQkdxLU5CNnQzSzFwRnh1R09aTng2b25GeVJkVzJ0U2tyZ0tfRERwS0FhbndTRV9ZWTFjbVNnN1hUN2M3VmJrVDZJbmZLNUpuRm5fQmtzLWFXX2VsSjFQLXVnSzJWU08ySjQ3Q1lSeVd4NUFxYTZnZk9LTDMyLXZBZlBxWjRjSWstdWxFQzlZWVRyWFJNRGRYMUxxOFY4VTB3b0ZFdmVHeXlYb1V2?oc=5",
-      "summary": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus Reuters",
-      "published": "30 Nov 2026 10:30 WIB",
-      "sentiment": "Bullish",
-      "score": 0.153,
       "emoji": "🟢",
       "impact": "low"
     },
@@ -198,25 +187,25 @@
       "impact": "medium"
     },
     {
-      "source": "Google News Geopolitik",
-      "title": "Saksikan Bagaimana Hasil Pemilu Spanyol Berdampak pada Perekonomian dan Pasar - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWDNCWjh2SUlCNEZPbG9Pb0J4cTZyWXZRQXQ1SjVEYnVyaVNzVDFFczNoakZIVG52VElZUFcxY2VuN2NqY3JqNEZvZWFwLXZmR0loVE5WTllzaEVMa3NmV3V5a3J3eXY3Y1g4RzFpTGVGMnZnNGlwbEF0SkxuUEIxa19RbTNmZUZSM3IzelZsWnQ2STBhZmhmYk9zTWJDVl9EX2tpYmFteXplSHVqc2VZ?oc=5",
-      "summary": "Watch How Spain's Election Result Impacts the Economy, Markets Bloomberg.com",
-      "published": "30 Nov 2026 07:00 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
+      "source": "BBC World",
+      "title": "Apa arti pemilu Spanyol bagi Eropa",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "published": "01 Dec 2026 02:23 WIB",
+      "sentiment": "Bullish",
+      "score": 0.612,
+      "emoji": "🟢",
       "impact": "medium"
     },
     {
-      "source": "Google News Geopolitik",
-      "title": "Kebuntuan pemilu Selandia Baru sepertinya tidak akan menghambat perekonomian - Interest.co.nz",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUmtkdFUtZ1ZtUFpkeVRFYXJlS3NhVUR6ZGMxZ1BFeUhJdmUzSklXdUlCcnRONVpBTDI3bFRfZWU3ZzJvWGh6U2JHVjhrNVNoUnF6enEtYmRfbGRwdURsbmNCZkMzUW91SGdSSEY1TkJjSjl6RTR0a3RrWkxsUHVQRXNQZ2FvRS11eW1KRTdVcjNnUEo0NE9oTmpoWFlNd2xEZmRzS2xQaldMRWFsejhVYk5nM05VcExSdHc?oc=5",
-      "summary": "NZ election stalemate unlikely to hinder the economy Interest.co.nz",
-      "published": "30 Nov 2026 02:00 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
+      "source": "BBC World",
+      "title": "Pengadilan menolak banding Sarkozy dalam kasus pendanaan kampanye Libya",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3vxqnk3p4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former French president was convicted of attempting to secure money from Libya for an election campaign.",
+      "published": "30 Nov 2026 22:42 WIB",
+      "sentiment": "Bearish",
+      "score": -0.202,
+      "emoji": "🔴",
       "impact": "medium"
     },
     {
@@ -242,26 +231,15 @@
       "impact": "low"
     },
     {
-      "source": "BBC World",
-      "title": "Gempa bumi dahsyat di Alaska memicu peringatan singkat akan adanya tsunami",
-      "url": "https://www.bbc.co.uk/news/articles/cq39g7dxl293o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Bering Sea quake triggered a warning for the Aleutian Islands chain, where several thousand people live.",
-      "published": "30 Nov 2026 16:52 WIB",
+      "source": "BBC Business",
+      "title": "Penerbangan dilanjutkan di Bandara Edinburgh setelah insiden pesawat EasyJet yang 'menakutkan'",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+      "summary": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+      "published": "01 Dec 2026 01:40 WIB",
       "sentiment": "Bearish",
-      "score": -0.33,
+      "score": -0.729,
       "emoji": "🔴",
       "impact": "high"
-    },
-    {
-      "source": "BBC World",
-      "title": "Mengapa pemilu Spanyol sangat penting",
-      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
-      "summary": "Millions of Spaniards have voted in an election that could see the far-right return to power.",
-      "published": "29 Nov 2026 15:41 WIB",
-      "sentiment": "Bullish",
-      "score": 0.333,
-      "emoji": "🟢",
-      "impact": "medium"
     },
     {
       "source": "BBC Business",
@@ -275,14 +253,58 @@
       "impact": "low"
     },
     {
-      "source": "BBC Business",
-      "title": "Musim dingin yang keras di Eropa dapat mendorong harga energi 'bahkan lebih tinggi', kata bos badan tersebut memperingatkan",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-      "published": "29 Nov 2026 15:54 WIB",
+      "source": "BBC Top Stories",
+      "title": "Burnham memperingatkan AI akan mencapai 'titik kritis' saat ia menyerukan upaya perlindungan baru",
+      "url": "https://www.bbc.co.uk/news/articles/cmx28pdqp3r3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The prime minister's remarks came as he said AI tools were likely used to carry out a cyber attack on the DWP.",
+      "published": "01 Dec 2026 03:50 WIB",
+      "sentiment": "Bearish",
+      "score": -0.237,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Hakim AS menghentikan rencana eksekusi penyerang Fort Hood",
+      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan has admitted to the 2009 attack, during which he fatally shot 13 unarmed soldiers and injured dozens of others.",
+      "published": "01 Dec 2026 06:14 WIB",
+      "sentiment": "Bearish",
+      "score": -0.943,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Fashion Awards 2026: Bintang di karpet merah dalam gambar",
+      "url": "https://www.bbc.co.uk/news/articles/cmze7604xre3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Some of the best looks from the 2026 Fashion Awards in London's Royal Albert Hall.",
+      "published": "01 Dec 2026 04:47 WIB",
       "sentiment": "Bullish",
-      "score": 0.17,
+      "score": 0.801,
       "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Siapa Partai Rakyat Spanyol dan apa yang mereka perjuangkan?",
+      "url": "https://www.bbc.co.uk/news/videos/c3ewv48g2lj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Spain's conservative People's Party (PP) leader Alberto Núñez Feijóo has won snap elections, opening the door to the far-right taking a share of power for the first time in more than half a century.",
+      "published": "01 Dec 2026 00:08 WIB",
+      "sentiment": "Bullish",
+      "score": 0.883,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Saya menyelamatkan cucu saya dari kematian di unit bersalin yang dilanda skandal, kata bidan",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.",
+      "published": "30 Nov 2026 13:02 WIB",
+      "sentiment": "Bearish",
+      "score": -0.338,
+      "emoji": "🔴",
       "impact": "high"
     },
     {
@@ -297,33 +319,44 @@
       "impact": "high"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "Saya menyelamatkan cucu saya dari kematian di unit bersalin yang dilanda skandal",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5v8e42j4jo?at_medium=RSS&at_campaign=rss",
-      "summary": "Eight current and former staff have also spoken out, with one warning women and babies are 'still at risk'.",
-      "published": "30 Nov 2026 13:02 WIB",
+      "source": "Al Jazeera",
+      "title": "Apakah Palestina baru saja kehilangan pendukung setianya di Eropa?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+      "summary": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.",
+      "published": "01 Dec 2026 05:22 WIB",
+      "sentiment": "Bullish",
+      "score": 0.402,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "AS memperingatkan ‘kemerosotan signifikan dalam iklim investasi Tiongkok’",
+      "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+      "summary": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
+      "published": "01 Dec 2026 05:10 WIB",
       "sentiment": "Bearish",
-      "score": -0.338,
+      "score": -0.456,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "Film dokumenter Huw Edwards tidak banyak membantu dia - dan meninggalkan pertanyaan untuk Channel 4",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
-      "published": "30 Nov 2026 03:01 WIB",
-      "sentiment": "Bullish",
-      "score": 0.341,
-      "emoji": "🟢",
+      "source": "Al Jazeera",
+      "title": "Jerman dan Italia memperingatkan Ukraina mengenai perluasan perang setelah serangan Libya dan Baltik",
+      "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "summary": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+      "published": "01 Dec 2026 02:50 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "Saya sudah kesakitan selama bertahun-tahun, tetapi dokter gigi tidak mau menyentuh gigi kalkun saya",
-      "url": "https://www.bbc.co.uk/news/articles/c6x297rx3nkeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Dentists warn there's a lack of options for patients who have complications after treatment abroad.",
-      "published": "30 Nov 2026 07:00 WIB",
+      "source": "Al Jazeera",
+      "title": "Penduduk Los Angeles menerima peringatan evakuasi menjelang badai musim dingin di AS",
+      "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss",
+      "summary": "Authorities warn residents to take precautions as heavy rain brings potentially dangerous flash flooding to region.",
+      "published": "01 Dec 2026 02:27 WIB",
       "sentiment": "Bearish",
       "score": -0.771,
       "emoji": "🔴",
@@ -331,80 +364,80 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "Israel mengerahkan kekuatan ‘stabilisasi’ untuk memasuki Gaza: Apa yang terjadi selanjutnya?",
-      "url": "https://www.aljazeera.com/news/2026/11/30/israel-clears-stabilisation-force-to-enter-gaza-what-happens-next?traffic_source=rss",
-      "summary": "Israel insists new force has mandate to disarm Hamas, but experts point to Israel's continued violations of 'ceasefire'.",
-      "published": "30 Nov 2026 20:22 WIB",
+      "title": "Pengadilan Prancis memutuskan MEP Rima Hassan bersalah karena mengagung-agungkan ‘terorisme’",
+      "url": "https://www.aljazeera.com/news/2026/11/30/french-court-finds-mep-rima-hassan-guilty-of-glorifying-terrorism?traffic_source=rss",
+      "summary": "Paris court hands down six-month suspended prison sentence over social media post on 1972 airport attack in Israel.",
+      "published": "01 Dec 2026 01:19 WIB",
       "sentiment": "Bearish",
-      "score": -0.585,
+      "score": -0.902,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Pedro Sanchez mengundurkan diri sebagai pemimpin Partai Sosialis Spanyol",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pedro-sanchez-quits-as-spains-socialist-party-leader?traffic_source=rss",
-      "summary": "Spain’s outgoing Prime Minister Pedro Sanchez has resigned as leader of the Socialist Party after their election defeat.",
-      "published": "30 Nov 2026 20:10 WIB",
-      "sentiment": "Bullish",
-      "score": 0.382,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Houthi mengatakan proposal ‘perdamaian’ dikirim ke Oman untuk dimediasi dengan Saudi",
-      "url": "https://www.aljazeera.com/news/2026/11/30/houthis-say-peace-proposal-sent-to-oman-for-mediation-with-saudis?traffic_source=rss",
-      "summary": "The proposal includes a complete ceasefire, ensuring that airports and ports remain open and free from blockade.",
-      "published": "30 Nov 2026 18:07 WIB",
-      "sentiment": "Bullish",
-      "score": 0.74,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Mantan pemimpin Filipina Duterte mengaku tidak bersalah di persidangan ICC",
-      "url": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial?traffic_source=rss",
-      "summary": "The former president is accused of orchestrating years-long 'war on drugs' that rights groups say killed 30,000 people.",
-      "published": "30 Nov 2026 16:54 WIB",
+      "title": "Sudan yang dilanda perang bergulat dengan krisis bunuh diri dan trauma yang terjadi secara diam-diam",
+      "url": "https://www.aljazeera.com/features/2026/11/30/war-scarred-sudan-grapples-with-silent-crisis-of-suicide-and-trauma?traffic_source=rss",
+      "summary": "As war drags on, conflict-related psychological trauma fuels despair and suicidal thoughts among survivors.",
+      "published": "01 Dec 2026 00:50 WIB",
       "sentiment": "Bearish",
-      "score": -0.931,
+      "score": -1.0,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Pakistan mengirim pasukan ke Arab Saudi untuk membantu pertahanan melawan Houthi",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/11/30/pakistan-sends-troops-to-saudi-arabia-to-help-defend-against-houthis?traffic_source=rss",
-      "summary": "Pakistan’s military says it is sending troops to support Saudi Arabia as it continues to be attacked by Yemen’s Houthis.",
-      "published": "30 Nov 2026 16:43 WIB",
-      "sentiment": "Bullish",
-      "score": 0.34,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Setelah hampir bangkrut di musim panas, dana lindung nilai AI ini mendukung Anthropic dan bertaruh pada saham-saham ini untuk ledakan pada tahun 2027",
-      "url": "https://www.marketwatch.com/story/after-nearly-going-bust-in-the-summer-this-ai-hedge-fund-is-backing-anthropic-and-betting-on-these-stocks-for-a-2027-boom-d3829684?mod=mw_rss_topstories",
-      "summary": "The founding partner and chief executive of the Situational Awareness AI hedge fund predicts superhuman AI researchers by end 2027 and full-on superintelligence by 2028. Investors are in danger of underestimating the growth in AI, rather than its opposite.",
-      "published": "30 Nov 2026 19:09 WIB",
+      "source": "CNBC Economy",
+      "title": "Netflix menunjuk eksekutif WBD berpengalaman untuk label film baru",
+      "url": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "summary": "A month after departing Warner Bros. Discovery following the merger into Skydance, Pam Abdy and Mike De Luca have landed at Netflix.",
+      "published": "01 Dec 2026 03:58 WIB",
       "sentiment": "Bearish",
-      "score": -0.178,
+      "score": -0.08,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "CNBC World",
-      "title": "Harga minyak diperkirakan mengalami penurunan bulanan pertama sejak Juni seiring munculnya perpecahan pada pertemuan OPEC+",
-      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "summary": "Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains.",
-      "published": "30 Nov 2026 21:40 WIB",
+      "title": "AS memperingatkan peraturan baru Tiongkok menimbulkan 'risiko yang lebih tinggi' bagi dunia usaha",
+      "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+      "summary": "The warning came a day before scheduled testimony from Nvidia CEO Jensen Huang, whose recent turmoil has raised concerns about U.S. AI chip diversion to China.",
+      "published": "01 Dec 2026 05:02 WIB",
+      "sentiment": "Bearish",
+      "score": -0.911,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "CNBC World",
+      "title": "Menteri Energi Saudi mengatakan OPEC tidak akan bubar setelah ada laporan bahwa Irak sedang mempertimbangkan untuk keluar",
+      "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "summary": "There have been growing questions about OPEC's stability and cohesion after the United Arab Emirates, previously a core member, exited the group in May.",
+      "published": "01 Dec 2026 02:55 WIB",
       "sentiment": "Bullish",
-      "score": 0.477,
+      "score": 0.542,
       "emoji": "🟢",
       "impact": "low"
+    },
+    {
+      "source": "CNBC World",
+      "title": "Firma hukum yang mengalahkan tarif 'hari pembebasan' Trump mempertimbangkan tuntutan terhadap tarif baru yang diusulkan",
+      "url": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "summary": "\"We're looking seriously at a challenge\" of Trump's new tariff plans, Liberty Justice Center Chairman and CEO Sara Albrecht told CNBC.",
+      "published": "01 Dec 2026 05:00 WIB",
+      "sentiment": "Bullish",
+      "score": 0.751,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "CNBC World",
+      "title": "'Penggemar berat Modi': Trump memuji perdana menteri India dalam hal perekonomian setelah menyebutnya 'mati' tahun lalu",
+      "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+      "summary": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
+      "published": "30 Nov 2026 12:11 WIB",
+      "sentiment": "Bullish",
+      "score": 0.402,
+      "emoji": "🟢",
+      "impact": "medium"
     },
     {
       "source": "CNBC World",
@@ -429,18 +462,7 @@
       "impact": "high"
     },
     {
-      "source": "CNBC World",
-      "title": "'Penggemar berat Modi': Trump memuji perdana menteri India dalam hal perekonomian setelah menyebutnya 'mati' tahun lalu",
-      "url": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
-      "summary": "In July last year, Trump had called the Indian economy 'dead' in a post on Truth Social and lifted tariffs on Indian goods to 50%.",
-      "published": "30 Nov 2026 12:11 WIB",
-      "sentiment": "Bullish",
-      "score": 0.402,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "CNBC World",
+      "source": "CNBC Markets",
       "title": "Bank of Japan memperkirakan inflasi inti bulanan dapat melebihi 3% pada tahun 2027, sehingga meningkatkan ekspektasi kenaikan suku bunga",
       "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
       "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
