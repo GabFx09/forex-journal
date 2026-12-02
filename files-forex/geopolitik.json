@@ -1,59 +1,69 @@
 {
-  "generated": "01 Dec 2026 22:03 WIB",
+  "generated": "02 Dec 2026 07:02 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
-      "pair": "USD/CHF",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.389,
-      "count": 19
-    },
-    {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.389,
-      "count": 19
+      "score": -0.163,
+      "count": 31
     },
     {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.418,
-      "count": 18
+      "score": -0.163,
+      "count": 31
+    },
+    {
+      "pair": "USD/CHF",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.135,
+      "count": 30
     },
     {
       "pair": "EUR/USD",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.122,
-      "count": 3
-    },
-    {
-      "pair": "CAD/JPY",
-      "direction": "Netral →",
-      "score": 0.049,
-      "count": 2
-    },
-    {
-      "pair": "NOK/SEK",
-      "direction": "Netral →",
-      "score": 0.049,
-      "count": 2
+      "direction": "Tekanan Naik ▲",
+      "score": 0.096,
+      "count": 7
     },
     {
       "pair": "GBP/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.317,
-      "count": 2
+      "score": 0.377,
+      "count": 5
     },
     {
-      "pair": "EUR",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.136,
+      "pair": "USD/RUB",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.233,
       "count": 1
     }
   ],
   "items": [
+    {
+      "source": "ForexLive",
+      "title": "NZDUSD menembus ke bawah sejak tahun 2020 dan diperdagangkan pada level terendah sejak 2009",
+      "url": "https://investinglive.com/technical-analysis/nzdusd-breaks-below-a-floor-dating-back-to-2020-and-trades-at-its-lowest-levels-since-2009/",
+      "summary": "The NZDUSD is trading near 0.5424, and the bigger driver today is on the U.S. side. October job openings came in at 7.74 million versus 7.45 million expected, while the November ISM manufacturing index came in at 55.4 versus 55.0 expected. The U.S. 2-year yield moved from about 4.80% before the 10 A",
+      "published": "02 Dec 2026 00:44 WIB",
+      "sentiment": "Bullish",
+      "score": 0.382,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Partai Demokrat memilih Chuck Schumer sebagai pemimpin mayoritas Senat",
+      "url": "https://investinglive.com/news/democrats-elect-chuck-schumer-as-senate-majority-leader/",
+      "summary": "Current minority leader Chuck Schumer faced a challenge from Chris Van Hollen for Senate majority leader starting in January but it looks like the 76-year old New York Senator has fended off the challenge. Punchbowl reports the news so it's not yet official. Schumer's camp had at least 17 public ple",
+      "published": "01 Dec 2026 22:56 WIB",
+      "sentiment": "Bullish",
+      "score": 0.392,
+      "emoji": "🟢",
+      "impact": "low"
+    },
     {
       "source": "ForexLive",
       "title": "Mengapa pasar memperkirakan perubahan suku bunga sebelum bank sentral memberikan sinyalnya",
@@ -66,92 +76,125 @@
       "impact": "high"
     },
     {
-      "source": "ForexLive",
-      "title": "Minyak mentah terjebak di antara ketegangan di Timur Tengah dan melemahnya risiko permintaan",
-      "url": "https://investinglive.com/commodities/crude-oil-is-caught-between-middle-east-tensions-and-weakening-demand-risks/",
-      "summary": "Crude oil continues to consolidate as the lack of meaningful changes in the Middle East situation keeps the price action rangebound. On the news front, Netanyahu continues to push for military action against Iran, but Trump has yet to give approval, with a US senior official warning that an Israeli ",
-      "published": "01 Dec 2026 17:45 WIB",
+      "source": "Investing.com Forex",
+      "title": "Warren Buffett, raksasa investasi yang menarik perhatian banyak orang, meninggal pada usia 96 tahun",
+      "url": "https://www.investing.com/news/stock-market-news/warren-buffett-investing-titan-who-appealed-to-the-masses-dies-at-96-5060007",
+      "summary": "",
+      "published": "02 Dec 2026 06:42 WIB",
       "sentiment": "Bearish",
-      "score": -0.995,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Gubernur RBA Bullock melihat perlambatan pertumbuhan yang signifikan karena pasar memperkirakan dua kali penurunan suku bunga pada tahun 2027",
-      "url": "https://investinglive.com/central-banks/rba-governor-bullock-sees-significant-growth-slowdown-as-markets-expect-two-rate-cuts-in-2027/",
-      "summary": "In her latest remarks, RBA Governor Michele Bullock highlighted persistent inflation concerns while acknowledging that economic growth is set to slow significantly. Markets have shifted towards a more dovish outlook for monetary policy, with traders now pricing in two rate cuts from the RBA next yea",
-      "published": "01 Dec 2026 15:40 WIB",
-      "sentiment": "Bullish",
-      "score": 0.136,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Opsi FX kedaluwarsa pada 1 Desember pukul 10 pagi di New York",
-      "url": "https://investinglive.com/orders/fx-option-expiries-for-1-december-10am-new-york-cut/",
-      "summary": "There are a couple of key expiry levels to take note of on the day, as highlighted in bold below. The first one is for EUR/USD at the 1.0900 level, with the strike sitting less than 10 pips away from the spot price. The overnight drop saw the pair fall to its lowest levels since April last year, as ",
-      "published": "01 Dec 2026 12:21 WIB",
-      "sentiment": "Bearish",
-      "score": -0.311,
+      "score": -0.08,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Investing.com Forex",
-      "title": "Saham Amazon tergelincir setelah penawaran uang kertas konvertibel senilai $13 miliar",
-      "url": "https://www.investing.com/news/stock-market-news/amazon-stock-slips-after-13-billion-convertible-notes-offering-93CH-5058898",
+      "title": "Warren Buffett, investor legendaris yang membangun kerajaan Berkshire Hathaway, meninggal pada usia 96 tahun",
+      "url": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969",
       "summary": "",
-      "published": "01 Dec 2026 21:24 WIB",
-      "sentiment": "Bullish",
-      "score": 0.178,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Imbal Hasil 10 Tahun AS Meningkat Melewati 5% seiring Pemulihan Aset Berisiko, Minyak Naik",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains",
-      "summary": "Treasuries fell, pushing the yield on the 10-year note above 5%, as investors continued to migrate back into stocks and oil prices rose.",
-      "published": "01 Dec 2026 21:54 WIB",
-      "sentiment": "Bullish",
-      "score": 0.226,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Berita dan Analisis Pasar Minyak Terbaru untuk 1 Desember",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
-      "summary": "Oil climbed as continued attacks in the Middle East loomed over the recovery in exports that has analysts predicting a supply surplus next year.",
-      "published": "01 Dec 2026 06:01 WIB",
+      "published": "02 Dec 2026 06:42 WIB",
       "sentiment": "Bearish",
-      "score": -0.612,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Google News Geopolitik",
-      "title": "Rial Iran mencapai rekor terendah 3 juta per dolar karena sanksi AS dan perang memperdalam krisis - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQXNCZ2VhaWJjVDltM0J0NGhhZEVRbG9icVhiM1hUZDlqTmJ0ZUJDMTBnTmJidTVnNXVyQ05RaWtGX3dBeTViNzRoQ3lQaUEtM050b05xZDFQREtkSlJWbzJJdXNsVEhtR1JkQ1ZnR3hGQ1FqeVFJZFItZjZZZU9tWGNRcTZTR1pHdGMtU3FVb0hQeG9IUjljS1M0dHdHZlhIUG5fNklsZTFEWGppNG5mZzk0NHplQk94RWYtdjhodnNpd3VfbjltNEdfVW9TRGxJWjRfNUJKTU4tUdIB3wFBVV95cUxPUWtVRS1GZC1EaTcwRUotNmprLXVMWkJjWlVVUThrcXVfRlFBYWNKUVJYcDFiRnpMWEhJVk9GeUJxMnliQjhIV2xJLTlmX1h6MkpXN1pFczJfM2V0RENFM3ZQd1hwRlprMXhER1pBN0xQZ05WU0JoRlZEWGlGQl9qSFlqb1haeTdFbW5QZ1JRRjU1aU9iNHkwVDE2QS1QVGZRTEc4QjUyUU5qYWtVeFlqY3VpUDBrWlQzN3RNRENPLVJJNml1SVBSUkRwQ1VqNk1hanVLa05HdTI5aDF0YlA4?oc=5",
-      "summary": "Iran's rial hits record low of 3 million per dollar as US sanctions, war deepen crisis Moneycontrol.com",
-      "published": "30 Nov 2026 17:55 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
+      "score": -0.08,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Google News Geopolitik",
-      "title": "Pemilu, Pengeluaran Natal Mendorong Permintaan Valas - Surat Kabar LEADERSHIP",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92SEIyR1gxMi0zWnJxVFZMb2JHVDlnaXZqdnVaN3FFVnRNRkEwOTEwZURWWHM3amU4TXNNN2VrV3h0bXNwVVRKSklpX0QyR1V6all3UHJPQmRDUlFxbzhVNTJLVG5mT01peVhEaVVaQTNzd1h4MHg4?oc=5",
-      "summary": "Election, Yuletide Spending Drive Forex Demand LEADERSHIP Newspapers",
-      "published": "01 Dec 2026 00:48 WIB",
+      "source": "Investing.com Forex",
+      "title": "Dulu dan sekarang: Amerika era Warren Buffett pada tahun 1956",
+      "url": "https://www.investing.com/news/stock-market-news/then-and-now-warren-buffetts-america-in-1956-5060016",
+      "summary": "",
+      "published": "02 Dec 2026 06:42 WIB",
       "sentiment": "Bearish",
-      "score": -0.25,
+      "score": -0.08,
       "emoji": "🔴",
-      "impact": "medium"
+      "impact": "high"
+    },
+    {
+      "source": "Investing.com Forex",
+      "title": "Jalan Warren Buffett menuju kejayaan investasi",
+      "url": "https://www.investing.com/news/stock-market-news/warren-buffetts-road-to-investing-glory-5060014",
+      "summary": "",
+      "published": "02 Dec 2026 06:36 WIB",
+      "sentiment": "Bullish",
+      "score": 0.462,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "Investing.com Forex",
+      "title": "Kisah 'Gila' Nvidia menawarkan pelajaran tata kelola dan keamanan nasional, kata para pemimpin keuangan",
+      "url": "https://www.investing.com/news/stock-market-news/crazy-nvidia-saga-offers-governance-and-national-security-lessons-finance-leaders-say-5059950",
+      "summary": "",
+      "published": "02 Dec 2026 05:54 WIB",
+      "sentiment": "Bullish",
+      "score": 0.34,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Warren Buffett, 'Oracle' bagi Legiun Investor, Meninggal di Usia 96 Tahun",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96",
+      "summary": "Warren Buffett, the masterful investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96.",
+      "published": "02 Dec 2026 06:05 WIB",
+      "sentiment": "Bearish",
+      "score": -0.08,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Investor Superstar Warren Buffett Meninggal di Usia 96 Tahun",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/superstar-investor-warren-buffett-dies-aged-96-video",
+      "summary": "Warren Buffett, the superstar investor who became a billionaire many times over and a folk hero to stock pickers everywhere, has died aged 96. He died on Tuesday though no cause was given, according to a statement from Berkshire Hathaway. (Source: Bloomberg)",
+      "published": "02 Dec 2026 06:38 WIB",
+      "sentiment": "Bearish",
+      "score": -0.78,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Warren Buffett Meninggal pada usia 96 tahun",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-01/warren-buffett-dies-at-96-video",
+      "summary": "Warren Buffett, the superstar investor whose eye for underappreciated companies made him a billionaire many times over and a folk hero to stock pickers everywhere, has died. He was 96. (Source: Bloomberg)",
+      "published": "02 Dec 2026 06:31 WIB",
+      "sentiment": "Bearish",
+      "score": -0.08,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Berita dan Analisis Pasar Minyak Terbaru untuk 2 Desember",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/latest-oil-market-news-and-analysis-for-dec-2",
+      "summary": "Oil steadied after its biggest advance in almost two months, as mounting tanker attacks in the Persian Gulf raised geopolitical risks following a period dominated by warnings of a glut.",
+      "published": "02 Dec 2026 06:03 WIB",
+      "sentiment": "Bearish",
+      "score": -0.975,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Regulator Memperingatkan tentang Risiko Saran untuk Akun Terkelola Australia",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/regulator-warns-on-advice-risks-for-australia-managed-accounts",
+      "summary": "Australia’s corporate regulator has warned that financial advisers may not be adequately determining the best interests of clients when recommending separately managed accounts, a booming corner of the investment sector.",
+      "published": "02 Dec 2026 05:34 WIB",
+      "sentiment": "Bullish",
+      "score": 0.222,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Moody's Merevisi Outlook Peringkat General Motors menjadi Positif",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-01/moody-s-revises-outlook-on-general-motors-ratings-to-positive",
+      "summary": "Moody’s Ratings changed the outlook on General Motors’ bond ratings to positive from stable, a preliminary step toward upgrading the automaker within the next 18 months, citing improving profitability and declining cash outflows.",
+      "published": "02 Dec 2026 05:17 WIB",
+      "sentiment": "Bullish",
+      "score": 0.843,
+      "emoji": "🟢",
+      "impact": "high"
     },
     {
       "source": "BBC World",
@@ -166,10 +209,32 @@
     },
     {
       "source": "BBC World",
-      "title": "Hakim AS menghentikan rencana eksekusi regu tembak terhadap penyerang Fort Hood",
-      "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
-      "published": "01 Dec 2026 16:58 WIB",
+      "title": "Pemenang suara Spanyol bersumpah untuk memerintah tetapi tidak bergantung pada kekuasaan dengan cara apa pun",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
+      "published": "01 Dec 2026 22:36 WIB",
+      "sentiment": "Bullish",
+      "score": 0.773,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "BBC World",
+      "title": "PBB mengatakan Israel dan Hizbullah mungkin melakukan kejahatan perang dalam konflik Lebanon",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+      "published": "02 Dec 2026 00:47 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC World",
+      "title": "Rusia menyerang jembatan utama Ukraina dalam serangan besar di siang hari",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Five people were killed in Kyiv and more than 50 injured as Moscow fired ballistic and cruise missiles at Ukraine.",
+      "published": "01 Dec 2026 22:58 WIB",
       "sentiment": "Bearish",
       "score": -1.0,
       "emoji": "🔴",
@@ -191,7 +256,7 @@
       "title": "Gaji sektor publik yang berada di bawah inflasi akan menjadi 'aib', kata serikat pekerja",
       "url": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
       "summary": "The Treasury has warned government departments against offering more than they can afford next year.",
-      "published": "01 Dec 2026 16:43 WIB",
+      "published": "01 Dec 2026 23:46 WIB",
       "sentiment": "Bearish",
       "score": -0.077,
       "emoji": "🔴",
@@ -209,57 +274,57 @@
       "impact": "high"
     },
     {
-      "source": "BBC Business",
-      "title": "DWP mengerahkan 600 staf tambahan dengan layanan yang masih offline setelah serangan dunia maya",
-      "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-      "published": "30 Nov 2026 16:30 WIB",
-      "sentiment": "Bearish",
-      "score": -0.852,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
       "source": "BBC Top Stories",
-      "title": "Anggota dewan Channel 4 mengundurkan diri karena film dokumenter Huw Edwards",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lv8dve7do?at_medium=RSS&at_campaign=rss",
-      "summary": "The resignation comes after criticism from sexual abuse survivors of the decision to air the programme.",
-      "published": "01 Dec 2026 21:09 WIB",
+      "title": "Channel 4 merilis film dokumenter Huw Edwards setelah mendapat reaksi keras",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2w3nr3jppo?at_medium=RSS&at_campaign=rss",
+      "summary": "The broadcaster makes a late U-turn after \"unprecedented levels of concern raised by victims' groups\".",
+      "published": "02 Dec 2026 05:56 WIB",
       "sentiment": "Bearish",
-      "score": -0.971,
+      "score": -0.398,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "BBC Top Stories",
-      "title": "Kediaman Duta Besar Inggris di Kyiv terkena pecahan peluru akibat serangan Rusia",
-      "url": "https://www.bbc.co.uk/news/articles/c9vg28l85ev1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Ambassador Neil Crompton and his staff were not hurt in the Tuesday morning attack, Prime Minister Andy Burnham said.",
-      "published": "01 Dec 2026 20:56 WIB",
+      "title": "Mengapa Channel 4 menarik dokumen Huw Edwards pada menit-menit terakhir?",
+      "url": "https://www.bbc.co.uk/news/videos/cr8948g0xe2no?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC special correspondent Lucy Manning analyses what led to the broadcaster stopping the airing of Huw Edwards - Guilty documentary.",
+      "published": "02 Dec 2026 04:40 WIB",
       "sentiment": "Bearish",
-      "score": -0.61,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "BBC Top Stories",
-      "title": "Pakar surat kuasa mencoba menguasai uang saudari-saudari lansia, demikian temuan BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7r6nrkzv2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Solicitor Craig Ward used forms the women say they never signed to try to control their money.",
-      "published": "01 Dec 2026 13:00 WIB",
-      "sentiment": "Bearish",
-      "score": -0.08,
+      "score": -0.258,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "BBC Top Stories",
-      "title": "Saksikan: BBC mengonfrontasi pengacara yang mencoba mengendalikan keuangan saudari-saudari lansia",
-      "url": "https://www.bbc.co.uk/news/videos/cxj05enzn707o?at_medium=RSS&at_campaign=rss",
-      "summary": "Craig Ward and his firm received more than £11,000 from the sisters - money not properly accounted for.",
-      "published": "01 Dec 2026 13:00 WIB",
+      "title": "Sir Michael Caine: Legenda layar dalam gambar",
+      "url": "https://www.bbc.co.uk/news/articles/c6p2elxqp2xo?at_medium=RSS&at_campaign=rss",
+      "summary": "A look back at the life of the veteran award-winning British star who has died at the age of 93.",
+      "published": "02 Dec 2026 01:04 WIB",
       "sentiment": "Bearish",
-      "score": -0.306,
+      "score": -0.637,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Di dalam gereja Tepi Barat yang dibakar oleh ekstremis Israel",
+      "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Two churches have been damaged in arson attacks, with attackers leaving graffiti that reads 'religious war'.",
+      "published": "02 Dec 2026 02:05 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "PM mengatakan tidak ada bukti adanya 'armada bayangan' Rusia di Channel - namun analisis menunjukkan lebih dari 100 kapal tanker",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e0lre85zo?at_medium=RSS&at_campaign=rss",
+      "summary": "More than 100 UK-sanctioned oil tankers linked to Russia have passed through the Channel since Andy Burnham became prime minister in July.",
+      "published": "01 Dec 2026 23:25 WIB",
+      "sentiment": "Bearish",
+      "score": -0.233,
       "emoji": "🔴",
       "impact": "high"
     },
@@ -275,102 +340,113 @@
       "impact": "high"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "Pensiunan jenderal Israel melindungi warga Palestina dari serangan pemukim Tepi Barat",
-      "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
-      "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
-      "published": "01 Dec 2026 13:12 WIB",
+      "source": "Al Jazeera",
+      "title": "Warren Buffett, investor AS yang membangun Berkshire Hathaway, meninggal pada usia 96 tahun",
+      "url": "https://www.aljazeera.com/news/2026/12/1/warren-buffett-legendary-us-businessman-passes-away-at-age-96?traffic_source=rss",
+      "summary": "The legendary businessman beat the market for decades with his slow-and-steady philosophy.",
+      "published": "02 Dec 2026 06:17 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Pasukan pemerintah Yaman menyerang wilayah yang dikuasai Houthi ketika pertempuran meluas",
+      "url": "https://www.aljazeera.com/news/2026/12/1/yemeni-government-forces-attack-houthi-held-territory-as-battles-spread?traffic_source=rss",
+      "summary": "Yemeni government calls for unity amid intensified conflict with Houthi forces across several key battlegrounds.",
+      "published": "02 Dec 2026 05:58 WIB",
       "sentiment": "Bearish",
-      "score": -0.869,
+      "score": -0.982,
       "emoji": "🔴",
       "impact": "low"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "Met Office mengeluarkan peringatan cuaca kuning karena hujan lebat dapat menyebabkan banjir di sebagian wilayah Inggris",
-      "url": "https://www.bbc.co.uk/weather/articles/ck0jxd904yjjo?at_medium=RSS&at_campaign=rss",
-      "summary": "Heavy rain is expected to bring flooding and travel disruption across the UK on Tuesday and Wednesday. An amber weather warning has been issued for parts of South Wales.",
-      "published": "01 Dec 2026 07:13 WIB",
+      "source": "Al Jazeera",
+      "title": "Apa yang diperlukan warga Palestina untuk memilih sebelum September 2027?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/1/what-would-it-take-for-palestinians-to-vote-before-september-2027?traffic_source=rss",
+      "summary": "PA says it is ready to hold earlier elections, but Israeli restrictions and displacement in Gaza pose obstacles.",
+      "published": "02 Dec 2026 05:06 WIB",
       "sentiment": "Bearish",
-      "score": -0.823,
+      "score": -0.392,
+      "emoji": "🔴",
+      "impact": "medium"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Kelompok advokasi AS merujuk Trump dan Rubio ke ICC terkait sanksi terhadap Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+      "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+      "published": "02 Dec 2026 04:13 WIB",
+      "sentiment": "Bearish",
+      "score": -0.288,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Apa yang dikatakan warga Palestina di Gaza tentang kekuatan ‘stabilisasi’",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/what-palestinians-in-gaza-say-about-the-stabilisation-force?traffic_source=rss",
-      "summary": "Al Jazeera asked Palestinians in Gaza what they think about the proposed deployment of foreign troops.",
-      "published": "01 Dec 2026 20:42 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
+      "title": "Bisakah tokoh progresif kelahiran Gaza menggeser Senator pro-Israel John Fetterman?",
+      "url": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+      "summary": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
+      "published": "02 Dec 2026 04:06 WIB",
+      "sentiment": "Bullish",
+      "score": 0.128,
+      "emoji": "🟢",
+      "impact": "medium"
     },
     {
       "source": "Al Jazeera",
-      "title": "Eisenkot Israel mencapai kesepakatan koalisi dengan Naftali Bennett, Yair Lapid",
-      "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss",
-      "summary": "The former military chief says he is nearly ready to form a government after sealing coalition deals with key partners.",
-      "published": "01 Dec 2026 19:25 WIB",
+      "title": "Siapakah Chuck Schumer, pemimpin mayoritas Senat AS?",
+      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+      "summary": "Schumer, 76, secures another term as Democrat caucus leader, a role the New York senator has held for nearly a decade.",
+      "published": "02 Dec 2026 04:02 WIB",
       "sentiment": "Bullish",
-      "score": 0.482,
+      "score": 0.318,
       "emoji": "🟢",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Pemukim Israel membakar tiga gereja di Tepi Barat",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/israeli-settlers-set-fire-to-three-churches-in-west-bank?traffic_source=rss",
-      "summary": "Israeli settlers have attacked a church pastor and set fire to three churches and a mosque in the occupied West Bank.",
-      "published": "01 Dec 2026 19:00 WIB",
-      "sentiment": "Bearish",
-      "score": -0.858,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Siapakah Bassam al-Hassan, jenderal Suriah yang ditangkap di Lebanon?",
-      "url": "https://www.aljazeera.com/news/2026/12/1/who-is-bassam-al-hassan-the-syrian-general-arrested-in-lebanon?traffic_source=rss",
-      "summary": "Former adviser to Bashar al-Assad wanted by France over alleged role in chemical weapons attacks in Syria in 2013.",
-      "published": "01 Dec 2026 18:28 WIB",
-      "sentiment": "Bearish",
-      "score": -0.916,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Mengapa Kim Jong Un dari Korea Utara mengunjungi Tiongkok sekarang?",
-      "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
-      "summary": "Analysts see the visit as an opportunity for North Korea to renew diplomacy with the US through China's help.",
-      "published": "01 Dec 2026 18:17 WIB",
+      "title": "Trump mengatakan Turki akan menyerahkan sistem pertahanan Rusia dan membeli F-35",
+      "url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s?traffic_source=rss",
+      "summary": "Washington removed NATO ally Turkiye from advanced jet programme in 2019, after it purchased Russian S-400 missiles.",
+      "published": "02 Dec 2026 02:56 WIB",
       "sentiment": "Bullish",
-      "score": 0.67,
+      "score": 0.26,
       "emoji": "🟢",
       "impact": "low"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Mingguan Palestina: Israel membunuh pejabat Gaza; pemukim mengamuk",
-      "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
-      "summary": "Israeli attacks kill senior Gaza officials while settler violence increasingly exposes fissures within Israeli military.",
-      "published": "01 Dec 2026 17:55 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
-      "emoji": "🔴",
-      "impact": "low"
+      "source": "MarketWatch",
+      "title": "Warren Buffett, investor paling terkenal di dunia dan mantan ketua Berkshire Hathaway, meninggal pada usia 96 tahun",
+      "url": "https://www.marketwatch.com/story/warren-buffett-the-worlds-best-known-investor-and-former-chairman-of-berkshire-hathaway-dies-at-96-85fa29c9?mod=mw_rss_topstories",
+      "summary": "Known as the “Oracle of Omaha” for his closely followed pronouncements on markets and investing as well as his folksy demeanor and practical lifestyle tips, Buffett is seen as perhaps the most successful investor of the past six decades or more.",
+      "published": "02 Dec 2026 06:37 WIB",
+      "sentiment": "Bullish",
+      "score": 0.655,
+      "emoji": "🟢",
+      "impact": "high"
     },
     {
       "source": "MarketWatch",
       "title": "Jensen Huang mengatakan kepada anggota parlemen Nvidia tidak percaya chip terbatasnya akan dikirim ke Tiongkok",
       "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
       "summary": "In a closed-door House interview, Nvidia CEO Jensen Huang also says the government didn’t warn him about a suspected Chinese spy.",
-      "published": "01 Dec 2026 21:49 WIB",
+      "published": "02 Dec 2026 05:03 WIB",
       "sentiment": "Bearish",
       "score": -0.679,
       "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "CNBC Forex",
+      "title": "Warren Buffett, miliarder bijak dalam berinvestasi, meninggal pada usia 96 tahun",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
+      "published": "02 Dec 2026 06:33 WIB",
+      "sentiment": "Bullish",
+      "score": 0.698,
+      "emoji": "🟢",
       "impact": "high"
     },
     {
@@ -386,17 +462,28 @@
     },
     {
       "source": "CNBC World",
-      "title": "Anggota NATO, Estonia, menutup perbatasan jalan raya dengan Rusia, dan mengatakan negara-negara lain mungkin akan menyusul",
-      "url": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
-      "summary": "Estonian Prime Minister Kristen Michal said he sees little prospect of the border reopening soon and suggested other countries could follow Estonia’s lead.",
-      "published": "01 Dec 2026 21:17 WIB",
-      "sentiment": "Bullish",
-      "score": 0.228,
-      "emoji": "🟢",
-      "impact": "low"
+      "title": "Pemadaman Microsoft Outlook dapat menyebabkan hilangnya pendapatan hampir $500 juta, kata eksekutif",
+      "url": "https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html",
+      "summary": "The nearly daylong Outlook outage will result in credits for affected clients, as Microsoft faces emerging competition in productivity software.",
+      "published": "02 Dec 2026 05:40 WIB",
+      "sentiment": "Bearish",
+      "score": -0.183,
+      "emoji": "🔴",
+      "impact": "high"
     },
     {
       "source": "CNBC World",
+      "title": "Chuck Schumer memilih pemimpin mayoritas Senat atas Chris Van Hollen",
+      "url": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "summary": "Democrats will have a solid majority of 56 seats in the Senate in January as a result of several stunning victories over Republicans in the midterm elections.",
+      "published": "02 Dec 2026 02:28 WIB",
+      "sentiment": "Bullish",
+      "score": 0.494,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "CNBC Markets",
       "title": "Inflasi zona euro menurun dari tingkat tertinggi dalam tiga tahun terakhir – namun kenaikan suku bunga masih mungkin terjadi",
       "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
       "summary": "Europe has been hit hard by an energy price shock tied to the Iran war and the ongoing Russia-Ukraine war.",
@@ -405,17 +492,6 @@
       "score": -0.946,
       "emoji": "🔴",
       "impact": "high"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Bank of Japan memperkirakan inflasi inti bulanan dapat melebihi 3% pada tahun 2027, sehingga meningkatkan ekspektasi kenaikan suku bunga",
-      "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-      "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
-      "published": "30 Nov 2026 13:43 WIB",
-      "sentiment": "Bearish",
-      "score": -0.128,
-      "emoji": "🔴",
-      "impact": "medium"
     }
   ]
 }
