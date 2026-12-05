@@ -1,5 +1,5 @@
 {
-  "generated": "05 Dec 2026 07:02 WIB",
+  "generated": "05 Dec 2026 22:01 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
@@ -7,49 +7,43 @@
     {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.156,
-      "count": 18
+      "score": -0.185,
+      "count": 24
     },
     {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.141,
-      "count": 17
+      "score": -0.175,
+      "count": 23
     },
     {
       "pair": "USD/CHF",
-      "direction": "Netral →",
-      "score": -0.004,
-      "count": 14
+      "direction": "Tekanan Turun ▼",
+      "score": -0.117,
+      "count": 17
     },
     {
       "pair": "EUR/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.459,
-      "count": 3
+      "score": -0.129,
+      "count": 8
     },
     {
-      "pair": "USD/RUB",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.478,
+      "pair": "GBP/USD",
+      "direction": "Tekanan Naik ▲",
+      "score": 0.271,
       "count": 2
     },
     {
-      "pair": "EUR",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.361,
+      "pair": "CAD/JPY",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.718,
       "count": 1
     },
     {
-      "pair": "USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.361,
-      "count": 1
-    },
-    {
-      "pair": "emerging markets",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.361,
+      "pair": "NOK/SEK",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.718,
       "count": 1
     }
   ],
@@ -88,6 +82,50 @@
       "impact": "high"
     },
     {
+      "source": "FXStreet",
+      "title": "Perkiraan Harga EUR/USD: Sisi Bawah Kemungkinan Akan Berlanjut Menuju 1,0733 - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTF9SUzNXWUtMZW9NQ3V1NzBUY0pYLTNuTGRqVW52M0liRWxWem1GNmZ3OGtCUW5qcEtmSHpRakFoOWpzSFB3WGpJckFsZGNfNFYtMFoxbmxfMk1IbXdyYkhpd2E2ODUtcE1ZMjJXbGlVaHV4R1FFS2UwWGdGTER3SnVfMXFwSGhzN2FZMml3NG50UUpQbjFRTmFhRHVCTWdRTHNqMQ?oc=5",
+      "summary": "EUR/USD Price Forecast: Downside likely extend towards 1.0733 FXStreet",
+      "published": "04 Dec 2026 12:40 WIB",
+      "sentiment": "Bearish",
+      "score": -0.157,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Visi Pertahanan Trump Menghadapi Kongres yang Terpecah",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
+      "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alon",
+      "published": "05 Dec 2026 20:15 WIB",
+      "sentiment": "Bullish",
+      "score": 0.542,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Investor Meninggalkan Keputusan Saham Eropa yang Bullish dan Terbakar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
+      "summary": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the r",
+      "published": "05 Dec 2026 16:00 WIB",
+      "sentiment": "Bearish",
+      "score": -0.718,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Buffett: Investor yang Menggelontorkan Miliaran ke Bank Besar, Toko Furnitur, dan Segala Sesuatu di Antaranya",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
+      "summary": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, ",
+      "published": "05 Dec 2026 07:03 WIB",
+      "sentiment": "Bullish",
+      "score": 0.62,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
       "source": "Bloomberg Markets",
       "title": "Outlook Hongaria Diangkat di Fitch, Menyelesaikan Hat-Trick Pemeringkatan",
       "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
@@ -99,47 +137,25 @@
       "impact": "low"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Wall Street memulai operasi malam hari: apa yang berubah dan apa yang sedang terjadi",
-      "url": "https://www.bloomberg.com/news/features/2026-12-04/wall-street-inicia-operaciones-nocturnas-que-cambia-y-que-riesgos-hay",
-      "summary": "El auge de los pequeños inversionistas en Asia y EE.UU., junto con los mercados de criptomonedas que operan las 24 horas, impulsa a las bolsas estadounidenses a ampliar sus horarios de negociación a 23 horas diarias. Sin embargo, los críticos advierten que la falta de liquidez podría aumentar la vol",
-      "published": "05 Dec 2026 04:56 WIB",
-      "sentiment": "Bearish",
-      "score": -0.557,
-      "emoji": "🔴",
-      "impact": "low"
+      "source": "Google News Geopolitik",
+      "title": "Pratinjau Pemilu Italia - FOREX.com",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnNDJBTS1kb0Z1OW5XNWhLRjBZb25OQUkzRVpPTDR5MmRHWDdiVW5BN2czd3VRRXR6bHp4bm1qbWlxdVFfS04xVVZabkhNOXFzYS1fU2RoMzBEN0ZpdWJfMzhjZVNZb2xVSEpaaW8yS1BOazBhUkhFd2czZw?oc=5",
+      "summary": "Italian Election Preview FOREX.com",
+      "published": "04 Dec 2026 23:51 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "medium"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Trump Kalah dalam Tawaran untuk Menjual Kapal Tanker Minyak Sitaan dalam Pukulan Sanksi",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/trump-loses-bid-to-sell-seized-oil-tanker-in-sanctions-blow",
-      "summary": "A US federal judge has dismissed the Department of Justice’s effort to sell an oil supertanker seized last year during a blockade of Venezuela, drawing into question the Trump administration’s strategy of capturing and selling vessels as part of its sanctions enforcement.",
-      "published": "05 Dec 2026 04:42 WIB",
+      "source": "BBC World",
+      "title": "'Tidak ada cara untuk bersiap': Orang Amerika yang telah menyaksikan eksekusi regu tembak",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "published": "05 Dec 2026 15:54 WIB",
       "sentiment": "Bearish",
-      "score": -0.478,
+      "score": -0.986,
       "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "AS Akan Mengizinkan Mineral Kritis Tiongkok Meskipun Ada Larangan dari Trump",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-04/us-to-allow-chinese-critical-minerals-despite-trump-ban-video",
-      "summary": "The Pentagon is telling defense contractors it will offer waivers to a ban on the use of Chinese critical minerals even after tighter White House restrictions take effect Jan. 1, highlighting the challenge the US military faces in developing alternative supplies. With less than a month to go before ",
-      "published": "05 Dec 2026 04:26 WIB",
-      "sentiment": "Bearish",
-      "score": -0.377,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Google News Forex",
-      "title": "'Emas adalah aset finansial, bukan jimat moneter' untuk cadangan bank sentral – IMF - Kitco",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0QxYmczU0ppLVJSWEUtVU9ab0hmMmxxRHRSRTlBNjBtSGNqNWxnR2dKSVZFRDdJMHJ5TDdrbEdmODNhQ0dyWXZldlZjZmhHMVA0NzZwcm1FeklMdVcyYkZVVjRqWG5iZkhNR2ptRG1RQTU1OUhSVmZHV0MzN2UxRTBUZzgxYjlTRFJISEFNQUJVa0dGQzdFeWpLSEprQ2JKenFHYTJMSGYxajRGSlpFS3NVdHo?oc=5",
-      "summary": "‘Gold is a financial asset, not a monetary talisman’ for central bank reserves – IMF Kitco",
-      "published": "04 Dec 2026 02:46 WIB",
-      "sentiment": "Bullish",
-      "score": 0.361,
-      "emoji": "🟢",
       "impact": "low"
     },
     {
@@ -154,19 +170,8 @@
       "impact": "low"
     },
     {
-      "source": "BBC Business",
-      "title": "Perusahaan teknologi mengeluarkan seruan mendesak untuk keamanan tingkat lanjut atas ancaman AI",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-      "published": "03 Dec 2026 21:55 WIB",
-      "sentiment": "Bullish",
-      "score": 0.122,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "BBC Top Stories",
-      "title": "Saksikan: Apa yang kita ketahui tentang kecelakaan mematikan di pusat penelitian nuklir di Sarov",
+      "source": "BBC World",
+      "title": "Apa yang kita ketahui tentang kecelakaan mematikan di pusat nuklir Rusia",
       "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
       "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
       "published": "04 Dec 2026 21:19 WIB",
@@ -177,45 +182,100 @@
     },
     {
       "source": "BBC Top Stories",
-      "title": "Man, 28, membantah membunuh politisi Ann Widdecombe",
-      "url": "https://www.bbc.co.uk/news/articles/cmpw4n9wyz2eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Joshua Kerry denies killing the former Conservative minister and preparing terrorist acts against politicians.",
-      "published": "04 Dec 2026 23:43 WIB",
+      "title": "Kepala MI6 menuduh Rusia melakukan sabotase, pembunuhan dan serangan dunia maya",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+      "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+      "published": "05 Dec 2026 19:57 WIB",
       "sentiment": "Bearish",
-      "score": -0.884,
+      "score": -1.0,
       "emoji": "🔴",
-      "impact": "low"
+      "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Kolombia menangkap tiga orang yang terkait dengan serangan bom terhadap media",
-      "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss",
-      "summary": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-      "published": "05 Dec 2026 04:12 WIB",
+      "source": "BBC Top Stories",
+      "title": "Warren Buffett menghasilkan miliaran dolar - inilah yang dapat Anda pelajari dari pendekatannya terhadap uang",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "published": "05 Dec 2026 08:32 WIB",
       "sentiment": "Bearish",
-      "score": -0.772,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Nyamuk mengerumuni Khartoum ketika pihak berwenang meningkatkan kampanye pengendalian",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
-      "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
-      "published": "05 Dec 2026 03:33 WIB",
-      "sentiment": "Bearish",
-      "score": -0.482,
+      "score": -0.08,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Iran mengupayakan kerja sama kolektif saat negara itu menjadi tuan rumah KTT ECO yang sudah berbulan-bulan memasuki masa perang",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss",
-      "summary": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-      "published": "05 Dec 2026 03:05 WIB",
+      "title": "Bagaimana kapal bisa melewati Bab al-Mandeb meski ada ancaman Houthi?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
+      "summary": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
+      "published": "05 Dec 2026 21:15 WIB",
+      "sentiment": "Bullish",
+      "score": 0.497,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "PM Qatar mengatakan diplomasi membutuhkan keberanian, bukan kelemahan di Forum Doha",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+      "summary": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
+      "published": "05 Dec 2026 19:44 WIB",
+      "sentiment": "Bullish",
+      "score": 0.669,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Houthi Yaman menyerang pelabuhan Laut Merah Arab Saudi saat koalisi mengebom Sanaa",
+      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "summary": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
+      "published": "05 Dec 2026 19:31 WIB",
       "sentiment": "Bearish",
-      "score": -0.478,
+      "score": -0.86,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Pesawat F-16 AS jatuh di dekat Hormuz: Apa yang terjadi dan bagaimana?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+      "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+      "published": "05 Dec 2026 18:29 WIB",
+      "sentiment": "Bearish",
+      "score": -0.482,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "PM Qatar menyerukan dialog ‘untuk menyelamatkan nyawa’ di Timur Tengah dan sekitarnya",
+      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+      "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
+      "published": "05 Dec 2026 18:11 WIB",
+      "sentiment": "Bullish",
+      "score": 0.494,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Bagaimana nasib Lebanon selanjutnya; bisakah Hizbullah bentrok dengan pemerintah?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
+      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
+      "published": "05 Dec 2026 17:42 WIB",
+      "sentiment": "Bearish",
+      "score": -0.88,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Menghentikan perang di era hard power Trump | episode 3",
+      "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
+      "summary": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
+      "published": "05 Dec 2026 17:39 WIB",
+      "sentiment": "Bearish",
+      "score": -0.961,
       "emoji": "🔴",
       "impact": "high"
     },
@@ -224,7 +284,7 @@
       "title": "Inilah yang menanti Berkshire Hathaway setelah meninggalnya Warren Buffett, investor legendaris dan penggemar MarketWatch",
       "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
       "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-      "published": "05 Dec 2026 06:07 WIB",
+      "published": "05 Dec 2026 20:24 WIB",
       "sentiment": "Bearish",
       "score": -0.208,
       "emoji": "🔴",
@@ -232,24 +292,35 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Warren Buffett menemukan 3 'kacang ajaib' untuk meningkatkan kekayaan Anda. Menurut saya, mereka sangat berharga.",
-      "url": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
-      "published": "05 Dec 2026 05:30 WIB",
+      "title": "Bagaimana menginvestasikan rekening pensiun Anda seperti Warren Buffett",
+      "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+      "summary": "These three principles don’t have much to do with stock picking or market timing.",
+      "published": "05 Dec 2026 20:14 WIB",
       "sentiment": "Bullish",
-      "score": 0.379,
+      "score": 0.281,
       "emoji": "🟢",
       "impact": "high"
     },
     {
-      "source": "CNBC Economy",
-      "title": "YouTube membayar $415 juta untuk menayangkan Oscar dalam kontrak multi-tahun",
-      "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
-      "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
-      "published": "04 Dec 2026 06:08 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
+      "source": "MarketWatch",
+      "title": "Apa yang Warren Buffett dapat ajarkan kepada keluarga tentang perencanaan harta benda",
+      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+      "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
+      "published": "05 Dec 2026 20:08 WIB",
+      "sentiment": "Bullish",
+      "score": 0.073,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "CNBC World",
+      "title": "Warren Buffett dimakamkan dalam 'upacara kecil', menurut AP",
+      "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+      "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
+      "published": "05 Dec 2026 20:40 WIB",
+      "sentiment": "Bearish",
+      "score": -0.08,
+      "emoji": "🔴",
       "impact": "high"
     },
     {
@@ -275,7 +346,7 @@
       "impact": "high"
     },
     {
-      "source": "CNBC World",
+      "source": "CNBC Markets",
       "title": "‘Perlindungan penyangga perekonomian dunia semakin menipis’ seiring dengan peringatan OECD bahwa aksi jual AI dapat menghambat pertumbuhan global",
       "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
       "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
@@ -284,61 +355,6 @@
       "score": -0.935,
       "emoji": "🔴",
       "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Mengapa eksklave Kaliningrad Rusia kembali menjadi sorotan sebagai titik nyala NATO",
-      "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
-      "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
-      "published": "04 Dec 2026 23:56 WIB",
-      "sentiment": "Bearish",
-      "score": -0.296,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Chip Nvidia membantu melatih AI satelit Tiongkok. Kemudian Iran menggunakannya untuk menyerang AS.",
-      "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
-      "published": "04 Dec 2026 01:01 WIB",
-      "sentiment": "Bearish",
-      "score": -0.557,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Para pemimpin dunia usaha memperingatkan bahwa ledakan AI akan meninggalkan warga kulit hitam Amerika",
-      "url": "https://www.cnbc.com/2026/12/04/ai-black-workers-jobs.html",
-      "summary": "Business leaders expressed concern this week about the human impact of artificial intelligence, especially on minority communities.",
-      "published": "05 Dec 2026 04:24 WIB",
-      "sentiment": "Bullish",
-      "score": 0.322,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Sidang brutal Jensen Huang di kongres hanyalah permulaan bagi Nvidia. Inilah yang terjadi selanjutnya",
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-      "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
-      "published": "04 Dec 2026 19:26 WIB",
-      "sentiment": "Bearish",
-      "score": -0.823,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "‘Anda menjual habis negara Anda’: Enam kesimpulan dari sidang Senat CEO Nvidia",
-      "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
-      "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
-      "published": "04 Dec 2026 05:08 WIB",
-      "sentiment": "Bullish",
-      "score": 0.691,
-      "emoji": "🟢",
-      "impact": "low"
     },
     {
       "source": "CNBC Markets",
