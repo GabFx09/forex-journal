@@ -1,5 +1,5 @@
 {
-  "generated": "06 Dec 2026 07:01 WIB",
+  "generated": "06 Dec 2026 22:01 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
@@ -7,90 +7,89 @@
     {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.411,
-      "count": 24
+      "score": -0.441,
+      "count": 7
     },
     {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.411,
-      "count": 24
+      "score": -0.441,
+      "count": 7
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.358,
-      "count": 20
+      "score": -0.492,
+      "count": 6
     },
     {
       "pair": "EUR/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.087,
+      "score": 0.139,
       "count": 4
     },
     {
       "pair": "GBP/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.42,
+      "score": 0.43,
       "count": 3
-    },
-    {
-      "pair": "CAD/JPY",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.718,
-      "count": 1
-    },
-    {
-      "pair": "NOK/SEK",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.718,
-      "count": 1
     }
   ],
   "items": [
-    {
-      "source": "ForexLive",
-      "title": "Nasdaq Composite dan Nasdaq 100 mendorong lebih rendah menuju support. Level apa yang penting dan mengapa?",
-      "url": "https://investinglive.com/stocks/the-nasdaq-composite-and-nasdaq-100-are-pushing-lower-into-support-what-levels-are-key-and-why/",
-      "summary": "Lower Treasury yields offer little relief for tech after a weaker-than-expected jobs report. The Nasdaq Composite and Nasdaq 100 are testing levels that will help define the bias and risk going forward. Both Nasdaq indices are trading lower as traders weigh concerns over AI growth, national security",
-      "published": "04 Dec 2026 22:11 WIB",
-      "sentiment": "Bullish",
-      "score": 0.612,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Kaisar tidak mengenakan pakaian",
-      "url": "https://investinglive.com/central-banks/the-emperor-is-wearing-no-clothes/",
-      "summary": "On a day like today, you have to take a step back and think about the insane timeline that we live in, where anything goes and everything is normalized. Yesterday, Donald Trump recounted an extraordinary phone call from Federal Reserve Chairman Kevin Warsh. \"I received a call this morning from Kevin",
-      "published": "04 Dec 2026 21:06 WIB",
-      "sentiment": "Bullish",
-      "score": 0.519,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Dikunci dan dimuat untuk non-farm payrolls edisi November",
-      "url": "https://investinglive.com/news/locked-and-loaded-for-the-november-edition-of-non-farm-payrolls/",
-      "summary": "It's the final countdown to another edition of non-farm payrolls, with the report due at the top of the hour. The latest drama is Trump reporting that he spoke with Kevin Warsh yesterday and that he's seeing great economic numbers and there has 'never been anything like it'. That has some thinking t",
-      "published": "04 Dec 2026 20:12 WIB",
-      "sentiment": "Bullish",
-      "score": 0.796,
-      "emoji": "🟢",
-      "impact": "high"
-    },
     {
       "source": "Investing.com Forex",
       "title": "Warga negara Australia dan Afrika Selatan termasuk di antara delapan orang yang tewas dalam serangan tambang emas Barrick di Pakistan",
       "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
       "summary": "",
-      "published": "06 Dec 2026 05:54 WIB",
+      "published": "06 Dec 2026 19:48 WIB",
       "sentiment": "Bearish",
       "score": -0.902,
       "emoji": "🔴",
       "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "CEO Northrop Grumman Mengatakan AS Harus Bersiap Menghadapi Berbagai Konflik",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
+      "summary": "Northrop Grumman Chair, CEO and President Kathy Warden tells Bloomberg’s David Gura in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that the US must maintain its strategic deterrent while investing in the military capabilities needed to respond to sim",
+      "published": "06 Dec 2026 21:29 WIB",
+      "sentiment": "Bearish",
+      "score": -0.732,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Panglima Angkatan Laut Mengatakan Tiongkok Mengawasi Operasi AS di Iran",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/navy-chief-says-china-is-watching-us-iran-operations-video",
+      "summary": "Acting US Navy Secretary Hung Cao tells Bloomberg’s David Gura at the Reagan National Defense Forum in an interview featured on Bloomberg This Weekend with hosts Christina Ruffini and Tim Stenovec that China is closely watching US military operations around Iran as the Navy works to rebuild its flee",
+      "published": "06 Dec 2026 21:11 WIB",
+      "sentiment": "Netral",
+      "score": 0.048,
+      "emoji": "⚪",
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Kongres Memeriksa Kesenjangan dalam Pengawasan Chip Nvidia",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-06/congress-examines-gaps-in-nvidia-chip-oversight-video",
+      "summary": "Republican Senator Mike Rounds of South Dakota tells Bloomberg This Weekend’s David Gura that he wants answers about an 18-month delay in the Commerce Department’s investigation into the potential diversion of Nvidia chips to China, as CEO Jensen Huang prepares for another congressional hearing. In ",
+      "published": "06 Dec 2026 20:31 WIB",
+      "sentiment": "Bearish",
+      "score": -0.318,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Selloff Pembangun Rumah Inggris Mendapat Penjual Pendek £192 Juta dalam Seminggu",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+      "summary": "Short sellers profited from a rout in UK homebuilders last week, as a series of company warnings and mounting concerns over the housing market weighed on the sector.",
+      "published": "06 Dec 2026 16:50 WIB",
+      "sentiment": "Bearish",
+      "score": -0.054,
+      "emoji": "🔴",
+      "impact": "high"
     },
     {
       "source": "Bloomberg Markets",
@@ -104,48 +103,15 @@
       "impact": "medium"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Mantan Duta Besar Mempertimbangkan Strategi Global Trump",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
-      "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speakin",
-      "published": "05 Dec 2026 22:11 WIB",
+      "source": "BBC World",
+      "title": "Panglima militer Hamas tewas dalam serangan Gaza semalam",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "published": "06 Dec 2026 19:17 WIB",
       "sentiment": "Bearish",
-      "score": -0.911,
+      "score": -0.931,
       "emoji": "🔴",
       "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Visi Pertahanan Trump Menghadapi Kongres yang Terpecah",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/trump-s-defense-vision-meets-a-divided-congress-video",
-      "summary": "On Bloomberg This Weekend, David Gura reports from the Reagan National Defense Forum on President Donald Trump’s push for a $1.5 trillion defense budget, his focus on AI chips in the US rivalry with China and his selection of Mike Waltz as press secretary. Gura, a host of Bloomberg This Weekend alon",
-      "published": "05 Dec 2026 20:15 WIB",
-      "sentiment": "Bullish",
-      "score": 0.542,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Investor Meninggalkan Keputusan Saham Eropa yang Bullish dan Terbakar",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-      "summary": "Coming into 2026, global money managers were primed for a big rally in European stocks. Then the Iran war hit, oil prices soared and, nearly overnight, sentiment soured. Fearful that the energy spike would throttle the continent’s already fragile economies, they yanked billions of dollars from the r",
-      "published": "05 Dec 2026 16:00 WIB",
-      "sentiment": "Bearish",
-      "score": -0.718,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Google News Geopolitik",
-      "title": "Pratinjau Pemilu Italia - FOREX.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnNDJBTS1kb0Z1OW5XNWhLRjBZb25OQUkzRVpPTDR5MmRHWDdiVW5BN2czd3VRRXR6bHp4bm1qbWlxdVFfS04xVVZabkhNOXFzYS1fU2RoMzBEN0ZpdWJfMzhjZVNZb2xVSEpaaW8yS1BOazBhUkhFd2czZw?oc=5",
-      "summary": "Italian Election Preview FOREX.com",
-      "published": "04 Dec 2026 23:51 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "medium"
     },
     {
       "source": "BBC World",
@@ -163,7 +129,7 @@
       "title": "Tiga orang asing di antara delapan orang yang tewas dalam serangan militan di tambang Pakistan",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "published": "06 Dec 2026 06:09 WIB",
+      "published": "06 Dec 2026 10:21 WIB",
       "sentiment": "Bearish",
       "score": -0.973,
       "emoji": "🔴",
@@ -171,12 +137,23 @@
     },
     {
       "source": "BBC World",
-      "title": "Hizbullah mengatakan mereka meluncurkan gerakan politik untuk mempertahankan keberadaannya",
+      "title": "Hizbullah mengatakan mereka meluncurkan kampanye politik untuk mempertahankan keberadaannya",
       "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
       "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
       "published": "06 Dec 2026 01:55 WIB",
       "sentiment": "Bearish",
       "score": -0.134,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "BBC berbicara kepada jurnalis yang menyaksikan eksekusi regu tembak Fort Hood",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Texas.",
+      "published": "06 Dec 2026 09:39 WIB",
+      "sentiment": "Bearish",
+      "score": -0.852,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -192,180 +169,70 @@
       "impact": "low"
     },
     {
-      "source": "BBC World",
-      "title": "Apa yang kita ketahui tentang kecelakaan mematikan di pusat nuklir Rusia",
-      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-      "published": "04 Dec 2026 21:19 WIB",
-      "sentiment": "Bearish",
-      "score": -0.923,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "'Tidak ada cara untuk bersiap': Orang Amerika yang telah menyaksikan eksekusi regu tembak",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
-      "published": "05 Dec 2026 15:54 WIB",
-      "sentiment": "Bearish",
-      "score": -0.986,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
       "source": "BBC Top Stories",
-      "title": "Kepala MI6 menuduh Rusia melakukan sabotase, pembunuhan dan serangan dunia maya",
-      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-      "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
-      "published": "05 Dec 2026 19:57 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "BBC Top Stories",
-      "title": "Dua pria tewas di persimpangan Channel setelah kematian gadis itu",
-      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
-      "published": "06 Dec 2026 01:59 WIB",
-      "sentiment": "Bearish",
-      "score": -0.912,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "BBC Top Stories",
-      "title": "Warren Buffett menghasilkan miliaran dolar - inilah yang dapat Anda pelajari dari pendekatannya terhadap uang",
-      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "published": "05 Dec 2026 08:32 WIB",
-      "sentiment": "Bearish",
-      "score": -0.08,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Bagaimana Google Maps mengecewakan warga Palestina",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-      "summary": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
-      "published": "06 Dec 2026 05:38 WIB",
-      "sentiment": "Bearish",
-      "score": -0.353,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Ketika F-16 jatuh di dekat Hormuz, berapa banyak pesawat AS yang terkena dampak perang Iran?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
-      "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
-      "published": "06 Dec 2026 05:16 WIB",
-      "sentiment": "Bearish",
-      "score": -0.999,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Identitas nasional Iran dalam menghadapi Perang AS-Israel",
-      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
-      "summary": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
-      "published": "06 Dec 2026 04:11 WIB",
-      "sentiment": "Bearish",
-      "score": -0.912,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Apakah pengaruh Iran melemah di Irak?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-      "summary": "Drive for state control of oil and arms rises tension with Tehran.",
-      "published": "06 Dec 2026 03:06 WIB",
-      "sentiment": "Bearish",
-      "score": -0.717,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Pemerintah Serbia berikutnya tidak akan menghentikan ekspor senjata ke Israel, kata gerakan mahasiswa",
-      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-      "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-      "published": "06 Dec 2026 02:56 WIB",
-      "sentiment": "Bearish",
-      "score": -0.807,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Luigi Mangione mengatakan dia 'bukan pahlawan' saat dia meminta hukuman penjara 25 tahun",
-      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
-      "summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
-      "published": "06 Dec 2026 02:35 WIB",
+      "title": "Pemimpin Senat Demokrat Chuck Schumer tidak akan mencalonkan diri kembali pada tahun 2028",
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+      "published": "06 Dec 2026 19:50 WIB",
       "sentiment": "Bullish",
-      "score": 0.26,
+      "score": 0.572,
       "emoji": "🟢",
-      "impact": "high"
+      "impact": "medium"
     },
     {
       "source": "Al Jazeera",
-      "title": "Forum Doha 2026: Bisakah kepercayaan global dibangun kembali?",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
-      "summary": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
-      "published": "06 Dec 2026 02:34 WIB",
-      "sentiment": "Bearish",
-      "score": -0.619,
-      "emoji": "🔴",
-      "impact": "high"
+      "title": "Le Pen akan bertemu Meloni: Bisakah kelompok sayap kanan Eropa bersatu?",
+      "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss",
+      "summary": "The French politician’s visit to Rome comes ahead of crucial elections in France and Italy next year.",
+      "published": "06 Dec 2026 20:56 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "medium"
     },
     {
       "source": "Al Jazeera",
-      "title": "Angkatan Darat AS mengeksekusi pria bersenjata di Fort Hood, Nidal Hasan, dengan regu tembak",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-      "summary": "Hasan’s execution was the US military’s first by firing squad since 1945.",
-      "published": "06 Dec 2026 02:24 WIB",
-      "sentiment": "Bearish",
-      "score": -0.586,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Sembilan orang tewas dalam serangan separatis Baloch di tambang Pakistan",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-      "summary": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
-      "published": "06 Dec 2026 02:17 WIB",
+      "title": "Australia mengingat korban penembakan Bondi, hampir satu tahun kemudian",
+      "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+      "summary": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks.",
+      "published": "06 Dec 2026 20:02 WIB",
       "sentiment": "Bearish",
       "score": -1.0,
       "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "WHO memperingatkan kekerasan di Kongo membuat upaya pemberantasan Ebola ‘hampir tidak mungkin’ dilakukan",
+      "url": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+      "summary": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
+      "published": "06 Dec 2026 19:49 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Apakah Iran menggunakan penyelundup teluk Oman sebagai kedok untuk menyerang kapal Hormuz?",
+      "url": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
+      "summary": "Attacks near Oman's Khasab have surged since October, with Iranian craft reportedly hiding among smugglers' speedboats.",
+      "published": "06 Dec 2026 19:19 WIB",
+      "sentiment": "Bearish",
+      "score": -0.896,
+      "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Kebakaran besar melanda dua gudang di St Louis",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
-      "summary": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis's Near North Riverfront neighbourhood.",
-      "published": "06 Dec 2026 02:06 WIB",
+      "title": "Warga New York menuntut keadilan setelah koki Tiongkok meninggal karena serangan kereta bawah tanah",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
+      "summary": "New Yorkers demand justice after Chinese chef dies from subway attack",
+      "published": "06 Dec 2026 18:50 WIB",
       "sentiment": "Bearish",
-      "score": -0.943,
+      "score": -0.183,
       "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Inilah yang menanti Berkshire Hathaway setelah meninggalnya Warren Buffett, investor legendaris dan penggemar MarketWatch",
-      "url": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
-      "summary": "Also in Weekend Reads: What’s ahead for the Nvidia saga, cybersecurity ups and downs, and advice from the Moneyist.",
-      "published": "05 Dec 2026 20:24 WIB",
-      "sentiment": "Bearish",
-      "score": -0.208,
-      "emoji": "🔴",
-      "impact": "high"
+      "impact": "low"
     },
     {
       "source": "CNBC World",
@@ -373,50 +240,6 @@
       "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
       "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
       "published": "06 Dec 2026 00:47 WIB",
-      "sentiment": "Bearish",
-      "score": -0.08,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Trump mengatakan dia 'tidak melihat adanya tindak pidana' dalam kesaksian Huang, dan ingin Kongres segera menyelesaikan dengar pendapatnya",
-      "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
-      "published": "04 Dec 2026 23:50 WIB",
-      "sentiment": "Bearish",
-      "score": -0.226,
-      "emoji": "🔴",
-      "impact": "medium"
-    },
-    {
-      "source": "CNBC World",
-      "title": "TSMC menambah $100 miliar untuk pembangunan pembuatan chip di Arizona menjelang pidato Trump",
-      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-      "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
-      "published": "05 Dec 2026 05:03 WIB",
-      "sentiment": "Bullish",
-      "score": 0.193,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "‘Perlindungan penyangga perekonomian dunia semakin menipis’ seiring dengan peringatan OECD bahwa aksi jual AI dapat menghambat pertumbuhan global",
-      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
-      "published": "04 Dec 2026 20:57 WIB",
-      "sentiment": "Bearish",
-      "score": -0.935,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Trump mengatakan dia menerima panggilan telepon dari Warsh menjelang pertemuan Fed",
-      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "summary": "Trump said the pair discussed the economy and the labor market.",
-      "published": "04 Dec 2026 20:25 WIB",
       "sentiment": "Bearish",
       "score": -0.08,
       "emoji": "🔴",
