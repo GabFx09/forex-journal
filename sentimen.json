@@ -1,30 +1,24 @@
 {
-  "generated": "05 Dec 2026 22:01 WIB",
+  "generated": "06 Dec 2026 07:01 WIB",
   "summary": {
-    "total": 81,
-    "bullish": 28,
-    "bearish": 43,
-    "netral": 10,
-    "avg_score": -0.1364,
+    "total": 72,
+    "bullish": 19,
+    "bearish": 45,
+    "netral": 8,
+    "avg_score": -0.2627,
     "overall": "Bearish",
     "currency_impact": [
       {
         "currency": "USD",
         "sentiment": "Netral",
-        "score": -0.025,
-        "count": 16
+        "score": -0.049,
+        "count": 7
       },
       {
         "currency": "EUR",
         "sentiment": "Bearish",
-        "score": -0.162,
+        "score": -0.325,
         "count": 3
-      },
-      {
-        "currency": "GBP",
-        "sentiment": "Bearish",
-        "score": -0.082,
-        "count": 2
       },
       {
         "currency": "JPY",
@@ -33,9 +27,9 @@
         "count": 1
       },
       {
-        "currency": "AUD",
+        "currency": "CAD",
         "sentiment": "Bullish",
-        "score": 0.17,
+        "score": 0.08,
         "count": 1
       }
     ]
@@ -207,17 +201,6 @@
       "impact": "high"
     },
     {
-      "source": "ForexLive",
-      "title": "Bagaimana distribusi perkiraan NFP AS?",
-      "url": "https://investinglive.com/news/what-is-the-distribution-of-forecasts-for-the-us-nfp-3/",
-      "summary": "The ranges of estimates are important in terms of market reaction because when the actual data deviates from the expectations, it creates a surprise effect. Another important input in market's reaction is the distribution of forecasts. In fact, although we can have a range of estimates, most forecas",
-      "published": "04 Dec 2026 18:31 WIB",
-      "sentiment": "Bullish",
-      "score": 0.7,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
       "source": "FXStreet",
       "title": "Emas rebound di atas $3.700 setelah data Nonfarm Payrolls AS mengecewakan - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcWF6WlY3YWRTcjAzUFZyelRqWWhod2lDOVJFZ0V4M3VwLVc4S01pUTNzZ0l5VnlBOFM5azFteW96Ynp2dFhiam1VLXhBNkJHbWxlOWFOZG41Y2VDYW41eWMtY3dyU3hLZ3JRUXlhVU04MFEwYjAtRS1IM094NlVCQXFMa1phRFNwNkMyXy02WjJDdVdESkZwRGFRQzdnOEN5ekRWZTNuVERxd3lSa1pEbzJjTV9HTl9RVmww?oc=5",
@@ -226,17 +209,6 @@
       "sentiment": "Bearish",
       "score": -0.751,
       "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Perkiraan Harga Indeks Dolar AS: Pergerakan lebih lanjut bergantung pada data NFP AS - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObXhyd3VORF9mWjJzRy1CQk01bG1ZTDU3WVYwbkI3TXNmWk50blJfa3hEYzZDMlR4MXltdGM2Yk1IZVlwZndoSjVTU3d4QzlSUWgyNy1ES0FycFlSajByRmJ2SkJGNWFNaFlJVTluYkN0MDd2N240WFpHZUgyNnlVakF2SmtYSm02elhsWkNBMXc5ZWtmMDA4NC1udGN6MzI1T0JqUzJTZEdjNk5JLU9OZVhB?oc=5",
-      "summary": "US Dollar Index Price Forecast: Further movement hinges on US NFP data FXStreet",
-      "published": "04 Dec 2026 18:21 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
       "impact": "high"
     },
     {
@@ -252,61 +224,6 @@
     },
     {
       "source": "FXStreet",
-      "title": "Perkiraan Harga AUD/USD: Harapan perpanjangan jeda RBA melemahkan Dolar Australia - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVjhyU1AtZVFVbGd5NTlHUjZYcTF1RnYtQzdfcDFHUEkyY0trUWhWNXB3ZkpQOHo2dEZQZEZDZGRTekpjSjBpZXV2YXp6OEM0RS0wQkE5UVhyRklqSVNHeHpCMWJ1MDliVlV2bHpLSVlkMGlGaXRnUmtFV0U0RjBxX3dtLXpyakQtekV5VHdTVWJBRmJoeVRRSEwybUtPOWpsT2lVcmhCUTRuTTZWd2tyQl9YR1NSb0llWUYyYg?oc=5",
-      "summary": "AUD/USD Price Forecast: Hopes of RBA’s extended pause weakens Australian Dollar FXStreet",
-      "published": "04 Dec 2026 14:36 WIB",
-      "sentiment": "Bullish",
-      "score": 0.17,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Harga Emas di India: Harga pada 4 Desember - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTEpfcW9nQ3V2VC1TVkNrU2h3TFlBVldzbHMzczlHRU8xazVwQ1FZSUhtMlhVc0E0SDlQcVA0RjhXRTl3UU9PU1dmckpOS0V4T0JFc2FwajI4Y0lWLWFoUDBoNTlmc3cwOEFCQkZkQTZTTEZrSEE1WmN3ako2ZGwtNHAxSmlGUzhocDNIb2U0d0lRd0JFbnpLd2s4UWpiT2xKTzllcjZB?oc=5",
-      "summary": "Gold price in India: Rates on December 4 FXStreet",
-      "published": "04 Dec 2026 18:49 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Perkiraan Harga EUR/USD: Sisi Bawah Kemungkinan Akan Berlanjut Menuju 1,0733 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTF9SUzNXWUtMZW9NQ3V1NzBUY0pYLTNuTGRqVW52M0liRWxWem1GNmZ3OGtCUW5qcEtmSHpRakFoOWpzSFB3WGpJckFsZGNfNFYtMFoxbmxfMk1IbXdyYkhpd2E2ODUtcE1ZMjJXbGlVaHV4R1FFS2UwWGdGTER3SnVfMXFwSGhzN2FZMml3NG50UUpQbjFRTmFhRHVCTWdRTHNqMQ?oc=5",
-      "summary": "EUR/USD Price Forecast: Downside likely extend towards 1.0733 FXStreet",
-      "published": "04 Dec 2026 12:40 WIB",
-      "sentiment": "Bearish",
-      "score": -0.233,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Forex Hari Ini: Dolar AS mengkonsolidasikan kenaikan menjelang data ketenagakerjaan penting - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVTBuclhUa0M0RzZGLTBVSWtkbGV6WmFrRDJVNkF2SWY3bjhyNDZLTmdGYXNxSlNISWpyeUJFN2stLUZ4cXhFN3hNd0FCdHhKQmtXLUdnVU5JSjVCUjVpZ0c3ME9GNTlMSzg1T3FvbXdfS2ZxYzNUU0xTQVNVT1drczJVTWpQZWhSZHdjR0N4dU1aXzNFRVpxOWwyZFhpY1NjVjczNVlaVEtaS191emp2UEtvQVhscEg2?oc=5",
-      "summary": "Forex Today: US Dollar consolidates gains ahead of critical employment data FXStreet",
-      "published": "04 Dec 2026 14:19 WIB",
-      "sentiment": "Bullish",
-      "score": 0.132,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Mengapa data payroll AS yang lebih lemah mungkin tidak menggagalkan reli Dolar AS - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcDViRG9rNEdiWjU3enRyQlFocXBiZ3JEYUtBZFE1SFJyTURxQmJQWFFMQk5hdDZNc0h2YUZ3cFZ5czk2SnRQNzVaLTdMUVd6VzFRZkg5YXVfR09zT01COW9oWkxaSDdBdU1aTkt1Z2NGUmpNazQydDZNMFI0Y25oUW1WaHZQSENfTjA0aHJKbVpYdlJ6Sm5yRlFTYmZUcUlGcTdJYmthcw?oc=5",
-      "summary": "Why softer US payrolls may not derail the US Dollar rally FXStreet",
-      "published": "04 Dec 2026 19:48 WIB",
-      "sentiment": "Bullish",
-      "score": 0.497,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "FXStreet",
       "title": "Dolar AS: Payrolls ditetapkan untuk mendukung ekspektasi kenaikan suku bunga Fed - ING - FXStreet",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGdLbmZKOExDWmJJbmlWZ0pBdEpPME1JcnVCNkI2WEgyb0pyN2w4STBEUEVvZnNMSDk3YXpMWUROYVdKaFUzQVZpSWVKTXRYcTVZZjY1T3JIeWtlMG9zVW85RTNtRVJ6UFJ3WHh3bmJBeGVHYUR4NHQybFpqYVhUNTNCVXN0cmd1RXF3aE96QVpfTGVJNW9PSTFzcXBIcUdSbV83WA?oc=5",
       "summary": "US Dollar: Payrolls set to support Fed hike expectations - ING FXStreet",
@@ -317,48 +234,81 @@
       "impact": "low"
     },
     {
-      "source": "FXStreet",
-      "title": "Dolar AS: Kejutan payroll membentuk arah awal - MUFG - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkNmQlAyMlpHSnZyRE5NVWdUNWRuOThhZ3dna3F3aWF3NEFKQWI0VGhackF1dXNxUXJKaGVvWTFpMFBzMUtRbllCT1hqc2dxYUhxeGVGdTRJYkVyaWNGSy1DRWxfTTNib2RMMThVN0JiZWNaQjN2d05pX0s5MXhxd09LdUQxNmNPUGdkQzJJRjU5NEdjejVYdDBBMlFWN05q?oc=5",
-      "summary": "US Dollar: Payroll surprises shape initial direction - MUFG FXStreet",
-      "published": "04 Dec 2026 16:55 WIB",
+      "source": "Investing.com Forex",
+      "title": "Warga negara Australia dan Afrika Selatan termasuk di antara delapan orang yang tewas dalam serangan tambang emas Barrick di Pakistan",
+      "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+      "summary": "",
+      "published": "06 Dec 2026 05:54 WIB",
+      "sentiment": "Bearish",
+      "score": -0.902,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Investing.com Forex",
+      "title": "OpenAI, Anthropic mempercepat upaya mencegah serangan kriptografi",
+      "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
+      "summary": "",
+      "published": "06 Dec 2026 01:48 WIB",
+      "sentiment": "Bearish",
+      "score": -0.501,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Investing.com Forex",
+      "title": "Anthropic dan OpenAI mengatakan model AI menemukan kelemahan enkripsi",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-say-ai-models-found-encryption-flaws-5069107",
+      "summary": "",
+      "published": "06 Dec 2026 01:17 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "low"
+    },
+    {
+      "source": "Investing.com Forex",
+      "title": "Peretas yang terkait dengan Tiongkok berada di balik pelanggaran yang didukung AI di lembaga-lembaga AS, lapor NYT",
+      "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+      "summary": "",
+      "published": "06 Dec 2026 00:54 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "low"
+    },
+    {
+      "source": "Investing.com Forex",
+      "title": "Mercedes-Benz menandatangani kesepakatan investasi Jerman senilai €7 miliar dengan serikat pekerja",
+      "url": "https://www.investing.com/news/stock-market-news/mercedesbenz-seals-7-bln-german-investment-deal-with-unions-5069078",
+      "summary": "",
+      "published": "06 Dec 2026 00:33 WIB",
       "sentiment": "Bullish",
-      "score": 0.421,
+      "score": 0.08,
       "emoji": "🟢",
       "impact": "low"
     },
     {
-      "source": "FXStreet",
-      "title": "Perkiraan Harga GBP/USD: Penjual Menggoda 1,2950, ​​Terendah April 2025 karena Fokus Tetap Pada NFP AS - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3o5ZE1NY2V1OTRNdGxZcmZOSFhWYTNrSnN5c2JOcmRRTmpMSVFuTG1vbU5uMG04SEhIOUZ1ZHQwbEJKcTZ0ZTh2QU8xcVlQQXRtMGZEUXoydmo1Z0FNRWNFSjRNR3BLbGhhNEI0blhHanBlbGxDNk92bHpiZHdiaFRkd2VzYm1uajl6SlJBRDh4VHRGNFFNMDFnVmtXeGJ2bk9Cdmc4R1k4SjRBaXNyaGFjNVVCY21JZjhpS0E5cXNLR1h2ZTVpRHlB?oc=5",
-      "summary": "GBP/USD Price Forecast: Bears flirt with 1.2950, April 2025 low as focus remains on US NFP FXStreet",
-      "published": "04 Dec 2026 11:57 WIB",
-      "sentiment": "Bearish",
-      "score": -0.494,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Pound mencapai terendah baru 20-bulan dengan Dolar AS menguat menjelang rilis NFP - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWmNHOElQcG9hb2xLUmw1cEhscFNZckM2NG5nWjltTktxQ0tpdEk0NmNzWmFwZmZYUlZsLVdSMmJhLTJ2cHBsaXgtTVdhV3VVZUNOQUJqRW9UYUFuVUVZN29WMnU4azRnVFBQS1p0ckxObDBnVVJPd0lVbHhxODNvcVlmX0doSFV6SFJyQ0g4VGppZjU3ME9mQkhtSVlxUThycDlGbzE3WWNYdklEbmZWWXNQWUJPWjBmVDhFNHBuTQ?oc=5",
-      "summary": "Pound hits fresh 20-month lows with US Dollar rallying ahead of the NFP release FXStreet",
-      "published": "04 Dec 2026 15:18 WIB",
-      "sentiment": "Bullish",
-      "score": 0.33,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Dolar AS: Prospek kenaikan suku bunga Fed bertahan menjelang NFP - Danske Bank - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemxVaU5laXNVYWdoSWp4dWw4TmNkTFg4SmNHelJKWWxKaXBHTENHYWVyTVdIcTR6Q1NEODFSNG5kNlRDQ2RDSUUwdDRicnBvWVpqanJ4a3V4dExFRWZ1MnBtOGZZOEFXSFFxTDZmaWZGcDNQb29sQ0FvVzF3N25TVWh1a1BuM3pNTm1TWU5WcVNGRFJ5VFpMRXRTdm9TZVcxd2c?oc=5",
-      "summary": "US Dollar: Fed hike outlook holds ahead of NFP - Danske Bank FXStreet",
-      "published": "04 Dec 2026 16:09 WIB",
+      "source": "Investing.com Forex",
+      "title": "Saham Investing.com yang perlu diperhatikan minggu depan: 7–11 Desember 2026",
+      "url": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
+      "summary": "",
+      "published": "05 Dec 2026 22:59 WIB",
       "sentiment": "Netral",
       "score": 0.0,
       "emoji": "⚪",
-      "impact": "high"
+      "impact": "low"
+    },
+    {
+      "source": "Investing.com Forex",
+      "title": "Musk mengatakan harga sewa chip AI dalam jumlah besar meningkat seiring dengan turunnya tarif klaster kecil",
+      "url": "https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
+      "summary": "",
+      "published": "05 Dec 2026 22:58 WIB",
+      "sentiment": "Bearish",
+      "score": -0.08,
+      "emoji": "🔴",
+      "impact": "low"
     },
     {
       "source": "Investing.com Forex",
@@ -394,83 +344,6 @@
       "impact": "low"
     },
     {
-      "source": "Investing.com Forex",
-      "title": "NHTSA menutup petisi penarikan akselerasi Tesla yang tidak diinginkan",
-      "url": "https://www.investing.com/news/stock-market-news/nhtsa-closes-tesla-unintended-acceleration-recall-petition-5068930",
-      "summary": "",
-      "published": "05 Dec 2026 19:41 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "Investing.com Forex",
-      "title": "AS menolak petisi yang meminta penarikan kembali 2,2 juta kendaraan Tesla atas klaim akselerasi",
-      "url": "https://www.investing.com/news/stock-market-news/us-rejects-petition-seeking-recall-of-22-million-tesla-vehicles-over-acceleration-claims-5068929",
-      "summary": "",
-      "published": "05 Dec 2026 19:36 WIB",
-      "sentiment": "Bearish",
-      "score": -0.494,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Investing.com Forex",
-      "title": "Kapan AI akan memecahkan enkripsi saat ini? Analis membagikan perkiraannya",
-      "url": "https://www.investing.com/news/stock-market-news/when-will-ai-break-todays-encryption-analyst-shares-his-forecast-5068910",
-      "summary": "",
-      "published": "05 Dec 2026 19:14 WIB",
-      "sentiment": "Bullish",
-      "score": 0.296,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Investing.com Forex",
-      "title": "Bank Dunia bertujuan untuk menyamai rekor putaran pendanaan sebesar $100 miliar untuk negara-negara termiskin",
-      "url": "https://www.investing.com/news/stock-market-news/world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations-5068908",
-      "summary": "",
-      "published": "05 Dec 2026 19:06 WIB",
-      "sentiment": "Bearish",
-      "score": -0.542,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Investing.com Forex",
-      "title": "Militan membunuh 5 orang di tambang emas Barrick di Pakistan, sandera asing ditahan, 950 diselamatkan",
-      "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-      "summary": "",
-      "published": "05 Dec 2026 18:54 WIB",
-      "sentiment": "Bearish",
-      "score": -0.44,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Investing.com Forex",
-      "title": "Mangione meminta hukuman tidak lebih dari 25 tahun kepada hakim AS atas pembunuhan CEO",
-      "url": "https://www.investing.com/news/stock-market-news/luigi-mangione-suggests-25year-sentence-for-health-insurance-ceo-killing-5068817",
-      "summary": "",
-      "published": "05 Dec 2026 18:54 WIB",
-      "sentiment": "Bearish",
-      "score": -0.722,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Investing.com Forex",
-      "title": "Peretas yang terkait dengan Tiongkok berada di balik pelanggaran yang didukung AI di lembaga-lembaga AS, lapor NYT",
-      "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-      "summary": "",
-      "published": "05 Dec 2026 18:18 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
       "source": "Investing.com Economy",
       "title": "Surplus perdagangan Brasil meningkat 33% karena kenaikan harga minyak meningkatkan ekspor",
       "url": "https://www.investing.com/news/economic-indicators/brazils-trade-surplus-rises-33-as-higher-oil-prices-boost-exports-5067866",
@@ -493,15 +366,48 @@
       "impact": "medium"
     },
     {
-      "source": "Investing.com Economy",
-      "title": "PDB Irlandia naik 5,9% pada Q3 2026, permintaan domestik naik 0,5%",
-      "url": "https://www.investing.com/news/economic-indicators/ireland-gdp-rises-59-in-q3-2026-domestic-demand-up-05-93CH-5066967",
-      "summary": "",
-      "published": "04 Dec 2026 18:36 WIB",
-      "sentiment": "Bearish",
-      "score": -0.128,
-      "emoji": "🔴",
+      "source": "Bloomberg Markets",
+      "title": "Kepala Bank Sentral Filipina Tetap Terbuka untuk Kenaikan Lebih Lanjut",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
+      "summary": "Philippines Central Bank Governor Eli Remolona signaled that another interest-rate increase remains possible this month, saying policymakers are more concerned about the outlook for inflation than a recent easing in price pressures.",
+      "published": "05 Dec 2026 16:45 WIB",
+      "sentiment": "Bullish",
+      "score": 0.17,
+      "emoji": "🟢",
       "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Meloni Janjikan Bantuan Energi untuk Menyulut Kampanye Pemilu 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+      "summary": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
+      "published": "06 Dec 2026 03:22 WIB",
+      "sentiment": "Bullish",
+      "score": 0.718,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Mantan Duta Besar Mempertimbangkan Strategi Global Trump",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+      "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speakin",
+      "published": "05 Dec 2026 22:11 WIB",
+      "sentiment": "Bearish",
+      "score": -0.911,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Bagaimana Pendanaan $1 Triliun Berpikir Tentang Berinvestasi untuk Generasi",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
+      "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Anthropic, and why it also owns a short-line railroad that's been around for over 2",
+      "published": "05 Dec 2026 22:03 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
@@ -522,17 +428,6 @@
       "published": "05 Dec 2026 17:35 WIB",
       "sentiment": "Bullish",
       "score": 0.397,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Bank Sentral Filipina Mengatakan Mungkin Menaikkan Suku Bunga Acuan Lebih Lanjut",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-      "summary": "Philippines Central Bank Governor Eli Remolona said monetary authorities may raise the key interest rate further during a meeting later this month, but the extent will depend on how they view recent data.",
-      "published": "05 Dec 2026 16:45 WIB",
-      "sentiment": "Bullish",
-      "score": 0.25,
       "emoji": "🟢",
       "impact": "high"
     },
@@ -559,35 +454,24 @@
       "impact": "low"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Buffett: Investor yang Menggelontorkan Miliaran ke Bank Besar, Toko Furnitur, dan Segala Sesuatu di Antaranya",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
-      "summary": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, ",
-      "published": "05 Dec 2026 07:03 WIB",
+      "source": "Google News Forex",
+      "title": "Fed, Bank of Canada Akan Memulai Kenaikan Suku Bunga Akhir Tahun - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+      "summary": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes Bloomberg.com",
+      "published": "06 Dec 2026 04:00 WIB",
       "sentiment": "Bullish",
-      "score": 0.62,
+      "score": 0.08,
       "emoji": "🟢",
       "impact": "high"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Outlook Hongaria Diangkat di Fitch, Menyelesaikan Hat-Trick Pemeringkatan",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
-      "summary": "Hungary had its sovereign debt outlook raised to stable from negative at Fitch Ratings as Prime Minister Peter Magyar’s plan to cut the budget deficit and eventually adopt the euro brightened prospects for the eastern European Union nation.",
-      "published": "05 Dec 2026 05:15 WIB",
-      "sentiment": "Bearish",
-      "score": -0.421,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Google News Forex",
-      "title": "Bank sentral India menaikkan suku bunga lebih dari yang diharapkan karena inflasi mencapai level tertinggi dalam dua tahun – Malay Mail",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPanpqSHF3WjlVZG9SNWg2a0gyM0tiNlhMa2g2aS1mU0Rwc2toMmRSbTFMZl92Q2xxZDF2QkxXSmJ0aGJkUTJPUEtRaU1qOHFEcGdsZ3ZMUlFGcnFrU0Nza3pNVU9ETkxCTTlhRUlkQUxnbV9FWUJpQXRsaXQyUk12SUJVRHU0bHo2QTR4dUdScFMzVVF5M3h6ekJKc0hRX0NYVDRzb2pTZEE1NlNWbDR5UVBJODBZT2dOd1NNYS03TmJoOGs5UTFISk1Id2NoRklfYVpkN2JUU2dzMDlOWXdCbFZCLWrSAeoBQVVfeXFMUGdjemloT09kRGVjLWlvUGVHczJ0eWJOU2hqOG90ZE5WMmhqSmZwVkVNcHBWeWZGMXRnWkhoVERmR2R3QVF3SzNGSGVDQlZ3cGl6SVVydlBKUzR3OHZTNnY5bkc3V0V1ZWFkLXByOXJsUzN3Z0x3RlVPUGtVd0JZSTlHVWlfTU05amlUc1ZHUllycEJSczdvOXZBRHVtaF9ONWZfT1NzajBFZmxvUUtLcFQyVVBFUGJPTmRRWnNQTHFhTGl1LXZOcExrNEoxa1FkV0lIZjdEZnFmUldYQ0FNZ0ota01ac0wyRk53?oc=5",
-      "summary": "India’s central bank raises interest rates by more than expected as inflation hits two-year high Malay Mail",
-      "published": "04 Dec 2026 14:33 WIB",
+      "source": "Google News Geopolitik",
+      "title": "Pelarian dolar dari bank mencapai level tertinggi dalam setahun - Buenos Aires Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTWlsUGlvS3pSa29oUWNaTUs3N2JCYnYyRlNUNFhDVDNiQjQzcnZiNHpYVnV3Z2RWMlF4SnBiOXVpV2REczdkWDAwYmFXTVhiUjBwVkFBRUlhaTRjZkVVSnNEdTdER3dEZUoybkZscmZTVzJzY29zTmlESm5EMHJ4X01YV1dUSjJuSW1WTENMZmNVZV9aZDZQWDhxcEpjdU51N1ZlV9IBqgFBVV95cUxPaEVZV3NCLWVJdGlUeklXMzZ4SndVa0ppNVBjNi1jb0duUUFDek9RNjFraDJzOU5weHBud210ODA0WUo1NXNaVU83bV9sek8wSWtaQUpCRWFWMFkwcnlIYWtsM19lWlcteHZVNURzR0doMXZ0TFRoaUdaNGNmT0g2a2xmTUNJTmFKWjljMWhUeTF2TzR6RUN0bFAwbjBBaE41SUQ5Z29id3RRdw?oc=5",
+      "summary": "Dollar flight from banks reaches highest level in a year Buenos Aires Times",
+      "published": "05 Dec 2026 19:27 WIB",
       "sentiment": "Bullish",
-      "score": 0.718,
+      "score": 0.103,
       "emoji": "🟢",
       "impact": "low"
     },
@@ -604,56 +488,56 @@
     },
     {
       "source": "BBC World",
-      "title": "Lima orang tewas dan sandera asing ditangkap dalam serangan militan di tambang Pakistan",
+      "title": "Militer AS mengeksekusi penyerang Fort Hood dengan regu tembak",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "published": "06 Dec 2026 04:48 WIB",
+      "sentiment": "Bearish",
+      "score": -0.882,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Tiga orang asing di antara delapan orang yang tewas dalam serangan militan di tambang Pakistan",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "published": "05 Dec 2026 21:54 WIB",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "published": "06 Dec 2026 06:09 WIB",
       "sentiment": "Bearish",
-      "score": -0.902,
+      "score": -0.973,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "BBC World",
-      "title": "Biarkan AI berada di bawah kendali manusia atau berisiko punah, investor Anthropic memperingatkan",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-      "published": "05 Dec 2026 17:59 WIB",
-      "sentiment": "Netral",
-      "score": -0.007,
-      "emoji": "⚪",
-      "impact": "high"
-    },
-    {
-      "source": "BBC World",
-      "title": "'Tidak ada cara untuk bersiap': Orang Amerika yang telah menyaksikan eksekusi regu tembak",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "published": "05 Dec 2026 15:54 WIB",
+      "title": "Hizbullah mengatakan mereka meluncurkan gerakan politik untuk mempertahankan keberadaannya",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "published": "06 Dec 2026 01:55 WIB",
       "sentiment": "Bearish",
-      "score": -0.986,
+      "score": -0.134,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "BBC World",
-      "title": "Eksekusi penyerang Fort Hood akan dilanjutkan setelah Mahkamah Agung menolak memberikan penundaan",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "published": "05 Dec 2026 19:07 WIB",
+      "title": "Situs pajak Yunani untuk sementara ditutup karena serangan siber",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "published": "06 Dec 2026 03:16 WIB",
       "sentiment": "Bearish",
-      "score": -0.729,
+      "score": -0.208,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "BBC World",
-      "title": "Lima orang tewas dalam ledakan di pusat nuklir Rusia, kata para pejabat",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "published": "05 Dec 2026 01:19 WIB",
+      "title": "Saksikan: Apa yang kita ketahui tentang serangan terhadap tambang Pakistan",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "published": "06 Dec 2026 05:59 WIB",
       "sentiment": "Bearish",
-      "score": -0.925,
+      "score": -0.973,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -665,6 +549,28 @@
       "published": "04 Dec 2026 21:19 WIB",
       "sentiment": "Bearish",
       "score": -0.923,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "'Tidak ada cara untuk bersiap': Orang Amerika yang telah menyaksikan eksekusi regu tembak",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "published": "05 Dec 2026 15:54 WIB",
+      "sentiment": "Bearish",
+      "score": -0.986,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Pertanyaan baru yang diajukan oleh penyelidikan BBC atas kematian pasangan akibat keracunan limoncello",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "published": "05 Dec 2026 13:02 WIB",
+      "sentiment": "Bearish",
+      "score": -0.791,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -703,6 +609,28 @@
     },
     {
       "source": "BBC Top Stories",
+      "title": "OpenAI dan Anthropic mengatakan penemuan mereka memicu peringatan enkripsi AS",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "published": "06 Dec 2026 03:56 WIB",
+      "sentiment": "Bearish",
+      "score": -0.186,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Dua pria tewas di persimpangan Channel setelah kematian gadis itu",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "published": "06 Dec 2026 01:59 WIB",
+      "sentiment": "Bearish",
+      "score": -0.912,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
       "title": "Warren Buffett menghasilkan miliaran dolar - inilah yang dapat Anda pelajari dari pendekatannya terhadap uang",
       "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
       "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
@@ -713,103 +641,114 @@
       "impact": "high"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "Pertanyaan baru yang diajukan oleh penyelidikan BBC atas kematian pasangan akibat keracunan limoncello",
-      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
-      "published": "05 Dec 2026 13:02 WIB",
+      "source": "Al Jazeera",
+      "title": "Bagaimana Google Maps mengecewakan warga Palestina",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+      "summary": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
+      "published": "06 Dec 2026 05:38 WIB",
       "sentiment": "Bearish",
-      "score": -0.791,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Bagaimana kapal bisa melewati Bab al-Mandeb meski ada ancaman Houthi?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "summary": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
-      "published": "05 Dec 2026 21:15 WIB",
-      "sentiment": "Bullish",
-      "score": 0.497,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "PM Qatar mengatakan diplomasi membutuhkan keberanian, bukan kelemahan di Forum Doha",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-      "summary": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
-      "published": "05 Dec 2026 19:44 WIB",
-      "sentiment": "Bullish",
-      "score": 0.669,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Houthi Yaman menyerang pelabuhan Laut Merah Arab Saudi saat koalisi mengebom Sanaa",
-      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-      "summary": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
-      "published": "05 Dec 2026 19:31 WIB",
-      "sentiment": "Bearish",
-      "score": -0.86,
+      "score": -0.353,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Pesawat F-16 AS jatuh di dekat Hormuz: Apa yang terjadi dan bagaimana?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-      "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
-      "published": "05 Dec 2026 18:29 WIB",
+      "title": "Ketika F-16 jatuh di dekat Hormuz, berapa banyak pesawat AS yang terkena dampak perang Iran?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+      "published": "06 Dec 2026 05:16 WIB",
       "sentiment": "Bearish",
-      "score": -0.482,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "PM Qatar menyerukan dialog ‘untuk menyelamatkan nyawa’ di Timur Tengah dan sekitarnya",
-      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-      "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-      "published": "05 Dec 2026 18:11 WIB",
-      "sentiment": "Bullish",
-      "score": 0.494,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Bagaimana nasib Lebanon selanjutnya; bisakah Hizbullah bentrok dengan pemerintah?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
-      "published": "05 Dec 2026 17:42 WIB",
-      "sentiment": "Bearish",
-      "score": -0.88,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Menghentikan perang di era hard power Trump | episode 3",
-      "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-      "summary": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
-      "published": "05 Dec 2026 17:39 WIB",
-      "sentiment": "Bearish",
-      "score": -0.961,
+      "score": -0.999,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Sandpapergate tidak mempengaruhi pemilihan Bancroft, kata McDonald Australia",
-      "url": "https://www.aljazeera.com/sports/2026/12/5/bancroft-sandpapergate-australia-first-test-new-zealand-perth-mcdonald?traffic_source=rss",
-      "summary": "Cameron Bancroft, who was central in the Sandpapergate scandal, has a chance of a first Test for Australia since 2019.",
-      "published": "05 Dec 2026 16:47 WIB",
+      "title": "Identitas nasional Iran dalam menghadapi Perang AS-Israel",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "summary": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
+      "published": "06 Dec 2026 04:11 WIB",
       "sentiment": "Bearish",
-      "score": -0.226,
+      "score": -0.912,
       "emoji": "🔴",
-      "impact": "medium"
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Apakah pengaruh Iran melemah di Irak?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "summary": "Drive for state control of oil and arms rises tension with Tehran.",
+      "published": "06 Dec 2026 03:06 WIB",
+      "sentiment": "Bearish",
+      "score": -0.717,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Pemerintah Serbia berikutnya tidak akan menghentikan ekspor senjata ke Israel, kata gerakan mahasiswa",
+      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+      "published": "06 Dec 2026 02:56 WIB",
+      "sentiment": "Bearish",
+      "score": -0.807,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Luigi Mangione mengatakan dia 'bukan pahlawan' saat dia meminta hukuman penjara 25 tahun",
+      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+      "summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
+      "published": "06 Dec 2026 02:35 WIB",
+      "sentiment": "Bullish",
+      "score": 0.26,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Forum Doha 2026: Bisakah kepercayaan global dibangun kembali?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+      "summary": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
+      "published": "06 Dec 2026 02:34 WIB",
+      "sentiment": "Bearish",
+      "score": -0.619,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Angkatan Darat AS mengeksekusi pria bersenjata di Fort Hood, Nidal Hasan, dengan regu tembak",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+      "summary": "Hasan’s execution was the US military’s first by firing squad since 1945.",
+      "published": "06 Dec 2026 02:24 WIB",
+      "sentiment": "Bearish",
+      "score": -0.586,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Sembilan orang tewas dalam serangan separatis Baloch di tambang Pakistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+      "summary": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
+      "published": "06 Dec 2026 02:17 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Kebakaran besar melanda dua gudang di St Louis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+      "summary": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis's Near North Riverfront neighbourhood.",
+      "published": "06 Dec 2026 02:06 WIB",
+      "sentiment": "Bearish",
+      "score": -0.943,
+      "emoji": "🔴",
+      "impact": "high"
     },
     {
       "source": "MarketWatch",
@@ -820,28 +759,6 @@
       "sentiment": "Bearish",
       "score": -0.208,
       "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Bagaimana menginvestasikan rekening pensiun Anda seperti Warren Buffett",
-      "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-      "summary": "These three principles don’t have much to do with stock picking or market timing.",
-      "published": "05 Dec 2026 20:14 WIB",
-      "sentiment": "Bullish",
-      "score": 0.281,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Apa yang Warren Buffett dapat ajarkan kepada keluarga tentang perencanaan harta benda",
-      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-      "published": "05 Dec 2026 20:08 WIB",
-      "sentiment": "Bullish",
-      "score": 0.073,
-      "emoji": "🟢",
       "impact": "high"
     },
     {
@@ -860,22 +777,11 @@
       "title": "Warren Buffett dimakamkan dalam 'upacara kecil', menurut AP",
       "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
       "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
-      "published": "05 Dec 2026 20:40 WIB",
+      "published": "06 Dec 2026 00:47 WIB",
       "sentiment": "Bearish",
       "score": -0.08,
       "emoji": "🔴",
       "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Sebuah jaringan pembajakan meraup hampir $13 juta kripto dari iklan streaming. Pemimpinnya mendapat hukuman 10 tahun penjara",
-      "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-      "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
-      "published": "04 Dec 2026 13:19 WIB",
-      "sentiment": "Bearish",
-      "score": -0.772,
-      "emoji": "🔴",
-      "impact": "low"
     },
     {
       "source": "CNBC World",
@@ -909,17 +815,6 @@
       "score": -0.891,
       "emoji": "🔴",
       "impact": "high"
-    },
-    {
-      "source": "CNBC Markets",
-      "title": "Bank sentral India menaikkan suku bunga sebesar 50 basis poin lebih tajam dari perkiraan karena risiko inflasi meningkat",
-      "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "summary": "India's retail inflation in October reached 6.09%, and several economists expect it to remain elevated at this level till mid-2027.",
-      "published": "04 Dec 2026 13:03 WIB",
-      "sentiment": "Bearish",
-      "score": -0.258,
-      "emoji": "🔴",
-      "impact": "low"
     },
     {
       "source": "CNBC Markets",

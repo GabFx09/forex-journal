@@ -1,5 +1,5 @@
 {
-  "generated": "05 Dec 2026 22:01 WIB",
+  "generated": "06 Dec 2026 07:01 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
@@ -7,32 +7,32 @@
     {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.185,
+      "score": -0.411,
       "count": 24
     },
     {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.175,
-      "count": 23
+      "score": -0.411,
+      "count": 24
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.117,
-      "count": 17
+      "score": -0.358,
+      "count": 20
     },
     {
       "pair": "EUR/USD",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.129,
-      "count": 8
+      "direction": "Tekanan Naik ▲",
+      "score": 0.087,
+      "count": 4
     },
     {
       "pair": "GBP/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.271,
-      "count": 2
+      "score": 0.42,
+      "count": 3
     },
     {
       "pair": "CAD/JPY",
@@ -82,15 +82,37 @@
       "impact": "high"
     },
     {
-      "source": "FXStreet",
-      "title": "Perkiraan Harga EUR/USD: Sisi Bawah Kemungkinan Akan Berlanjut Menuju 1,0733 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTF9SUzNXWUtMZW9NQ3V1NzBUY0pYLTNuTGRqVW52M0liRWxWem1GNmZ3OGtCUW5qcEtmSHpRakFoOWpzSFB3WGpJckFsZGNfNFYtMFoxbmxfMk1IbXdyYkhpd2E2ODUtcE1ZMjJXbGlVaHV4R1FFS2UwWGdGTER3SnVfMXFwSGhzN2FZMml3NG50UUpQbjFRTmFhRHVCTWdRTHNqMQ?oc=5",
-      "summary": "EUR/USD Price Forecast: Downside likely extend towards 1.0733 FXStreet",
-      "published": "04 Dec 2026 12:40 WIB",
+      "source": "Investing.com Forex",
+      "title": "Warga negara Australia dan Afrika Selatan termasuk di antara delapan orang yang tewas dalam serangan tambang emas Barrick di Pakistan",
+      "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
+      "summary": "",
+      "published": "06 Dec 2026 05:54 WIB",
       "sentiment": "Bearish",
-      "score": -0.157,
+      "score": -0.902,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Meloni Janjikan Bantuan Energi untuk Menyulut Kampanye Pemilu 2027",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+      "summary": "Giorgia Meloni announced a new €2.5 billion ($2.7 billion) energy aid package that will be approved in coming weeks, setting the stage for her reelection bid as Italians prepare to go to the polls in 2027.",
+      "published": "06 Dec 2026 03:22 WIB",
+      "sentiment": "Bullish",
+      "score": 0.718,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Mantan Duta Besar Mempertimbangkan Strategi Global Trump",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
+      "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, tensions with Russia and uncertainty surrounding the conflict with Iran. Speakin",
+      "published": "05 Dec 2026 22:11 WIB",
+      "sentiment": "Bearish",
+      "score": -0.911,
+      "emoji": "🔴",
+      "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
@@ -115,28 +137,6 @@
       "impact": "high"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Buffett: Investor yang Menggelontorkan Miliaran ke Bank Besar, Toko Furnitur, dan Segala Sesuatu di Antaranya",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
-      "summary": "When Warren Buffett called Brian Moynihan in 2011, the Bank of America CEO had never met him. By the next morning, Buffett had invested $5 billion, and the company's trajectory changed overnight. Moynihan reflects on what that vote of confidence meant, what Buffett was like as a long-term investor, ",
-      "published": "05 Dec 2026 07:03 WIB",
-      "sentiment": "Bullish",
-      "score": 0.62,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Outlook Hongaria Diangkat di Fitch, Menyelesaikan Hat-Trick Pemeringkatan",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
-      "summary": "Hungary had its sovereign debt outlook raised to stable from negative at Fitch Ratings as Prime Minister Peter Magyar’s plan to cut the budget deficit and eventually adopt the euro brightened prospects for the eastern European Union nation.",
-      "published": "05 Dec 2026 05:15 WIB",
-      "sentiment": "Bearish",
-      "score": -0.421,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
       "source": "Google News Geopolitik",
       "title": "Pratinjau Pemilu Italia - FOREX.com",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBnNDJBTS1kb0Z1OW5XNWhLRjBZb25OQUkzRVpPTDR5MmRHWDdiVW5BN2czd3VRRXR6bHp4bm1qbWlxdVFfS04xVVZabkhNOXFzYS1fU2RoMzBEN0ZpdWJfMzhjZVNZb2xVSEpaaW8yS1BOazBhUkhFd2czZw?oc=5",
@@ -149,23 +149,45 @@
     },
     {
       "source": "BBC World",
-      "title": "'Tidak ada cara untuk bersiap': Orang Amerika yang telah menyaksikan eksekusi regu tembak",
-      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "published": "05 Dec 2026 15:54 WIB",
+      "title": "Militer AS mengeksekusi penyerang Fort Hood dengan regu tembak",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "published": "06 Dec 2026 04:48 WIB",
       "sentiment": "Bearish",
-      "score": -0.986,
+      "score": -0.882,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "BBC World",
-      "title": "Lima orang tewas dalam ledakan di pusat nuklir Rusia, kata para pejabat",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "published": "05 Dec 2026 01:19 WIB",
+      "title": "Tiga orang asing di antara delapan orang yang tewas dalam serangan militan di tambang Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "published": "06 Dec 2026 06:09 WIB",
       "sentiment": "Bearish",
-      "score": -0.925,
+      "score": -0.973,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Hizbullah mengatakan mereka meluncurkan gerakan politik untuk mempertahankan keberadaannya",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "published": "06 Dec 2026 01:55 WIB",
+      "sentiment": "Bearish",
+      "score": -0.134,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Saksikan: Apa yang kita ketahui tentang serangan terhadap tambang Pakistan",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+      "published": "06 Dec 2026 05:59 WIB",
+      "sentiment": "Bearish",
+      "score": -0.973,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -177,6 +199,17 @@
       "published": "04 Dec 2026 21:19 WIB",
       "sentiment": "Bearish",
       "score": -0.923,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "'Tidak ada cara untuk bersiap': Orang Amerika yang telah menyaksikan eksekusi regu tembak",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
+      "published": "05 Dec 2026 15:54 WIB",
+      "sentiment": "Bearish",
+      "score": -0.986,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -193,6 +226,17 @@
     },
     {
       "source": "BBC Top Stories",
+      "title": "Dua pria tewas di persimpangan Channel setelah kematian gadis itu",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "published": "06 Dec 2026 01:59 WIB",
+      "sentiment": "Bearish",
+      "score": -0.912,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
       "title": "Warren Buffett menghasilkan miliaran dolar - inilah yang dapat Anda pelajari dari pendekatannya terhadap uang",
       "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
       "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
@@ -204,78 +248,111 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "Bagaimana kapal bisa melewati Bab al-Mandeb meski ada ancaman Houthi?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/how-are-ships-getting-through-bab-al-mandeb-despite-houthi-threat?traffic_source=rss",
-      "summary": "Shipping through the Bab al-Mandeb strait at its highest point since December 2023 despite continued conflict in Yemen",
-      "published": "05 Dec 2026 21:15 WIB",
-      "sentiment": "Bullish",
-      "score": 0.497,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "PM Qatar mengatakan diplomasi membutuhkan keberanian, bukan kelemahan di Forum Doha",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
-      "summary": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
-      "published": "05 Dec 2026 19:44 WIB",
-      "sentiment": "Bullish",
-      "score": 0.669,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Houthi Yaman menyerang pelabuhan Laut Merah Arab Saudi saat koalisi mengebom Sanaa",
-      "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
-      "summary": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
-      "published": "05 Dec 2026 19:31 WIB",
+      "title": "Bagaimana Google Maps mengecewakan warga Palestina",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
+      "summary": "Al Jazeera's Leila Warah explains how Google's mapping system is helping normalise Israel's occupation.",
+      "published": "06 Dec 2026 05:38 WIB",
       "sentiment": "Bearish",
-      "score": -0.86,
+      "score": -0.353,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Pesawat F-16 AS jatuh di dekat Hormuz: Apa yang terjadi dan bagaimana?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
-      "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
-      "published": "05 Dec 2026 18:29 WIB",
+      "title": "Ketika F-16 jatuh di dekat Hormuz, berapa banyak pesawat AS yang terkena dampak perang Iran?",
+      "url": "https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war?traffic_source=rss",
+      "summary": "At least 82 US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones.",
+      "published": "06 Dec 2026 05:16 WIB",
       "sentiment": "Bearish",
-      "score": -0.482,
+      "score": -0.999,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Identitas nasional Iran dalam menghadapi Perang AS-Israel",
+      "url": "https://www.aljazeera.com/video/upfront/2026/12/5/irans-national-identity-in-the-face-of-the-us-israeli-war?traffic_source=rss",
+      "summary": "Marc Lamont Hill speaks with professor Hamid Dabashi about Iranian national unity during the US-Israeli war.",
+      "published": "06 Dec 2026 04:11 WIB",
+      "sentiment": "Bearish",
+      "score": -0.912,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Apakah pengaruh Iran melemah di Irak?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "summary": "Drive for state control of oil and arms rises tension with Tehran.",
+      "published": "06 Dec 2026 03:06 WIB",
+      "sentiment": "Bearish",
+      "score": -0.717,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "PM Qatar menyerukan dialog ‘untuk menyelamatkan nyawa’ di Timur Tengah dan sekitarnya",
-      "url": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-      "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-      "published": "05 Dec 2026 18:11 WIB",
+      "title": "Pemerintah Serbia berikutnya tidak akan menghentikan ekspor senjata ke Israel, kata gerakan mahasiswa",
+      "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+      "published": "06 Dec 2026 02:56 WIB",
+      "sentiment": "Bearish",
+      "score": -0.807,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Luigi Mangione mengatakan dia 'bukan pahlawan' saat dia meminta hukuman penjara 25 tahun",
+      "url": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+      "summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
+      "published": "06 Dec 2026 02:35 WIB",
       "sentiment": "Bullish",
-      "score": 0.494,
+      "score": 0.26,
       "emoji": "🟢",
-      "impact": "low"
+      "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Bagaimana nasib Lebanon selanjutnya; bisakah Hizbullah bentrok dengan pemerintah?",
-      "url": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
-      "published": "05 Dec 2026 17:42 WIB",
+      "title": "Forum Doha 2026: Bisakah kepercayaan global dibangun kembali?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+      "summary": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
+      "published": "06 Dec 2026 02:34 WIB",
       "sentiment": "Bearish",
-      "score": -0.88,
+      "score": -0.619,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Angkatan Darat AS mengeksekusi pria bersenjata di Fort Hood, Nidal Hasan, dengan regu tembak",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
+      "summary": "Hasan’s execution was the US military’s first by firing squad since 1945.",
+      "published": "06 Dec 2026 02:24 WIB",
+      "sentiment": "Bearish",
+      "score": -0.586,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Menghentikan perang di era hard power Trump | episode 3",
-      "url": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-      "summary": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
-      "published": "05 Dec 2026 17:39 WIB",
+      "title": "Sembilan orang tewas dalam serangan separatis Baloch di tambang Pakistan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
+      "summary": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
+      "published": "06 Dec 2026 02:17 WIB",
       "sentiment": "Bearish",
-      "score": -0.961,
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Kebakaran besar melanda dua gudang di St Louis",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
+      "summary": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis's Near North Riverfront neighbourhood.",
+      "published": "06 Dec 2026 02:06 WIB",
+      "sentiment": "Bearish",
+      "score": -0.943,
       "emoji": "🔴",
       "impact": "high"
     },
@@ -291,33 +368,11 @@
       "impact": "high"
     },
     {
-      "source": "MarketWatch",
-      "title": "Bagaimana menginvestasikan rekening pensiun Anda seperti Warren Buffett",
-      "url": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
-      "summary": "These three principles don’t have much to do with stock picking or market timing.",
-      "published": "05 Dec 2026 20:14 WIB",
-      "sentiment": "Bullish",
-      "score": 0.281,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Apa yang Warren Buffett dapat ajarkan kepada keluarga tentang perencanaan harta benda",
-      "url": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
-      "summary": "As people mourn the iconic investor, they should also heed his estate-planning wisdom.",
-      "published": "05 Dec 2026 20:08 WIB",
-      "sentiment": "Bullish",
-      "score": 0.073,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
       "source": "CNBC World",
       "title": "Warren Buffett dimakamkan dalam 'upacara kecil', menurut AP",
       "url": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
       "summary": "Warren Buffett was buried Thursday in a \"small ceremony,\" his son Howard told the Associated Press.",
-      "published": "05 Dec 2026 20:40 WIB",
+      "published": "06 Dec 2026 00:47 WIB",
       "sentiment": "Bearish",
       "score": -0.08,
       "emoji": "🔴",
