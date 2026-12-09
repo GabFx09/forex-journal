@@ -1,5 +1,5 @@
 {
-  "generated": "08 Dec 2026 22:03 WIB",
+  "generated": "09 Dec 2026 07:02 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
@@ -7,194 +7,239 @@
     {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.226,
-      "count": 19
-    },
-    {
-      "pair": "XAU/USD",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.226,
-      "count": 19
+      "score": -0.113,
+      "count": 16
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.226,
-      "count": 17
+      "score": -0.099,
+      "count": 15
+    },
+    {
+      "pair": "XAU/USD",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.136,
+      "count": 15
     },
     {
       "pair": "EUR/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -1.0,
-      "count": 2
+      "score": -0.428,
+      "count": 4
+    },
+    {
+      "pair": "USD/RUB",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.233,
+      "count": 1
     },
     {
       "pair": "AUD/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.652,
+      "score": -0.506,
       "count": 1
     },
     {
       "pair": "USD/CNY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.652,
+      "score": -0.506,
+      "count": 1
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "Netral →",
+      "score": 0.026,
       "count": 1
     }
   ],
   "items": [
     {
       "source": "ForexLive",
-      "title": "Neraca Perdagangan Kanada ($C) untuk bulan Oktober +4,55 miliar vs perkiraan +4,95 miliar",
-      "url": "https://investinglive.com/news/canada-trade-balance-c-for-october-4-55b-vs-4-95b-estimate/",
-      "summary": "Prior month 5.35B revised to 5.72B Merchandise trade surplus C$4.55 billion vs C$4.9 billion expected. September revised to C$5.7 billion from C$5.4 billion. Exports −1.6% month over month, with volumes down 2.0%. Imports −0.2% month over month, with volumes up 0.3%. Trade surplus with the U.S. C$10",
-      "published": "08 Dec 2026 20:30 WIB",
+      "title": "Memperdagangkan tantangan pendukung di sesi Asia: 5 hal yang perlu diketahui sebelum Tokyo dibuka",
+      "url": "https://investinglive.com/education/trading-a-prop-challenge-in-the-asian-session-5-things-to-know-before-tokyo-opens/",
+      "summary": "Summary: The Asian session builds in stages, and the window between the New York close and the pre-Tokyo build-up is the thinnest of the day Thin liquidity cuts both ways: it can speed you towards a target or wipe out a daily loss limit in minutes Trade smaller than you would in London or New York, ",
+      "published": "09 Dec 2026 05:40 WIB",
+      "sentiment": "Bearish",
+      "score": -0.581,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Prospek GSAM 2027: risiko harus mencapai batas yang lebih tinggi, dengan tiga ancaman yang dapat menghambatnya",
+      "url": "https://investinglive.com/stocks/gsam-2027-outlook-risk-must-clear-a-higher-bar-with-three-threats-that-could-trip-it/",
+      "summary": "GSAM's view that safe assets pay again supports the front end of government bond curves. Its preference for short-dated paper and caution on long-dated debt points towards steeper curves if fiscal supply keeps growing. Within credit, its wariness of hyperscaler bonds, given heavy issuance, signals t",
+      "published": "09 Dec 2026 04:43 WIB",
+      "sentiment": "Bullish",
+      "score": 0.612,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Saham AS menguat karena perangkat lunak memimpin pemulihan sektor teknologi menjelang keputusan Fed",
+      "url": "https://investinglive.com/stocks/us-stocks-rise-as-software-leads-tech-rebound-ahead-of-fed-decision/",
+      "summary": "The major U.S. stock indices closed mostly higher Tuesday as buyers returned to software and cybersecurity shares ahead of Wednesday’s Fed decision. The Nasdaq 100 led with a 0.90% gain, and the Nasdaq Composite rose 0.84% to reclaim 24,000 after Monday’s 1.51% slide. The Dow recovered from a 158-po",
+      "published": "09 Dec 2026 04:32 WIB",
+      "sentiment": "Bullish",
+      "score": 0.44,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Minyak mentah menetap di $82,29. Pembeli – dan penjual – masih memiliki pekerjaan yang harus dilakukan untuk meningkatkan kontrol.",
+      "url": "https://investinglive.com/commodities/crude-oil-settles-at-82-29-buyers-still-have-work-to-do/",
+      "summary": "U.S. crude oil futures settled at $82.29 a barrel, up $0.70 or 0.86%. The gain took back less than half of Monday’s $1.56 decline. The buyers managed a bounce, but they still need to get through the same area that gave sellers the go-ahead to push lower on Monday. investinglive.com Bessent steps up ",
+      "published": "09 Dec 2026 02:52 WIB",
+      "sentiment": "Bearish",
+      "score": -0.233,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Defisit anggaran AS bulan November sebesar $184 miliar vs $173 miliar pada tahun lalu",
+      "url": "https://investinglive.com/forex/us-november-budget-deficit-184-billion-vs-173-billion-a-year-ago/",
+      "summary": "Receipts $357B, +6% y/y Outlays $541B, +6% y/y Individual income and payroll taxes +$37B (+13%) Customs duties −$11B (−37%) Corporate taxes −$5B (−76%) Net interest +$22B (+24%) Medicare +$16B (+17%) The headline number undersells it. November 1 fell on a weekend in both years, so some payments were",
+      "published": "09 Dec 2026 02:11 WIB",
+      "sentiment": "Bullish",
+      "score": 0.431,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "easyMarkets Memperluas Penawaran Perdagangan dengan Instrumen 24/7 Baru dan Ekuitas Global Tambahan",
+      "url": "https://investinglive.com/education/easymarkets-expands-trading-offering-with-new-24-7-instruments-and-additional-global-equities/",
+      "summary": "December 2026, easyMarkets has further expanded its multi-asset offering with the introduction of ten new trading instruments, including five 24/7 markets covering leading global companies in technology, artificial intelligence and entertainment, alongside five additional equities from India's finan",
+      "published": "08 Dec 2026 21:04 WIB",
+      "sentiment": "Bullish",
+      "score": 0.916,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Reuters Currencies",
+      "title": "Lonjakan impor terkait AI membuat defisit perdagangan AS tetap tertekan - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUDR6cHVocXo1UGEzU0lIZ0tGdUY2RDhLV3hWS1Z6SnNWdngxZVZDc2xWYmFwUDZKZ2NCNVV0RHIxUEs4V093aDJQQzhGNE5meEhsNUthdTlsU3hPUWtUM2laaklsREhsYUloVHZyMUZWNlYxQkFoMDl2c2V5ZmR3eHg2YmZyUWZDM01LejE4ZGZsNUMtamdWTmZyN0kxaFg1MlIwMA?oc=5",
+      "summary": "AI-related surge in imports keeps US trade deficit under pressure Reuters",
+      "published": "08 Dec 2026 23:52 WIB",
+      "sentiment": "Bearish",
+      "score": -0.752,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Reuters Currencies",
+      "title": "Surplus perdagangan Tiongkok sebesar $1,16 triliun meningkatkan pertaruhan pada KTT Xi-Trump - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjNFU0hLaVd4VWFkRjhKMWlkUExQRlQ4XzFMV0ViZVdvMEhZRFJkejRheFp4N3JBbW9NSUJyNzZtQlVCdld0clFnVXdKWm5MeE9vN1N5c0ZvWUxyRUFmaHpPS0pVSWw0eXFyY08xS2RrU3FEUlRwajduWmF0R2NuWG1IT2VqQkZ2dEtTcGI0S1U0aFBRdEhyWUdKSi1oUGhSWE1OVDNKSXBoYjZablE?oc=5",
+      "summary": "China's $1.16 trillion trade surplus raises stakes for Xi-Trump summit Reuters",
+      "published": "08 Dec 2026 14:25 WIB",
       "sentiment": "Netral",
       "score": 0.0,
       "emoji": "⚪",
-      "impact": "medium"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Neraca perdagangan AS bulan Oktober -120,3 miliar vs perkiraan -119,4 miliar",
-      "url": "https://investinglive.com/news/us-october-trade-balance-120-3b-vs-119-4b-expected/",
-      "summary": "Prior trade balance -$105.0B (revised from -$104.5B) Goods trade balance -$149.68B vs -$149.5B preliminary Prior goods trade balance -$135.0B Exports: $331.36B (+2.8%) Imports: $451.62B (+5.8%) Goods deficit: $150.25B Services surplus: $29.99B Capital goods imports: $172.53B vs $158B prior China tra",
-      "published": "08 Dec 2026 20:30 WIB",
-      "sentiment": "Bearish",
-      "score": -0.579,
-      "emoji": "🔴",
-      "impact": "medium"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Tidak ada peristiwa ekonomi besar hari ini: Apakah trader pendukung benar-benar perlu mencari peluang perdagangan?",
-      "url": "https://investinglive.com/education/no-major-economic-events-today-do-prop-traders-really-need-to-find-a-trade/",
-      "summary": "A quiet day on the economic calendar or news front can be really boring, especially if you are working towards a profit target in a prop trading challenge. With no major economic releases or central bank announcements, the price action may be mostly rangebound. This can create the temptation to look",
-      "published": "08 Dec 2026 19:03 WIB",
-      "sentiment": "Bullish",
-      "score": 0.845,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Harga minyak mentah melemah karena adanya harapan baru untuk deeskalasi, namun ketegangan Hormuz yang terus berlanjut membatasi penurunannya",
-      "url": "https://investinglive.com/commodities/crude-oil-falls-on-renewed-de-escalation-hopes-but-persistent-hormuz-tensions-keep-the-downside-limited/",
-      "summary": "Crude oil came under renewed pressure yesterday following some relatively positive comments from Iranian Foreign Minister Araghchi who said that a peaceful settlement to the nuclear issue remains possible and that Tehran is still in contact with the US through mediators. He added that Iran is prepar",
-      "published": "08 Dec 2026 17:21 WIB",
-      "sentiment": "Bullish",
-      "score": 0.418,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Apa acara utama hari ini?",
-      "url": "https://investinglive.com/news/what-are-the-main-events-for-today-102/",
-      "summary": "EUROPEAN SESSION In the European session, we don't have much on the agenda other than a couple of low-tier releases like the French trade balance and the US NFIB Small Business Optimism index. None of the data will change anything for the respective central banks, so the market reaction will be mute",
-      "published": "08 Dec 2026 14:32 WIB",
-      "sentiment": "Bullish",
-      "score": 0.939,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Mesin ekspor Tiongkok masih terus berjalan, lalu bagaimana dengan perang dagang AS?",
-      "url": "https://investinglive.com/news/china-s-export-machine-is-still-humming-so-what-of-the-us-trade-war/",
-      "summary": "For all the talk about the US-China trade war, it seems that China's export machine certainly isn't showing much signs of buckling under the pressure. The latest trade data shows that Chinese exports rose by 30.2% year-on-year in November while imports jumped by 41.8%, the fastest pace since May 202",
-      "published": "08 Dec 2026 13:47 WIB",
-      "sentiment": "Bearish",
-      "score": -0.652,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Opsi FX kedaluwarsa pada 8 Desember pukul 10 pagi pemotongan New York",
-      "url": "https://investinglive.com/orders/fx-option-expiries-for-8-december-10am-new-york-cut/",
-      "summary": "There is arguably just one key expiry level to take note of on the day, as highlighted in bold below. That being for USD/JPY at the 161.00 level, with the strike sitting just a little over 40 pips above the spot price. The expiries could help to keep a lid on any upside moves in the session ahead, p",
-      "published": "08 Dec 2026 13:13 WIB",
-      "sentiment": "Netral",
-      "score": 0.018,
-      "emoji": "⚪",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Kontrak berjangka AS mendapat dukungan karena saham-saham teknologi tampak menguat",
-      "url": "https://investinglive.com/stocks/us-futures-find-some-relief-as-tech-stocks-look-to-pick-themselves-up/",
-      "summary": "There's a bit of relief in the broader risk mood as we look towards European trading today. S&P 500 futures are up 0.3% while Nasdaq futures are up 0.7%, with tech shares finding their feet again after another beating on Wall Street yesterday. Tesla was the one leading losses yesterday, falling by o",
-      "published": "08 Dec 2026 12:37 WIB",
-      "sentiment": "Bearish",
-      "score": -0.27,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Bullock mengatakan tugas RBA belum selesai, tidak yakin apakah 4,85% cukup membatasi",
-      "url": "https://investinglive.com/central-banks/bullock-says-rba-s-job-not-done-unsure-if-4-85-is-restrictive-enough/",
-      "summary": "Bullock's uncertainty over whether policy is tight enough keeps a small hike risk alive and leans firmly against early cuts. That should help limit further downside in the Australian dollar after its slide on the day. It also gives front-end Australian yields some support against market pricing for ",
-      "published": "08 Dec 2026 11:47 WIB",
-      "sentiment": "Bearish",
-      "score": -0.186,
-      "emoji": "🔴",
-      "impact": "high"
+      "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Berita dan Analisis Pasar Minyak Terbaru untuk 8 Desember",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-      "summary": "Oil edged higher in a choppy session as a wave of attacks on vessels around the Persian Gulf renewed concerns over supply disruptions.",
-      "published": "08 Dec 2026 06:03 WIB",
+      "title": "Berita dan Analisis Pasar Minyak Terkini untuk 9 Desember",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+      "summary": "Oil steadied after advancing for the first time in four sessions on Tuesday as escalating attacks on tankers in the Middle East raised concerns about disruptions to energy exports.",
+      "published": "09 Dec 2026 06:05 WIB",
       "sentiment": "Bearish",
-      "score": -0.729,
+      "score": -0.574,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "CEO Chevron Sebut Pasar Minyak ‘Masih Sangat Rapuh’",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/chevron-ceo-says-oil-market-remains-very-fragile-video",
-      "summary": "Chevron CEO Mike Wirth says the oil industry is seeing “some relief” on diesel and gasoline. He sees the overall market as “more balanced than it was earlier in the year, but it remains very fragile,” due to ongoing attacks in the Middle East. He speaks on “Bloomberg Surveillance.” (Source: Bloomber",
-      "published": "08 Dec 2026 20:23 WIB",
+      "title": "Stephen Jen Memperingatkan AI Mungkin Memberikan Surplus Perdagangan $3 Triliun kepada Tiongkok",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+      "summary": "The ongoing artificial intelligence frenzy could help China dominate the global economy alongside with the US, but that may also push Beijing’s trade surplus — already a source of trade tensions — to nearly $3 trillion.",
+      "published": "09 Dec 2026 05:40 WIB",
       "sentiment": "Bearish",
-      "score": -0.673,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Margin Bensin Eropa Menjadi Negatif, Mengurangi Keuntungan Perusahaan Pengilangan",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-08/europe-gasoline-margin-turns-negative-squeezing-refiner-profits",
-      "summary": "Gasoline fell below the cost of crude in Europe, a sharp downward move that pressurizes refiners’ production and could ultimately threaten oil demand.",
-      "published": "08 Dec 2026 20:16 WIB",
-      "sentiment": "Bearish",
-      "score": -0.912,
+      "score": -0.326,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Saham Naik seiring Rebound Nvidia; Trump Mengancam Bantuan Ukraina",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-08/bloomberg-brief-12-08-2026-video",
-      "summary": "US equity futures rise as Nvidia extends its rebound from a four-day selloff. President Trump threatens to cut off aid to Ukraine and relocate US troops from overseas if lawmakers fail to reach a spending deal and avert a government shutdown. Ella Gude of BNY Advisors joins \"Bloomberg Brief\" to disc",
-      "published": "08 Dec 2026 19:26 WIB",
-      "sentiment": "Bearish",
-      "score": -0.747,
-      "emoji": "🔴",
+      "title": "Senator Demokrat Mendukung Pencalonan AOC untuk Kursi Schumer",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-08/democratic-senators-back-aoc-s-run-for-schumer-s-seat-video",
+      "summary": "New York Rep. Alexandria Ocasio-Cortez drew public support from Democratic senators after announcing she would run for retiring Sen. Chuck Schumer’s seat in 2028. (Source: Bloomberg)",
+      "published": "09 Dec 2026 04:56 WIB",
+      "sentiment": "Bullish",
+      "score": 0.402,
+      "emoji": "🟢",
       "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Brasil Khawatir Perdagangan UE Membatasi Proteksionisme Masker Setelah Kesepakatan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/brazil-fears-eu-trade-curbs-mask-protectionism-after-deal",
+      "summary": "Brazil is growing uneasy over a series of European Union trade restrictions that officials worry may amount to protectionism, threatening to strain relations just months after the two sides signed a landmark free trade deal.",
+      "published": "09 Dec 2026 04:55 WIB",
+      "sentiment": "Bearish",
+      "score": -0.506,
+      "emoji": "🔴",
+      "impact": "medium"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "AS Mengundang Pedagang Minyak untuk Berbicara tentang Peningkatan Aliran Energi Timur Tengah",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/us-invites-oil-traders-to-discuss-boosting-mideast-energy-flows",
+      "summary": "The US is inviting oil traders, Persian Gulf producers and global shipping companies to a meeting in London to discuss ideas for bolstering energy flows from the Middle East even as shipping is under near-daily attack around the Strait of Hormuz.",
+      "published": "09 Dec 2026 03:01 WIB",
+      "sentiment": "Bullish",
+      "score": 0.506,
+      "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Masuknya Anthropic dengan Cepat ke Indeks Utama Menghadapi Penolakan Negara",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback",
+      "summary": "Five Democratic state leaders want to delay Anthropic PBC’s inclusion in major stock indexes, citing the volatility following SpaceX’s debut as a warning of the risks mega-cap IPOs could pose to retirement savings and public employees’ investments.",
+      "published": "09 Dec 2026 04:26 WIB",
+      "sentiment": "Bearish",
+      "score": -0.83,
+      "emoji": "🔴",
+      "impact": "high"
     },
     {
       "source": "BBC World",
       "title": "Kelompok sayap kanan mengambil alih kekuasaan di negara bagian Jerman untuk pertama kalinya sejak Perang Dunia Kedua",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
       "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "published": "08 Dec 2026 22:00 WIB",
+      "published": "08 Dec 2026 23:56 WIB",
       "sentiment": "Bearish",
       "score": -0.729,
       "emoji": "🔴",
       "impact": "high"
+    },
+    {
+      "source": "BBC World",
+      "title": "Estonia mempertanyakan apakah NATO siap menangkis ancaman Rusia pada tahun 2030",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg2zlnn99po?at_medium=RSS&at_campaign=rss",
+      "summary": "Estonia's defence minister has questioned whether Nato would be ready to fend off a Russian attack before 2030.",
+      "published": "09 Dec 2026 00:18 WIB",
+      "sentiment": "Bearish",
+      "score": -0.441,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Pemain sayap kanan Prancis, Lisnard, mengguncang pemilihan presiden dan menantang kandidat terdepan",
+      "url": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
+      "summary": "David Lisnard, the mayor of Cannes, is challenging the two frontrunners from the hard right and hard left, ahead of elections in the spring.",
+      "published": "08 Dec 2026 22:16 WIB",
+      "sentiment": "Netral",
+      "score": 0.026,
+      "emoji": "⚪",
+      "impact": "medium"
     },
     {
       "source": "BBC World",
@@ -241,103 +286,92 @@
       "impact": "high"
     },
     {
-      "source": "BBC Business",
-      "title": "Peringatan harga tiket akan naik jika lebih banyak maskapai berbiaya rendah yang bangkrut",
-      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-      "summary": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-      "published": "07 Dec 2026 16:09 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "BBC Business",
-      "title": "Pabrik penyulingan mengatakan kenaikan pajak memaksa mereka mengubah cara kerjanya",
-      "url": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
-      "published": "07 Dec 2026 16:30 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "high"
-    },
-    {
       "source": "BBC Top Stories",
-      "title": "Gadis dianugerahi George Cross atas kepahlawanannya selama serangan Southport",
-      "url": "https://www.bbc.co.uk/news/articles/ck7v2qy6d2l1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The girl will become only the second child to be awarded the UK's highest civilian bravery award.",
-      "published": "08 Dec 2026 07:56 WIB",
+      "title": "Bagaimana AfD membuat sejarah di Jerman setelah kemenangan pemilu",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jx2g956w4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The former air freshener salesman became the first state premier from a far-right party in the country's post-war era.",
+      "published": "08 Dec 2026 23:34 WIB",
       "sentiment": "Bullish",
-      "score": 0.755,
+      "score": 0.678,
       "emoji": "🟢",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Iran menegaskan kembali garis merah nuklir di tengah seruan diplomasi",
-      "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
-      "summary": "Iran says it is still committed to its civilian nuclear programme while reiterating openness to diplomacy.",
-      "published": "08 Dec 2026 21:33 WIB",
-      "sentiment": "Bullish",
-      "score": 0.542,
-      "emoji": "🟢",
+      "title": "Carney bungkam saat menghadiri rapat umum Modi di Toronto di tengah kekhawatiran Sikh-Kanada",
+      "url": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
+      "summary": "Canada's Sikh community condemns Modi's visit, calling Carney's diplomatic approach a betrayal of fundamental rights.",
+      "published": "09 Dec 2026 03:33 WIB",
+      "sentiment": "Bearish",
+      "score": -0.716,
+      "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Penggerebekan RSF di Kordofan Selatan menewaskan 14 warga sipil dan memaksa ribuan orang mengungsi",
-      "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
-      "summary": "Thousands displaced as Sudanese forces advance towards Darfur and Kordofan regions.",
-      "published": "08 Dec 2026 21:11 WIB",
+      "title": "Bisakah Qatar tetap menjadi penengah setelah serangan Iran terhadap kapal pengangkut LNG-nya?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
+      "summary": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
+      "published": "09 Dec 2026 03:32 WIB",
       "sentiment": "Bearish",
-      "score": -0.771,
+      "score": -0.666,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Zelenskyy mengatakan dia berharap AS tidak menghentikan bantuan ke Ukraina",
-      "url": "https://www.aljazeera.com/news/2026/12/8/zelenskyy-says-he-hopes-us-will-not-suspend-aid-to-ukraine?traffic_source=rss",
-      "summary": "Trump has threatened to pull back international aid and military footprint if Democratic lawmakers block the budget.",
-      "published": "08 Dec 2026 20:43 WIB",
-      "sentiment": "Bearish",
-      "score": -0.282,
-      "emoji": "🔴",
-      "impact": "low"
+      "source": "CNBC World",
+      "title": "Jim Cramer mengatakan suku bunga yang lebih tinggi tidak akan menyelesaikan masalah inflasi Amerika. Inilah alasannya",
+      "url": "https://www.cnbc.com/2026/12/08/cramer-says-higher-interest-rates-wont-fix-americas-inflation-problem.html",
+      "summary": "CNBC's Jim Cramer warned that the Federal Reserve's expected interest rate hike will do little to tame inflation.",
+      "published": "09 Dec 2026 06:51 WIB",
+      "sentiment": "Bullish",
+      "score": 0.226,
+      "emoji": "🟢",
+      "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Qatar mengutuk serangan Iran terhadap kapal pengangkut gas 'Umm Slal'",
-      "url": "https://www.aljazeera.com/news/2026/12/8/qatar-strongly-condemns-irans-attacks-on-gas-carrier-umm?traffic_source=rss",
-      "summary": "Attacks on tankers in the Gulf have escalated as efforts to end the war continue.",
-      "published": "08 Dec 2026 19:16 WIB",
+      "source": "CNBC World",
+      "title": "Angkatan Laut AS melaporkan 14 kasus bunuh diri di antara anggota militer yang dikerahkan di kapal induk sejak perang Iran dimulai",
+      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
+      "published": "08 Dec 2026 21:24 WIB",
       "sentiment": "Bearish",
       "score": -1.0,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Kematian Angkatan Laut AS karena bunuh diri menantang pernyataan Hegseth tentang kesehatan kapal perang",
-      "url": "https://www.aljazeera.com/news/2026/12/8/hegseth-v-the-facts-us-navy-confirms-14-suicides-124-attempts-by-sailors?traffic_source=rss",
-      "summary": "Acting US Navy Secretary Hung Cao shared the figures with a Senator after a Senate Armed Services Committee hearing.",
-      "published": "08 Dec 2026 18:56 WIB",
+      "source": "CNBC World",
+      "title": "Tiongkok memperluas diplomasi luar angkasa dengan misi astronot asing pertama ke orbit. Bulan bisa jadi yang berikutnya",
+      "url": "https://www.cnbc.com/2026/12/08/china-us-space-diplomacy-moon.html",
+      "summary": "China's first foreign astronaut mission underscores Beijing's growing space diplomacy as ISS retirement plans reshape access to orbit.",
+      "published": "08 Dec 2026 07:55 WIB",
+      "sentiment": "Bullish",
+      "score": 0.193,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "CNBC World",
+      "title": "Bessent mengatakan 'Iran berada dalam depresi' ketika AS meningkatkan tekanan ekonomi",
+      "url": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+      "summary": "Bessent warned that Iran will face a \"devastating response\" if it chooses to lash out at U.S. forces as its economic pressure rises amid the ongoing war.",
+      "published": "08 Dec 2026 23:58 WIB",
       "sentiment": "Bearish",
-      "score": -0.591,
+      "score": -1.0,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Ulrich Siegmund dari AfD sayap kanan terpilih sebagai perdana menteri di Saxony-Anhalt, Jerman",
-      "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
-      "summary": "The anti-immigration party can now form the country's first far-right state government since the Second World War.",
-      "published": "08 Dec 2026 18:43 WIB",
+      "source": "CNBC World",
+      "title": "Buletin The China Connection dari CNBC: Meningkatnya dilema bagi perusahaan global",
+      "url": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+      "summary": "For some foreign businesses, navigating geopolitical and economic uncertainty means using lessons from China to shape their global strategy.",
+      "published": "08 Dec 2026 08:46 WIB",
       "sentiment": "Bearish",
-      "score": -0.376,
+      "score": -0.477,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "medium"
     },
     {
       "source": "CNBC World",
@@ -360,39 +394,6 @@
       "score": 0.193,
       "emoji": "🟢",
       "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Kapal tanker LNG diserang di Hormuz ketika Vance mengatakan AS tidak mengincar ‘operasi tempur besar’ terhadap Iran",
-      "url": "https://www.cnbc.com/2026/12/08/trump-iran-war-hormuz-oil.html",
-      "summary": "Any escalation of military action in the Strait of Hormuz would lead to a decline in oil flows and put pressure on rates while boosting risk premia on vessels.",
-      "published": "08 Dec 2026 14:53 WIB",
-      "sentiment": "Bearish",
-      "score": -0.674,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Angkatan Laut AS melaporkan 14 kasus bunuh diri di antara anggota militer yang dikerahkan di kapal induk sejak perang Iran dimulai",
-      "url": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-      "summary": "More U.S. service members on Navy aircraft carriers have died by suicide since the Iran war began than have been killed by enemy fire in the conflict.",
-      "published": "08 Dec 2026 21:24 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Sistem pembayaran Departemen Luar Negeri AS diretas, ditutup: NBC",
-      "url": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-      "summary": "A State Department system used to process overseas payments for U.S. diplomats was shut down after a cyberattack, NBC reported.",
-      "published": "08 Dec 2026 09:33 WIB",
-      "sentiment": "Bearish",
-      "score": -0.482,
-      "emoji": "🔴",
-      "impact": "low"
     }
   ]
 }
