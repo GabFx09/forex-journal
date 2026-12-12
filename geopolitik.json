@@ -1,5 +1,5 @@
 {
-  "generated": "12 Dec 2026 07:03 WIB",
+  "generated": "12 Dec 2026 22:03 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
@@ -7,50 +7,50 @@
     {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.293,
-      "count": 13
+      "score": -0.497,
+      "count": 11
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.414,
-      "count": 11
+      "score": -0.534,
+      "count": 10
     },
     {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.414,
-      "count": 11
+      "score": -0.534,
+      "count": 10
     },
     {
       "pair": "EUR/USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.265,
-      "count": 8
+      "direction": "Tekanan Turun ▼",
+      "score": -0.313,
+      "count": 3
     },
     {
-      "pair": "CAD/JPY",
+      "pair": "EUR",
       "direction": "Tekanan Naik ▲",
-      "score": 0.269,
-      "count": 6
+      "score": 0.106,
+      "count": 3
     },
     {
-      "pair": "NOK/SEK",
+      "pair": "USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.269,
-      "count": 6
+      "score": 0.106,
+      "count": 3
+    },
+    {
+      "pair": "emerging markets",
+      "direction": "Tekanan Naik ▲",
+      "score": 0.106,
+      "count": 3
     },
     {
       "pair": "GBP/USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.151,
-      "count": 4
-    },
-    {
-      "pair": "AUD/USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.772,
-      "count": 1
+      "direction": "Tekanan Turun ▼",
+      "score": -0.408,
+      "count": 2
     }
   ],
   "items": [
@@ -110,26 +110,26 @@
       "impact": "high"
     },
     {
-      "source": "FXStreet",
-      "title": "Euro tenggelam menuju 1,0800 karena aksi jual di Wall Street memicu permintaan Dolar AS - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX1ZCa0Y0Q3RKQnpjRlpBYll0OEY1emNwSlJ6UHhIRDZHYm12MTJ0YU5zY3VWRWhNVFpqdjdXZGc3Y0gyd0t1aktFajRUbFlLSUlTejVxTC1PekMwS055bXgzYmU3alJmYnVEUm56NU5LM09uYy1yMy0xVkVDcnMzUVoxSTNXUndtRWxtNHNOU2RUU1NKSk9rT2tzUC1BbkhDLVNIZHk0VUh1eUFDeHhTckQyZw?oc=5",
-      "summary": "Euro sinks toward 1.0800 as Wall Street sell-off fuels US Dollar demand FXStreet",
-      "published": "11 Dec 2026 00:06 WIB",
-      "sentiment": "Bearish",
-      "score": -0.208,
-      "emoji": "🔴",
-      "impact": "high"
+      "source": "Reuters Currencies",
+      "title": "Mesir mendapat akses ke $2,3 miliar setelah IMF menyelesaikan tinjauan akhir - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
+      "summary": "Egypt gains access to $2.3 billion after IMF completes final reviews Reuters",
+      "published": "12 Dec 2026 08:29 WIB",
+      "sentiment": "Bullish",
+      "score": 0.42,
+      "emoji": "🟢",
+      "impact": "low"
     },
     {
       "source": "Reuters Currencies",
-      "title": "Partai berkuasa di Angola menunjuk menteri dalam negeri sebagai calon presiden - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUVCTVgwWnJwOS1wMzZJSDM3eTRVTktYNG5VekQtckk5OHFCUWszWUJ1WFVwU2x0WWRCNVY1cVdyMjhJVklUQWk0TF9OSldrT0JibWpRU0Z6QU8tWnhkZmRWSDdVOGFvZ1NER05nQWdiVkcwQzRrTmEtV1FyYmhfakcwODF0ZFcyMFZibGY4TDNxZ0tDeG9mNXQ2TFNsY2JqbVY4bnZOb1hmWVBYVTY2aW9uYzFhVmJ1RVBHMVBsRHFDZw?oc=5",
-      "summary": "Angola ruling party names interior minister as candidate for presidential election Reuters",
-      "published": "11 Dec 2026 00:05 WIB",
-      "sentiment": "Bullish",
-      "score": 0.66,
-      "emoji": "🟢",
-      "impact": "medium"
+      "title": "Uganda akan menarik sisa awak udara dari Somalia setelah kecelakaan helikopter, kata militer - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZGpoQjA3TzAtUEpWVElJb0tHNm40aXZXV1Zxc2g5OE1jX0hvNWhWSFBaWEwyNld1NV9ZS1RnN3p3bUtNVG5la1NLOTd4alVud2FicXdxZ3V4bjU0aHlYdkduQldsVjlON2V4Y3dleEZhZGpLbG1KOEpIcEpxVEg2ZFAwNUtUN254MGhDMEJaallTbWcyWUtJaGtOTGdlUW02YnV2ZWJ1UUZGLS1ZdUpKU0xJU2pyWXlyLWxoNDlNWnJCclRSSnNZ?oc=5",
+      "summary": "Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says Reuters",
+      "published": "12 Dec 2026 19:54 WIB",
+      "sentiment": "Bearish",
+      "score": -0.66,
+      "emoji": "🔴",
+      "impact": "low"
     },
     {
       "source": "Reuters Currencies",
@@ -143,70 +143,48 @@
       "impact": "high"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Saham Teknologi Mendorong Kenaikan Wall Street Saat Minyak Jatuh: Pasar Membungkus",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
-      "summary": "Wall Street ended a turbulent week with gains in stocks as artificial-intelligence shares bounced and oil prices plunged.",
-      "published": "11 Dec 2026 05:22 WIB",
-      "sentiment": "Bullish",
-      "score": 0.798,
-      "emoji": "🟢",
+      "source": "Reuters Currencies",
+      "title": "IMF mengakhiri kunjungannya ke Kenya, kata menteri keuangan - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWVPZ2s2TXVaQ3BaNkhKbHRvX19SYVdCYU81MF90MC0yZ0dQZ3M2MG01RUhrN2VDNy1mbEFJbE4tc0JWbzR3SWpaS3VuREt4Mk9Eak1QVTFnLXZOWVk3ZmlKNkVyamtyQWtPVXg1WDhmZ2JDa0htX1daMlhxZWR5SlBiR3NiYzdOdnotYVBzSFVnVS0tSTA5V0Y0UQ?oc=5",
+      "summary": "IMF wraps up visit to Kenya, finance minister says Reuters",
+      "published": "11 Dec 2026 20:55 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
       "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Saham AS Reli Setelah Kemerosotan pada Hari Kamis karena Harga Minyak Turun dan Teknologi Naik",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
-      "summary": "US stocks rose on Friday after a punishing day for equities Thursday. Lower oil prices offered some relief, while tech stocks charged back.",
-      "published": "11 Dec 2026 16:11 WIB",
+      "title": "Luigi Mangione Layak Dihukum Seumur Hidup karena Pembunuhan CEO, Kata AS",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/luigi-mangione-deserves-life-term-for-ceo-assassination-us-says",
+      "summary": "Luigi Mangione should spend the rest of his life in prison for assassinating UnitedHealth Group Inc. executive Brian Thompson to make an ideological point in a killing that was akin to terrorism, federal prosecutors said.",
+      "published": "12 Dec 2026 20:56 WIB",
       "sentiment": "Bearish",
-      "score": -0.193,
+      "score": -0.953,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Maskapai Penerbangan Melonjak, Saham Energi Merosot seiring Turunnya Harga Minyak",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
-      "summary": "A slide in oil prices Friday set off a rally in airline stocks and cruise line operators on hopes that they’ll see lower fuel bills, while energy producers retreated.",
-      "published": "11 Dec 2026 20:14 WIB",
-      "sentiment": "Bullish",
-      "score": 0.666,
-      "emoji": "🟢",
+      "title": "Mesir Menyelesaikan Program IMF dan Membuka Pembiayaan sebesar $2,3 Miliar",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-12/egypt-wraps-up-imf-program-and-unlocks-2-3-billion-in-financing",
+      "summary": "Egypt unlocked about $2.3 billion in International Monetary Fund financing after clearing the final review of a program that formed the cornerstone of a global economic bailout almost three years ago.",
+      "published": "12 Dec 2026 14:48 WIB",
+      "sentiment": "Bearish",
+      "score": -0.103,
+      "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Modi dari India Tiba di Toronto untuk Mencari Kesepakatan Dagang Kanada",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
-      "summary": "Indian PM Narendra Modi arrived in Toronto Friday where he and Canadian PM Mark Carney are expected to announce nearly a dozen agreements, including a provisional trade deal and defense and security pacts. (Source: Bloomberg)",
-      "published": "12 Dec 2026 04:06 WIB",
-      "sentiment": "Bullish",
-      "score": 0.772,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Saham Argentina yang Terpuruk Mendapat Perhatian Kedua dari Investor",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/argentina-s-beaten-down-stocks-get-second-look-from-investors",
-      "summary": "Argentina’s battered stock market is starting to lure bargain hunters, drawn by the possibility of eye-watering returns should President Javier Milei overcome an economic downturn and win next year’s election.",
-      "published": "11 Dec 2026 20:50 WIB",
-      "sentiment": "Bullish",
-      "score": 0.761,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Emas Rebound karena Anjloknya Minyak Menimbulkan Imbal Hasil Obligasi, Dolar Melemah",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-      "summary": "Gold rebounded from its biggest one-day drop since September, as a plunge in oil prices eased inflationary pressure and sent Treasury yields and the dollar lower, which is a tailwind for the precious metal.",
-      "published": "11 Dec 2026 06:35 WIB",
-      "sentiment": "Bullish",
-      "score": 0.296,
-      "emoji": "🟢",
-      "impact": "low"
+      "title": "Pekan Wall Street | Mengapa Firma Hukum Gagal, Ekonomi Daging Sapi, Belanja Liburan yang Tangguh",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-12/wall-street-week-beef-economics-holiday-spending-video",
+      "summary": "This week, Big Law has never been more profitable, and yet firms keep collapsing because, as Yale professor John Morley argues, death spiral dynamics are built into the structure of partnerships. And, Democrats won Congress on affordability, but Steven Rattner warns that the problems that got them e",
+      "published": "12 Dec 2026 07:12 WIB",
+      "sentiment": "Bearish",
+      "score": -0.888,
+      "emoji": "🔴",
+      "impact": "high"
     },
     {
       "source": "Google News Geopolitik",
@@ -221,12 +199,12 @@
     },
     {
       "source": "BBC World",
-      "title": "Zelensky mengutuk serangan 'gila' Rusia terhadap bus karena serangan tersebut menewaskan 29 orang di Ukraina",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "published": "12 Dec 2026 05:21 WIB",
+      "title": "Dokter di Gaza menyelamatkan bayi yang dilahirkan dari ibu yang terbunuh dalam serangan udara Israel",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+      "published": "12 Dec 2026 19:44 WIB",
       "sentiment": "Bearish",
-      "score": -1.0,
+      "score": -0.691,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -235,65 +213,10 @@
       "title": "Ukraina dan Rusia memberi sinyal dukungan terhadap gencatan senjata Natal dan Tahun Baru yang didukung Trump",
       "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
       "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "published": "12 Dec 2026 05:08 WIB",
+      "published": "12 Dec 2026 13:02 WIB",
       "sentiment": "Bearish",
       "score": -0.122,
       "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "Warga Eritrea mengungsi ke pegunungan ketika panggilan militer semakin intensif",
-      "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-      "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "published": "12 Dec 2026 01:56 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "Kanada diam-diam telah membangun layanan mata-mata asing pertamanya, kata Carney",
-      "url": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-      "summary": "Canada is the only G7 nation without its own dedicate foreign spy service like the CIA or MI6, and has relied on intelligence collected from allies.",
-      "published": "11 Dec 2026 01:01 WIB",
-      "sentiment": "Bullish",
-      "score": 0.681,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "'Kita tidak membutuhkan tokoh masyarakat yang pengecut': Selebritas Tiongkok didesak untuk mengutuk pembunuhan koki New York",
-      "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Chinese social media users want celebrities to speak up for Liang Jie Cai - or face sanction from China's lucrative market.",
-      "published": "11 Dec 2026 06:43 WIB",
-      "sentiment": "Netral",
-      "score": -0.003,
-      "emoji": "⚪",
-      "impact": "high"
-    },
-    {
-      "source": "BBC World",
-      "title": "Di lokasi serangan bom mobil Kyiv yang menewaskan para pemimpin militer Ukraina",
-      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
-      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
-      "published": "11 Dec 2026 23:43 WIB",
-      "sentiment": "Bearish",
-      "score": -1.0,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "Saksikan: Eisenkot adalah PM baru Israel, lalu bagaimana dengan Netanyahu sekarang?",
-      "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
-      "published": "11 Dec 2026 05:12 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
       "impact": "low"
     },
     {
@@ -308,58 +231,102 @@
       "impact": "high"
     },
     {
-      "source": "BBC Business",
-      "title": "Pelanggan Hargreaves Lansdown kesulitan mengakses layanan pengecekan setelah serangan siber",
-      "url": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
-      "summary": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
-      "published": "10 Dec 2026 20:26 WIB",
+      "source": "BBC Top Stories",
+      "title": "Saya mencoba menurunkan usia biologis saya sebanyak 10 tahun dalam 10 minggu - begini caranya",
+      "url": "https://www.bbc.co.uk/news/articles/cqly4dgdplg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Join the BBC's Chloe Hayward as she finds out if she can hack the ageing process.",
+      "published": "12 Dec 2026 09:03 WIB",
       "sentiment": "Bearish",
-      "score": -0.521,
+      "score": -0.08,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC Top Stories",
+      "title": "Stray Kids mengatakan mereka merasa sangat tua setelah sembilan tahun di K-pop - meskipun semuanya berusia di bawah 30 tahun",
+      "url": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC sits down the eight-member group to talk all things from topping the charts to looming mandatory military service.",
+      "published": "12 Dec 2026 06:09 WIB",
+      "sentiment": "Bearish",
+      "score": -0.052,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Putin dan Zelensky mendukung usulan gencatan senjata liburan Rusia-Ukraina",
-      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-      "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
-      "published": "12 Dec 2026 04:26 WIB",
-      "sentiment": "Bullish",
-      "score": 0.871,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Dua orang tewas, termasuk pria bersenjata, dalam penembakan di pusat Islam Milwaukee",
-      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-      "summary": "US police call shooting 'targeted attack' on Muslim community, say 19-year-old gunman wore swastika.",
-      "published": "12 Dec 2026 03:32 WIB",
+      "title": "Perdana Menteri Belgia akan mengajukan kembali pengunduran diri kepada raja",
+      "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king?traffic_source=rss",
+      "summary": "King Philippe faces a renewed political crisis after another collapse in government austerity talks and budget deadlock.",
+      "published": "12 Dec 2026 19:57 WIB",
       "sentiment": "Bearish",
-      "score": -0.893,
+      "score": -0.978,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Partai Demokrat AS melakukan dorongan pada menit-menit terakhir untuk menghentikan pendanaan perang Iran dalam kebuntuan penutupan pemerintahan",
-      "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-      "summary": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
-      "published": "12 Dec 2026 02:44 WIB",
+      "title": "’Mengapa mereka memotong bantuan?’ Warga Yaman yang kelaparan berjuang untuk memberi makan keluarga mereka di tengah perang",
+      "url": "https://www.aljazeera.com/news/2026/12/12/why-have-they-cut-aid-hungry-yemenis-struggle-to-feed-families-amid-war?traffic_source=rss",
+      "summary": "Renewed fighting, rising food prices, and dwindling humanitarian aid push Yemeni families deeper into hunger.",
+      "published": "12 Dec 2026 18:57 WIB",
       "sentiment": "Bearish",
-      "score": -0.431,
+      "score": -0.976,
       "emoji": "🔴",
       "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "David Alston, korban penembakan di Milwaukee di AS, dikenang sebagai ‘pahlawan sejati’",
+      "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss",
+      "summary": "Police officials have called the shooting a 'targeted attack' on the Muslim community in the US state of Wisconsin.",
+      "published": "12 Dec 2026 17:42 WIB",
+      "sentiment": "Bearish",
+      "score": -0.717,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Wanita hamil dan suaminya termasuk di antara enam orang yang tewas dalam serangan Israel di Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss",
+      "summary": "Israeli attacks on the enclave continue on second day of Eisenkot taking power.",
+      "published": "12 Dec 2026 17:02 WIB",
+      "sentiment": "Bearish",
+      "score": -0.963,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "'Saya lelah dicungkil': Membeli SUV dapat merusak 'pengunci tarif' saya dan melipatgandakan asuransi mobil saya yang senilai $1.700. Apa yang bisa saya lakukan?",
+      "url": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "summary": "“We have been under a rate lock with a major car-insurance company for a couple of years.”",
+      "published": "12 Dec 2026 21:30 WIB",
+      "sentiment": "Bearish",
+      "score": -0.44,
+      "emoji": "🔴",
+      "impact": "low"
     },
     {
       "source": "MarketWatch",
       "title": "19 saham yang naik setidaknya 5% seiring tenggelamnya S&P 500 minggu ini",
       "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
       "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
-      "published": "12 Dec 2026 05:33 WIB",
+      "published": "12 Dec 2026 20:17 WIB",
       "sentiment": "Bearish",
       "score": -0.08,
       "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "CNBC World",
+      "title": "Insinyur yang dikerahkan ke depan: Perusahaan yang mempekerjakan AI dengan jumlah enam digit tidak dapat mengisinya",
+      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
+      "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
+      "published": "11 Dec 2026 13:00 WIB",
+      "sentiment": "Bullish",
+      "score": 0.122,
+      "emoji": "🟢",
       "impact": "high"
     },
     {
@@ -382,17 +349,6 @@
       "sentiment": "Bearish",
       "score": -0.5,
       "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Insinyur yang dikerahkan ke depan: Perusahaan yang mempekerjakan AI dengan jumlah enam digit tidak dapat mengisinya",
-      "url": "https://www.cnbc.com/2026/12/11/forward-deployed-engineer-ai-jobs.html",
-      "summary": "Forward-deployed engineers help companies deploy AI. U.K. demand is outstripping supply and average pay comes in above £100,000, or $130,500.",
-      "published": "11 Dec 2026 13:00 WIB",
-      "sentiment": "Bullish",
-      "score": 0.122,
-      "emoji": "🟢",
       "impact": "high"
     },
     {
