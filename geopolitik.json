@@ -1,59 +1,81 @@
 {
-  "generated": "11 Dec 2026 22:02 WIB",
+  "generated": "12 Dec 2026 07:03 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
-      "pair": "USD/JPY",
-      "direction": "Netral →",
-      "score": 0.023,
-      "count": 15
-    },
-    {
       "pair": "XAU/USD",
-      "direction": "Netral →",
-      "score": 0.022,
-      "count": 14
+      "direction": "Tekanan Turun ▼",
+      "score": -0.293,
+      "count": 13
     },
     {
       "pair": "USD/CHF",
-      "direction": "Netral →",
-      "score": 0.032,
-      "count": 12
+      "direction": "Tekanan Turun ▼",
+      "score": -0.414,
+      "count": 11
     },
     {
-      "pair": "CAD/JPY",
+      "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.095,
-      "count": 7
-    },
-    {
-      "pair": "NOK/SEK",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.095,
-      "count": 7
+      "score": -0.414,
+      "count": 11
     },
     {
       "pair": "EUR/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.098,
+      "score": 0.265,
+      "count": 8
+    },
+    {
+      "pair": "CAD/JPY",
+      "direction": "Tekanan Naik ▲",
+      "score": 0.269,
+      "count": 6
+    },
+    {
+      "pair": "NOK/SEK",
+      "direction": "Tekanan Naik ▲",
+      "score": 0.269,
+      "count": 6
+    },
+    {
+      "pair": "GBP/USD",
+      "direction": "Tekanan Naik ▲",
+      "score": 0.151,
       "count": 4
     },
     {
-      "pair": "EUR",
+      "pair": "AUD/USD",
       "direction": "Tekanan Naik ▲",
-      "score": 0.341,
-      "count": 2
-    },
-    {
-      "pair": "USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.341,
-      "count": 2
+      "score": 0.772,
+      "count": 1
     }
   ],
   "items": [
+    {
+      "source": "ForexLive",
+      "title": "AUDUSD menembus kisaran terbarunya ke sisi bawah. Apa yang terjadi selanjutnya?",
+      "url": "https://investinglive.com/technical-analysis/audusd-breaks-out-of-its-recent-range-to-the-downside-what-comes-next/",
+      "summary": "The AUDUSD has been trending lower, but the move lost momentum after the pair bottomed on November 24. Since then, the price has been consolidating, with buyers leaning against the same floor and sellers stepping in at progressively lower levels. Yesterday, the floor finally gave way, and the seller",
+      "published": "12 Dec 2026 04:10 WIB",
+      "sentiment": "Bearish",
+      "score": -0.781,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "ForexLive",
+      "title": "Waller dari Fed mengatakan dia mendukung 25 bps bukannya 50 bps karena dot plot 'cukup hawkish'",
+      "url": "https://investinglive.com/central-banks/fed-s-waller-says-he-supported-25-bps-instead-of-50-bps-because-dot-plot-was-appropriately-hawkish/",
+      "summary": "Says a quater-point in December and another in January was equivalent to a larger hike in December Won't say whether he forecasts two or three hikes in 2027 Fed has been waiting for several years for price shocks to subside, that could still happen but Fed needs to make sure Need to see inflation co",
+      "published": "12 Dec 2026 02:14 WIB",
+      "sentiment": "Bullish",
+      "score": 0.183,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
     {
       "source": "ForexLive",
       "title": "Rupee India melonjak karena jatuhnya harga minyak di tengah harapan baru akan de-eskalasi di Timur Tengah. Apa selanjutnya?",
@@ -77,58 +99,14 @@
       "impact": "low"
     },
     {
-      "source": "ForexLive",
-      "title": "Solana berada di bawah tekanan karena kekhawatiran pertumbuhan meningkat, namun prospek geopolitik yang membaik dapat membalikkan keadaan",
-      "url": "https://investinglive.com/cryptocurrency/solana-under-pressure-as-growth-fears-mount-but-improving-geopolitical-outlook-could-turn-the-tide/",
-      "summary": "Solana came under pressure after the Fed delivered a relatively hawkish decision and Fed Chair Warsh reiterated that financial conditions are not yet tight enough. The stock market selloff yesterday added to the pressure, weighing on risk sentiment as growth concerns intensified. On the quantum comp",
-      "published": "11 Dec 2026 18:24 WIB",
-      "sentiment": "Bullish",
-      "score": 0.619,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Minyak mentah anjlok karena kemerosotan pasar saham memicu kekhawatiran pertumbuhan dan kemenangan Eisenkot meningkatkan harapan de-eskalasi",
-      "url": "https://investinglive.com/commodities/crude-oil-tumbles-as-stock-market-rout-fuels-growth-fears-and-eisenkot-victory-raises-de-escalation-hopes/",
-      "summary": "Crude oil came under pressure late yesterday and extended the selloff during the Asian session on a couple of negative developments. The stock market rout increased growth concerns and weighed on demand expectations but the main catalyst was Eisenkot's victory in the confidence vote and subsequent a",
-      "published": "11 Dec 2026 17:32 WIB",
-      "sentiment": "Bullish",
-      "score": 0.816,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Xlence Memperkenalkan Program Loyalitas yang Membuat Setiap Perjalanan Trading Lebih Bermanfaat",
-      "url": "https://investinglive.com/education/xlence-introduces-a-loyalty-program-that-makes-every-trading-journey-more-rewarding/",
-      "summary": "The program allows eligible clients to earn XP, progress through loyalty tiers, unlock additional features and collect Coins that can be redeemed for rewards in the Loyalty Store. Participants can also complete Missions and Quests, take part in Social Quests and enjoy Daily Games for additional oppo",
-      "published": "11 Dec 2026 17:02 WIB",
-      "sentiment": "Bullish",
-      "score": 0.828,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Trump dan Xi bersiap mengadakan perundingan di Florida dengan tenggat waktu gencatan senjata perdagangan yang semakin dekat",
-      "url": "https://investinglive.com/news/trump-and-xi-set-for-florida-talks-with-trade-truce-deadline-just-around-the-corner/",
-      "summary": "US president Trump and China president Xi Jinping are set to meet on the sidelines of the G20 summit in Florida next week in what will be their fourth face-to-face meeting this year. The meeting will come just before the 10 January deadline for the current trade truce between the two countries, so e",
-      "published": "11 Dec 2026 16:51 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Emas terpukul oleh arus likuidasi karena aksi jual ekuitas yang semakin mendalam, sementara Eisenkot meningkatkan harapan akan deeskalasi Iran",
-      "url": "https://investinglive.com/commodities/gold-hit-by-liquidation-flows-as-equity-selloff-deepens-while-eisenkot-raises-hopes-of-iran-de-escalation/",
-      "summary": "Gold came under pressure yesterday as the stock market selloff likely triggered some liquidation in precious metals, a pattern we’ve already seen during previous equity market downturns. It’s hard to find a clear catalyst for the stock market selloff though. It should have happened immediately after",
-      "published": "11 Dec 2026 15:58 WIB",
-      "sentiment": "Bullish",
-      "score": 0.29,
-      "emoji": "🟢",
+      "source": "FXStreet",
+      "title": "Prospek harga XAU/USD: Spot Emas/Dolar AS rebound dari Arc 100% – Potensi penurunan menuju 3.575 - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOQkVBS29sSkVtRm1RUTBHTGpmWnNfTGZTMnJiN3VFOTlwUE9NSjhIQmlBUWxNeFZZSnhfbHVfZVRiMnd1djhPMVlvdmgxTnhnMEI2TVNXalhNS3B6QWZIdGMyWEdVdTJhZmdxOVpEZGo3N1dXeWU1amRsMVh5bnBPdWlVQzlYWlFYazZJRXZlMXVsNFFXQTMzWXBDMkhDX1RTSDhCSmJ4Q3FnSWl6MkRHOFZRNFU4eDN2NG1nbGtYOUZQOW8zMzVZaWFCMlJWQk5zV2s2Nl9jazI?oc=5",
+      "summary": "XAU/USD price outlook: Gold Spot /US Dollar rebounds from 100% Arc – Potential decline toward 3,575 FXStreet",
+      "published": "11 Dec 2026 20:39 WIB",
+      "sentiment": "Bearish",
+      "score": -0.16,
+      "emoji": "🔴",
       "impact": "high"
     },
     {
@@ -143,11 +121,33 @@
       "impact": "high"
     },
     {
+      "source": "Reuters Currencies",
+      "title": "Partai berkuasa di Angola menunjuk menteri dalam negeri sebagai calon presiden - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUVCTVgwWnJwOS1wMzZJSDM3eTRVTktYNG5VekQtckk5OHFCUWszWUJ1WFVwU2x0WWRCNVY1cVdyMjhJVklUQWk0TF9OSldrT0JibWpRU0Z6QU8tWnhkZmRWSDdVOGFvZ1NER05nQWdiVkcwQzRrTmEtV1FyYmhfakcwODF0ZFcyMFZibGY4TDNxZ0tDeG9mNXQ2TFNsY2JqbVY4bnZOb1hmWVBYVTY2aW9uYzFhVmJ1RVBHMVBsRHFDZw?oc=5",
+      "summary": "Angola ruling party names interior minister as candidate for presidential election Reuters",
+      "published": "11 Dec 2026 00:05 WIB",
+      "sentiment": "Bullish",
+      "score": 0.66,
+      "emoji": "🟢",
+      "impact": "medium"
+    },
+    {
+      "source": "Reuters Currencies",
+      "title": "Penembakan tentara Ethiopia terhadap kota-kota Tigray harus diselidiki sebagai kejahatan perang, kata HRW - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbDI3OGxoUnZyVlFwZ01lbWUyQk00dzQ5U2VZckhtaFk1a0h6M2thaHVnS0l0Tk1uWTdvaHlXb0VfYlBWa2ZvLWJEV2NIaldRVzBUd3hqeFdCTkNCYTNqa29HdHdSVkc0WkI1NmFmTFYtWkF4N1hPcnRhRk1oeWZkYkNnM2hSMmpDYmlRTEVYaGNnZlpqWVVwN3N5ZVBQdE5SYWpCamF0SzNKMTZDYTRNVk00aWxKVlVBLVF0ZS1ULXVwUE56T2c?oc=5",
+      "summary": "Ethiopian army shelling of Tigray towns should be investigated as a war crime, HRW says Reuters",
+      "published": "11 Dec 2026 17:23 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
       "source": "Bloomberg Markets",
-      "title": "Saham Energi Merosot, Maskapai Penerbangan Reli karena Harga Minyak Turun",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
-      "summary": "A slide in oil prices Friday weighed on energy producers’ shares, while lifting airlines and cruise line operators on hopes that they’ll see lower fuel bills.",
-      "published": "11 Dec 2026 20:14 WIB",
+      "title": "Saham Teknologi Mendorong Kenaikan Wall Street Saat Minyak Jatuh: Pasar Membungkus",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/stock-market-today-dow-s-p-live-updates",
+      "summary": "Wall Street ended a turbulent week with gains in stocks as artificial-intelligence shares bounced and oil prices plunged.",
+      "published": "11 Dec 2026 05:22 WIB",
       "sentiment": "Bullish",
       "score": 0.798,
       "emoji": "🟢",
@@ -155,36 +155,36 @@
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Saham AS Berfluktuasi Ditengah Kekhawatiran Perkembangan AI dan Penurunan Harga Minyak",
+      "title": "Saham AS Reli Setelah Kemerosotan pada Hari Kamis karena Harga Minyak Turun dan Teknologi Naik",
       "url": "https://www.bloomberg.com/news/articles/2026-12-11/us-stock-index-futures-drop-as-ai-selloff-extends-into-friday",
-      "summary": "US stocks opened mixed on Friday after a punishing day for equities Thursday. While lower oil prices offered some relief, investors parsed more artificial intelligence news from Nvidia Corp. and Texas.",
+      "summary": "US stocks rose on Friday after a punishing day for equities Thursday. Lower oil prices offered some relief, while tech stocks charged back.",
       "published": "11 Dec 2026 16:11 WIB",
       "sentiment": "Bearish",
-      "score": -0.514,
+      "score": -0.193,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "UE Mengincar Status Obligasi Negara saat Pinjaman Ukraina Menghidupkan Kembali Pitch",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/ukraine-loan-revives-debate-to-unlock-eu-s-sovereign-bond-status",
-      "summary": "A new €45 billion ($48.9 billion) loan for Ukraine is renewing calls for the European Union to have its bonds classified as sovereign debt.",
-      "published": "11 Dec 2026 14:41 WIB",
-      "sentiment": "Netral",
-      "score": 0.026,
-      "emoji": "⚪",
+      "title": "Maskapai Penerbangan Melonjak, Saham Energi Merosot seiring Turunnya Harga Minyak",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil",
+      "summary": "A slide in oil prices Friday set off a rally in airline stocks and cruise line operators on hopes that they’ll see lower fuel bills, while energy producers retreated.",
+      "published": "11 Dec 2026 20:14 WIB",
+      "sentiment": "Bullish",
+      "score": 0.666,
+      "emoji": "🟢",
       "impact": "low"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Emas Pulih di Akhir Minggu seiring Penurunan Dolar dan Harga Minyak",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-      "summary": "Gold rebounded from its biggest one-day drop since September, as a broad retreat from risky assets pushed Treasury yields, oil prices and the US dollar lower.",
-      "published": "11 Dec 2026 06:35 WIB",
-      "sentiment": "Bearish",
-      "score": -0.282,
-      "emoji": "🔴",
-      "impact": "low"
+      "title": "Modi dari India Tiba di Toronto untuk Mencari Kesepakatan Dagang Kanada",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-11/india-s-modi-arrives-in-toronto-to-seek-canada-deals-video",
+      "summary": "Indian PM Narendra Modi arrived in Toronto Friday where he and Canadian PM Mark Carney are expected to announce nearly a dozen agreements, including a provisional trade deal and defense and security pacts. (Source: Bloomberg)",
+      "published": "12 Dec 2026 04:06 WIB",
+      "sentiment": "Bullish",
+      "score": 0.772,
+      "emoji": "🟢",
+      "impact": "medium"
     },
     {
       "source": "Bloomberg Markets",
@@ -193,29 +193,51 @@
       "summary": "Argentina’s battered stock market is starting to lure bargain hunters, drawn by the possibility of eye-watering returns should President Javier Milei overcome an economic downturn and win next year’s election.",
       "published": "11 Dec 2026 20:50 WIB",
       "sentiment": "Bullish",
-      "score": 0.841,
+      "score": 0.761,
       "emoji": "🟢",
       "impact": "medium"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Saham Eropa Turun karena Turunnya Harga Minyak Menghantam Saham Energi",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
-      "summary": "European equities fell for a second day as lower oil prices hit energy stocks, with sentiment also subdued on concerns around a hawkish Federal Reserve and mounting strains in AI funding.",
-      "published": "11 Dec 2026 15:20 WIB",
+      "title": "Emas Rebound karena Anjloknya Minyak Menimbulkan Imbal Hasil Obligasi, Dolar Melemah",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+      "summary": "Gold rebounded from its biggest one-day drop since September, as a plunge in oil prices eased inflationary pressure and sent Treasury yields and the dollar lower, which is a tailwind for the precious metal.",
+      "published": "11 Dec 2026 06:35 WIB",
+      "sentiment": "Bullish",
+      "score": 0.296,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Google News Geopolitik",
+      "title": "Cardoso Menepis Kekhawatiran FX, Memperingatkan Risiko Pemilu - economicconfidential.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tUHVNS3dSN2YzcHc0a0owWkFOQ01GcndIbUItMGRSODZ6ZWJYaW9GRk1nUnVkUFVYZk8zZTF6eWp0eC1sOFhaTUJJbzhVWDFSRjhkSGd5RTMyNnNXeDNxakRpNktxQTg?oc=5",
+      "summary": "Cardoso Dismisses FX Worries, Warns Of Election Risks economicconfidential.com",
+      "published": "11 Dec 2026 18:55 WIB",
       "sentiment": "Bearish",
-      "score": -0.238,
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC World",
+      "title": "Zelensky mengutuk serangan 'gila' Rusia terhadap bus karena serangan tersebut menewaskan 29 orang di Ukraina",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "published": "12 Dec 2026 05:21 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "BBC World",
-      "title": "Bom mobil membunuh tiga tokoh senior militer Ukraina di pusat kota Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
-      "published": "11 Dec 2026 21:22 WIB",
+      "title": "Ukraina dan Rusia memberi sinyal dukungan terhadap gencatan senjata Natal dan Tahun Baru yang didukung Trump",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+      "published": "12 Dec 2026 05:08 WIB",
       "sentiment": "Bearish",
-      "score": -1.0,
+      "score": -0.122,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -224,7 +246,7 @@
       "title": "Warga Eritrea mengungsi ke pegunungan ketika panggilan militer semakin intensif",
       "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
       "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
-      "published": "11 Dec 2026 15:02 WIB",
+      "published": "12 Dec 2026 01:56 WIB",
       "sentiment": "Netral",
       "score": 0.0,
       "emoji": "⚪",
@@ -254,6 +276,17 @@
     },
     {
       "source": "BBC World",
+      "title": "Di lokasi serangan bom mobil Kyiv yang menewaskan para pemimpin militer Ukraina",
+      "url": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Four people were killed in the apparent targeted attack in Kyiv, Ukraine correspondent Dan Johnson reports.",
+      "published": "11 Dec 2026 23:43 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
       "title": "Saksikan: Eisenkot adalah PM baru Israel, lalu bagaimana dengan Netanyahu sekarang?",
       "url": "https://www.bbc.co.uk/news/videos/cvx2x3ee98reo?at_medium=RSS&at_campaign=rss",
       "summary": "Israel's former military chief Gadi Eisenkot has replaced Benjamin Netanyahu as prime minister and vowed to \"change the course\" of the country.",
@@ -261,39 +294,6 @@
       "sentiment": "Netral",
       "score": 0.0,
       "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "Kesehatan mental warga Kuba berada pada titik puncaknya ketika blokade AS mulai berlaku",
-      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Trump administration's policy of \"maximum pressure\" on Cuba has worsened an already dire energy crisis.",
-      "published": "11 Dec 2026 13:03 WIB",
-      "sentiment": "Bearish",
-      "score": -0.958,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "Gadi Eisenkot adalah PM baru Israel – bagaimana hal itu bisa mengubah negaranya?",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-      "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-      "published": "11 Dec 2026 07:12 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "Steve Rosenberg: Putin bersikap santai selama panggilan telepon tahunan meskipun Ukraina kalah",
-      "url": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-      "summary": "There was a traditional dash of sabre-rattling and little about Ukraine peace talks during the four-hour programme.",
-      "published": "11 Dec 2026 04:37 WIB",
-      "sentiment": "Bullish",
-      "score": 0.747,
-      "emoji": "🟢",
       "impact": "low"
     },
     {
@@ -320,46 +320,57 @@
     },
     {
       "source": "Al Jazeera",
-      "title": "Putin mengklaim penaklukan Ukraina sementara kepala CIA mengatakan ‘Rusia tidak baik-baik saja’",
-      "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well?traffic_source=rss",
-      "summary": "War monitors also doubt Russian claims about land grabs in Ukraine as dozens more are killed.",
-      "published": "11 Dec 2026 21:27 WIB",
+      "title": "Putin dan Zelensky mendukung usulan gencatan senjata liburan Rusia-Ukraina",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
+      "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+      "published": "12 Dec 2026 04:26 WIB",
+      "sentiment": "Bullish",
+      "score": 0.871,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Dua orang tewas, termasuk pria bersenjata, dalam penembakan di pusat Islam Milwaukee",
+      "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+      "summary": "US police call shooting 'targeted attack' on Muslim community, say 19-year-old gunman wore swastika.",
+      "published": "12 Dec 2026 03:32 WIB",
       "sentiment": "Bearish",
-      "score": -0.709,
+      "score": -0.893,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Partai Demokrat AS melakukan dorongan pada menit-menit terakhir untuk menghentikan pendanaan perang Iran dalam kebuntuan penutupan pemerintahan",
+      "url": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
+      "summary": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
+      "published": "12 Dec 2026 02:44 WIB",
+      "sentiment": "Bearish",
+      "score": -0.431,
       "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "‘Bebaskan Palestina’: Pemenang penghargaan game menyerukan boikot Xbox",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/free-palestine-gaming-award-winner-calls-for-xbox-boycott?traffic_source=rss",
-      "summary": "Jake Strasser drew cheers at The Game Awards as he urged an Xbox boycott over Microsoft’s ties to the Israeli military.",
-      "published": "11 Dec 2026 19:49 WIB",
-      "sentiment": "Bullish",
-      "score": 0.789,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Keyonte George dari Jazz menenggelamkan Lakers di film thriller kedua terakhir – putaran NBA",
-      "url": "https://www.aljazeera.com/sports/2026/12/11/jazzs-keyonte-george-sinks-lakers-in-final-second-of-nba-thriller?traffic_source=rss",
-      "summary": "Utah Jazz comeback to beat Los Angeles Lakers in 120-119 NBA win; victories also for Rockets, Warriors and Mavericks.",
-      "published": "11 Dec 2026 17:13 WIB",
-      "sentiment": "Bullish",
-      "score": 0.637,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
       "source": "MarketWatch",
-      "title": "Para pemegang saham Trump Media akan memberikan suara pada merger fusi mereka. Partai Demokrat bersiap untuk mengkaji kesepakatan tersebut.",
-      "url": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
-      "summary": "Truth Social’s parent company on Monday will hold a shareholder vote on a merger with a nuclear-fusion company.",
-      "published": "11 Dec 2026 21:46 WIB",
-      "sentiment": "Bullish",
-      "score": 0.398,
-      "emoji": "🟢",
+      "title": "19 saham yang naik setidaknya 5% seiring tenggelamnya S&P 500 minggu ini",
+      "url": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+      "summary": "Stocks bucking the week’s downward trend included Meta Platforms, Broadcom and Coinbase.",
+      "published": "12 Dec 2026 05:33 WIB",
+      "sentiment": "Bearish",
+      "score": -0.08,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "CNBC World",
+      "title": "Blokade angkatan laut AS terhadap Iran dapat memicu eskalasi karena Teheran kehabisan pendapatan minyak",
+      "url": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "summary": "A major military escalation in the Middle East would erase oil supply forecasts that have pushed crude prices lower.",
+      "published": "12 Dec 2026 03:23 WIB",
+      "sentiment": "Bearish",
+      "score": -0.71,
+      "emoji": "🔴",
       "impact": "low"
     },
     {
@@ -367,31 +378,9 @@
       "title": "Bill Gates mengatakan serangan siber akan ‘terjadi setiap minggu’ seiring dengan berkembangnya AI",
       "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
       "summary": "The warning from Microsoft's co-founder comes as more leaders in the tech industry propose AI regulation.",
-      "published": "11 Dec 2026 20:32 WIB",
+      "published": "11 Dec 2026 22:29 WIB",
       "sentiment": "Bearish",
       "score": -0.5,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Siapakah Gadi Eisenkot, perdana menteri baru Israel?",
-      "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
-      "summary": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
-      "published": "11 Dec 2026 21:28 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Minyak turun lebih dari 5% karena perubahan politik di AS dan Israel meningkatkan harapan akan de-eskalasi perang Iran",
-      "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "summary": "Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict.",
-      "published": "11 Dec 2026 20:57 WIB",
-      "sentiment": "Bearish",
-      "score": -0.473,
       "emoji": "🔴",
       "impact": "high"
     },
@@ -408,13 +397,13 @@
     },
     {
       "source": "CNBC World",
-      "title": "IEA meredupkan harapan pemulihan pasokan minyak pada tahun 2027 karena serangan kapal tanker mengancam pemulihan",
-      "url": "https://www.cnbc.com/2026/12/11/iea-oil-supply-demand-iran-russia-prices.html",
-      "summary": "The IEA cut its 2027 global oil supply forecast by 1.3 million barrels per day, citing rising security risks and a lack of OPEC+ production targets.",
-      "published": "11 Dec 2026 17:32 WIB",
-      "sentiment": "Bearish",
-      "score": -0.557,
-      "emoji": "🔴",
+      "title": "Siapakah Gadi Eisenkot, perdana menteri baru Israel?",
+      "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+      "summary": "Former military chief Gadi Eisenkot is Israel’s new prime minister, replacing Benjamin Netanyahu after a narrow Knesset vote.",
+      "published": "11 Dec 2026 21:28 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
       "impact": "low"
     }
   ]
