@@ -1,168 +1,146 @@
 {
-  "generated": "16 Dec 2026 22:03 WIB",
+  "generated": "17 Dec 2026 07:02 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
-      "pair": "USD/JPY",
-      "direction": "Netral →",
-      "score": -0.025,
-      "count": 14
+      "pair": "USD/CHF",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.173,
+      "count": 16
     },
     {
-      "pair": "USD/CHF",
-      "direction": "Netral →",
-      "score": -0.008,
-      "count": 13
+      "pair": "USD/JPY",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.173,
+      "count": 16
     },
     {
       "pair": "XAU/USD",
-      "direction": "Netral →",
-      "score": 0.004,
-      "count": 13
-    },
-    {
-      "pair": "EUR",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.103,
-      "count": 11
-    },
-    {
-      "pair": "USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.103,
-      "count": 11
+      "direction": "Tekanan Turun ▼",
+      "score": -0.173,
+      "count": 16
     },
     {
       "pair": "CNY",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.092,
-      "count": 9
+      "direction": "Tekanan Turun ▼",
+      "score": -0.073,
+      "count": 3
+    },
+    {
+      "pair": "EUR",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.073,
+      "count": 3
+    },
+    {
+      "pair": "USD",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.073,
+      "count": 3
     },
     {
       "pair": "EUR/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.15,
-      "count": 6
+      "score": -0.481,
+      "count": 2
     },
     {
-      "pair": "GBP/USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.286,
-      "count": 2
+      "pair": "AUD/USD",
+      "direction": "Netral →",
+      "score": 0.0,
+      "count": 1
     }
   ],
   "items": [
     {
       "source": "ForexLive",
-      "title": "Minyak mentah masih berada di bawah tekanan karena melemahnya pasar saham membebani prospek permintaan",
-      "url": "https://investinglive.com/commodities/crude-oil-remains-under-pressure-as-stock-market-rout-weighs-on-demand-outlook/",
-      "summary": "Crude oil came under renewed pressure yesterday as the global stock market weakness is starting to weigh more heavily on growth expectations. On the news front, Trump said that Iran wants to make a deal but he’s not sure if he will do it. His threat to strike Pickaxe Mountain, alongside Iran's effor",
-      "published": "16 Dec 2026 18:13 WIB",
+      "title": "Goldman melihat adanya perlombaan senilai $25 miliar untuk melampaui Hormuz pada tahun 2028, namun dapatkah hal ini dilindungi?",
+      "url": "https://investinglive.com/commodities/goldman-sees-a-25-billion-race-to-bypass-hormuz-by-2028-but-can-it-be-protected/",
+      "summary": "The forecast matters more for longer-dated oil contracts than for today's price. If traders believe the bypass will be built, later-dated Brent should carry less of a war premium, leaving front-month contracts to absorb most of the shock from new attacks. Pipeline builders, port operators and storag",
+      "published": "17 Dec 2026 05:40 WIB",
       "sentiment": "Bearish",
-      "score": -1.0,
+      "score": -0.692,
       "emoji": "🔴",
-      "impact": "low"
+      "impact": "high"
     },
     {
       "source": "ForexLive",
-      "title": "Menghubungkan titik-titik: Apa yang dapat disampaikan oleh pendapatan Micron kepada kita tentang kisah inflasi",
-      "url": "https://investinglive.com/education/connecting-the-dots-what-micron-s-earnings-could-tell-us-about-the-inflation-story/",
-      "summary": "Have you thought about buying or building a new PC these days? If you haven't looked at what the components might cost in a few years, you are likely in for a big shock. From graphics cards to RAM and SSDs, putting together a decent PC can be a rather expensive affair nowadays. And the AI boom is pa",
-      "published": "16 Dec 2026 17:40 WIB",
-      "sentiment": "Bearish",
-      "score": -0.575,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "ForexLive",
-      "title": "IMP manufaktur awal Jerman bulan Desember 52,1 vs perkiraan 54,6",
-      "url": "https://investinglive.com/news/germany-december-flash-manufacturing-pmi-52-1-vs-54-6-expected/",
-      "summary": "Prior 55.1 Services PMI 52.3 vs 54.5 expected Prior 55.1 Composite PMI 53.1 vs 55.4 expected Prior 55.9 Comment: Phil Smith, Economics Associate Director at S&P Global Market Intelligence says \"the manufacturing sector lost momentum in December as the survey's new orders index signalled contraction ",
-      "published": "16 Dec 2026 15:30 WIB",
+      "title": "Pratinjau PDB Selandia Baru: kenaikan 0,5% mungkin masih jauh dari perkiraan RBNZ",
+      "url": "https://investinglive.com/news/new-zealand-gdp-preview-a-0-5-rise-may-still-fall-short-of-the-rbnz-s-estimate/",
+      "summary": "The gap between market and central bank forecasts makes an in-line GDP number less neutral than it looks. A result of 0.6% or better would support the case for a February rate rise and could give a heavily sold kiwi room to recover, with Wednesday's high near US$0.5390 the first test. A print of 0.4",
+      "published": "17 Dec 2026 04:14 WIB",
       "sentiment": "Bullish",
-      "score": 0.506,
+      "score": 0.193,
       "emoji": "🟢",
       "impact": "high"
     },
     {
       "source": "ForexLive",
-      "title": "Opsi FX kedaluwarsa pada 16 Desember pukul 10 pagi di New York",
-      "url": "https://investinglive.com/orders/fx-option-expiries-for-16-december-10am-new-york-cut/",
-      "summary": "There are a few key expiry levels to take note of on the board for the day, as highlighted in bold below. The first ones are for EUR/USD at the 1.0700, 1.0725 and 1.0750 levels with a couple more layered in between. The spot price sits in between the two extremes now, making the expiries quite relev",
-      "published": "16 Dec 2026 13:46 WIB",
+      "title": "Mengapa Morgan Stanley tidak kehilangan kepercayaan pada pasar saham",
+      "url": "https://investinglive.com/stocks/morgan-stanley-isn-t-losing-the-faith/",
+      "summary": "Morgan Stanley isn't backing away from its bullish call on US equities despite the latest round of selling. If anything, the bank sees it as an opportunity to buy. The crux of the argument is that last week's Federal Reserve decision marked peak hawkishness and that the market has already done much ",
+      "published": "16 Dec 2026 23:47 WIB",
       "sentiment": "Bullish",
-      "score": 0.302,
+      "score": 0.058,
       "emoji": "🟢",
       "impact": "high"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Trump Bujuk Para Pemimpin Asia Tengah dengan Kesepakatan dan Prestise G20",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/trump-woos-central-asian-leaders-with-deals-and-g20-prestige",
-      "summary": "From prime spots in the Group of 20 family photo to a flurry of dealmaking, Central Asia and the Caucasus enjoyed unprecedented attention at the annual summit as President Donald Trump seeks to reshape US ties across the former Soviet Union.",
-      "published": "16 Dec 2026 21:26 WIB",
+      "source": "ForexLive",
+      "title": "Teknis USDCAD: USDCAD mencapai level tertinggi baru sejak Maret 2025. Apa selanjutnya?",
+      "url": "https://investinglive.com/technical-analysis/usdcad-technicals-the-usdcad-stretches-to-a-new-high-going-back-to-march-2025-what-next/",
+      "summary": "USDCAD is pressing toward 1.4475, and the rate story between Canada and the US is doing most of the work. The Fed is still signaling more tightening, while softer Canadian inflation gives the Bank of Canada room to wait. The broader U.S. dollar rally is adding to the move. Fundamentally, Both centra",
+      "published": "16 Dec 2026 23:12 WIB",
       "sentiment": "Bullish",
-      "score": 0.591,
+      "score": 0.08,
       "emoji": "🟢",
-      "impact": "low"
+      "impact": "high"
     },
     {
-      "source": "Bloomberg Markets",
-      "title": "Berita dan Analisis Pasar Minyak Terbaru 16 Desember",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
-      "summary": "Oil climbed after a slide to a four-month low that appeared oversold, as Persian Gulf shipping faces fresh attacks even as flows prove resilient.",
-      "published": "16 Dec 2026 06:01 WIB",
+      "source": "ForexLive",
+      "title": "Pembeli di Nasdaq Composite dan Nasdaq 100 mencoba memberikan harapan kepada pembeli.",
+      "url": "https://investinglive.com/stocks/buyers-in-the-nasdaq-composite-and-nasdaq-100-are-trying-to-give-buyers-some-hope/",
+      "summary": "The Nasdaq Composite is back above its 2025 close, while the Nasdaq 100 has already tried and failed to hold above its 61.8% retracement today. The buyers have stopped the slide for now. Getting and staying above those retracement levels is the first step toward taking back more control. Nasdaq Comp",
+      "published": "16 Dec 2026 22:20 WIB",
       "sentiment": "Bearish",
-      "score": -0.482,
+      "score": -0.398,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Bloomberg Markets",
-      "title": "Somalia Mengubah Undang-Undang untuk Memungkinkan Sistem Pemilu Daftar Tertutup",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/somalia-amends-laws-to-allow-for-closed-list-electoral-system",
-      "summary": "Somalia’s parliament approved law amendments that pave the way for a closed-list voting system, replacing an indirect, clan-based selection method that the country has relied on for decades.",
-      "published": "16 Dec 2026 20:46 WIB",
+      "title": "27 Tempat Terbaik di Dunia untuk Dikunjungi pada tahun 2027",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/27-best-places-in-the-world-to-visit-in-2027-video",
+      "summary": "What makes a trip worth taking? Ask around and answers include solitude and a night on the town, a mountain to climb, or a meal to plan a whole week around. With AI slop shunting people to the same oversubscribed sights and routes, and prices that seem to have no upward bound, taking a chance on tra",
+      "published": "17 Dec 2026 05:16 WIB",
       "sentiment": "Bullish",
-      "score": 0.572,
+      "score": 0.465,
       "emoji": "🟢",
+      "impact": "high"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Program Rudal Nuklir Sentinel AS Tertunda Lima Tahun",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-sentinel-nuclear-missile-program-delayed-by-five-years",
+      "summary": "The Pentagon’s new intercontinental ballistic missile program won’t be rolled out until the early-to-mid 2030s, roughly five years later than scheduled, the Air Force said on Wednesday.",
+      "published": "17 Dec 2026 03:23 WIB",
+      "sentiment": "Bearish",
+      "score": -0.306,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Dolar Melonjak ke Level Tertinggi Sejak Tarif Trump Tahun 2025 Diumumkan",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-16/dollar-inches-closer-to-erasing-losses-from-2025-trump-tariffs",
+      "summary": "The dollar touched the highest level since April 2, 2025, when President Donald Trump unveiled tariffs.",
+      "published": "17 Dec 2026 00:00 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
       "impact": "medium"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Pedagang Komoditas Brasil Dapatkan Alat Baru untuk Menangkal Gagal Bayar Pertanian",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/brazil-commodity-traders-get-new-tool-to-fend-off-farm-defaults",
-      "summary": "A wave of farmer defaults and bankruptcy protection filings in Brazil is spurring efforts to strengthen legal safeguards for commodity traders in South America’s agricultural powerhouse.",
-      "published": "16 Dec 2026 20:00 WIB",
-      "sentiment": "Bullish",
-      "score": 0.557,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Langkah Mesir Selanjutnya Diperhatikan Secara Dekat oleh Investor seiring Berakhirnya Kesepakatan IMF",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/egypt-s-next-steps-closely-watched-by-investors-as-imf-deal-ends",
-      "summary": "After more than three years of grueling economic reforms that helped Egypt weather the latest Middle Eastern conflict, its $8 billion International Monetary Fund deal has finished. Now the challenge for Cairo is to maintain the momentum.",
-      "published": "16 Dec 2026 19:42 WIB",
-      "sentiment": "Bearish",
-      "score": -0.25,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Setelah Enam Tahun Kerugian Obligasi, Imbal Hasil 5% Memikat Wall Street Kembali",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/after-six-years-of-bond-losses-5-yields-lure-wall-street-back",
-      "summary": "Money managers across Wall Street are wagering that a brutal run for US bonds may finally be inching toward an end.",
-      "published": "16 Dec 2026 19:00 WIB",
-      "sentiment": "Bearish",
-      "score": -0.938,
-      "emoji": "🔴",
-      "impact": "high"
     },
     {
       "source": "Google News Forex",
@@ -177,7 +155,7 @@
     },
     {
       "source": "Google News Forex",
-      "title": "Penguatan Dolar AS Berlanjut, PMI Eropa dan CPI Inggris Melemah, Sementara Defisit Perdagangan UME dan Jepang Membengkak - Pabrik Valas",
+      "title": "Penguatan Dolar AS Berlanjut, PMI Eropa dan CPI Inggris Melemah, Sementara Defisit Perdagangan UME dan Jepang Membengkak - Pabrik Forex",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUTE5SnlDdVppVlZGR3E0bk1Ca01yei05bEJzdUswMWJOY2s5UW4tUlBqVHRaVkI3N0ZBLVpkS2ljSUFUR1FRMTJUMkh5bWdzWW9wejhlVWlvTVdiaDZucTlJa0NfQThnZ0NCYklnWEZWRzZITVgtZkpsMDdkUjBQTEFETFp4YXNOU2ktUk1GU0UxQdIBlwFBVV95cUxPTVhkUjV2ZngyNlZJMkJkU29yU19sTk00MnBvMkhOdW5RSy1FU0tSYVJ2Mk91aVJNT09CVHVIdjJ4ZDVuUW00NWRLcWRadXN2WkwxV2J3U2E4N1owdjRGV29ZOUNucWpveDlvMWJOdjF0SkJCV01yTzRBcFZXV28wLV92ZmlpU0dzWGNmOFZ3Sy1SNWYyN29j?oc=5",
       "summary": "US Dollar Gains Extended, Soft European PMI and UK CPI, While EMU and Japan's Trade Deficits Swell Forex Factory",
       "published": "16 Dec 2026 18:29 WIB",
@@ -187,11 +165,22 @@
       "impact": "high"
     },
     {
+      "source": "Google News Forex",
+      "title": "Indeks Dolar Mencapai Level Tertinggi dalam 21 Bulan seiring Meningkatnya Taruhan Kenaikan Suku Bunga Fed untuk Tahun Depan; Naiknya Harga Minyak Menambah Penari - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tN3BpMnNFTjJ1WURnbVZ1YTlONUk2Q3VWTnRvR1A2RnpVSzd3RnhRVVFhUUJIbkZmV3JGWDZFZWF2d25EdldCenVZNzhwVHA1Z3NXa1FPcE1OeVJRUERsbHNnaDFjajRwcDFUUXhKTzZZbHkxSHc?oc=5",
+      "summary": "Dollar Index Hits 21-Month High as Fed Rate-Hike Bets for Next Year Intensify; Rising Oil Prices Add Tailwind BigGo Finance",
+      "published": "16 Dec 2026 23:25 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "low"
+    },
+    {
       "source": "Google News Geopolitik",
       "title": "Emas melayang lebih rendah karena taruhan kenaikan suku bunga Fed dan risiko geopolitik menghidupkan kembali permintaan USD - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNjYyVlVhR1gwY0JqeUFnVVZxX25XLS13aEtEdU94TDZOanlpNkc0ek9nejNzel9peHh2ZnY0cjJlci1vYXRKcmlYd3dfMDh3cGxUdVM1ZWx1YU1LZnduMUYtNGptNEdFMmU4TDhqUnd0b09fOUVSLVpFSFR5bVo4a3FKd3I1SGZfNFdZZnBvSk5uSVdqQ0hIdzlLVmltT0s5b2ZiV1BldzBzSGUzdTZBWXhxUFFnN2tSczdfVkRTTEluZENoRkNNeTE2T2o3aVdEMVF1d0JqVzg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVVZYZFhwMUtCbXRoSzZmOUVDV1VVUk1DRFVNaTVFSlhYU2NPOWttLXpVWkhqWGZxOFpJVGpTSFd0anRsZl8yNGU5SDlPUS0wR3Rlc3VneU5PU3UyUEJGRFk5M1hJbGRRdDZ1czV5SzFIT0tpdlNrY0VTY1l0cHdzWFJLQVBrLVp4Wjc4RjZWZ0VZdW9xOGhhVFBBcUpDU1pkeTV4dllBLVBtRXVrVzVOVjhtYmxJLTFland5elJPazFYamUtV2pjaExpZUZ1d0hha25nMTcyZ3hVZ2Za?oc=5",
       "summary": "Gold drifts lower as Fed hike bets and geopolitical risks revive USD demand www.tmgm.com",
-      "published": "16 Dec 2026 11:22 WIB",
+      "published": "16 Dec 2026 11:23 WIB",
       "sentiment": "Bearish",
       "score": -0.42,
       "emoji": "🔴",
@@ -210,23 +199,12 @@
     },
     {
       "source": "BBC World",
-      "title": "Trump menutup KTT G20 dengan mengatakan Putin menginginkan kesepakatan, namun Zelensky tidak menginginkannya",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-      "published": "16 Dec 2026 17:02 WIB",
-      "sentiment": "Bullish",
-      "score": 0.584,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "BBC World",
-      "title": "G20 mengungkap perpecahan antara Trump dan sekutunya di Rusia",
-      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
-      "published": "16 Dec 2026 08:44 WIB",
+      "title": "Empat penjaga perdamaian PBB terbunuh oleh artileri Israel di Suriah selatan, kata badan tersebut",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "published": "17 Dec 2026 03:46 WIB",
       "sentiment": "Bearish",
-      "score": -0.431,
+      "score": -0.802,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -243,7 +221,40 @@
     },
     {
       "source": "BBC World",
-      "title": "Kagame membalas Uni Eropa atas sanksi terhadap menteri pertambangan Rwanda yang baru",
+      "title": "Agen imigrasi AS yang didakwa atas kematian Alex Pretti terus menghindari penangkapan",
+      "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+      "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+      "published": "17 Dec 2026 02:26 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "BBC World",
+      "title": "PM Israel mengutuk serangan 'rasis' terhadap warga Arab pada protes anti-pemerintah",
+      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
+      "published": "16 Dec 2026 23:02 WIB",
+      "sentiment": "Bearish",
+      "score": -1.0,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Trump menutup KTT G20 dengan mengatakan Putin menginginkan kesepakatan, namun Zelensky tidak menginginkannya",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+      "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+      "published": "16 Dec 2026 17:02 WIB",
+      "sentiment": "Bullish",
+      "score": 0.504,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "Kagame membalas Uni Eropa atas sanksi terhadap menteri pertambangan baru Rwanda",
       "url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
       "summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda.",
       "published": "16 Dec 2026 14:38 WIB",
@@ -254,35 +265,13 @@
     },
     {
       "source": "BBC World",
-      "title": "Bintang AS Dionne Warwick, 86, mengumumkan pensiun dari dunia akting",
-      "url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\".",
-      "published": "15 Dec 2026 18:08 WIB",
+      "title": "G20 mengungkap perpecahan antara Trump dan sekutunya di Rusia",
+      "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+      "published": "16 Dec 2026 08:44 WIB",
       "sentiment": "Bearish",
-      "score": -0.463,
+      "score": -0.341,
       "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "BBC World",
-      "title": "Pemenang penyair Afrika Selatan Wally Serote meninggal pada usia 82 tahun",
-      "url": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-      "summary": "Serote, 82, won numerous awards locally and internationally for his work, and also campaigned against apartheid.",
-      "published": "15 Dec 2026 18:19 WIB",
-      "sentiment": "Bullish",
-      "score": 0.772,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "BBC World",
-      "title": "Mengapa pernyataan Trump pada konferensi pers G20 penting bagi Ukraina",
-      "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
-      "published": "16 Dec 2026 09:42 WIB",
-      "sentiment": "Netral",
-      "score": 0.026,
-      "emoji": "⚪",
       "impact": "low"
     },
     {
@@ -319,135 +308,58 @@
       "impact": "high"
     },
     {
-      "source": "BBC Business",
-      "title": "Miliarder Warren Buffett mewariskan jutaan dolar untuk karyawan lamanya",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-      "published": "15 Dec 2026 22:06 WIB",
+      "source": "Al Jazeera",
+      "title": "Pentagon menyetujui pemecatan pertama bagi mereka yang menolak perang Iran",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pentagon-approves-first-conscientious-objector-discharge-of-the-iran-war?traffic_source=rss",
+      "summary": "The Center on Conscience and War says it has advised more than 200 service members since Iran war began.",
+      "published": "17 Dec 2026 04:04 WIB",
+      "sentiment": "Bearish",
+      "score": -0.955,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Paus Leo menyampaikan keprihatinan atas Gaza dan Tepi Barat melalui telepon dengan presiden Israel",
+      "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+      "summary": "The pope urged President Herzog to resume efforts at diplomatic dialogue and work towards a 'just and lasting peace'.",
+      "published": "17 Dec 2026 03:04 WIB",
       "sentiment": "Bullish",
-      "score": 0.414,
+      "score": 0.462,
       "emoji": "🟢",
       "impact": "high"
     },
     {
-      "source": "BBC Top Stories",
-      "title": "Burnham memperingatkan serangan siber yang dipimpin AI dapat menargetkan rekening bank",
-      "url": "https://www.bbc.co.uk/news/articles/cwjd7mpxl0dvo?at_medium=RSS&at_campaign=rss",
-      "summary": "The prime minister plans to use Britain's G20 presidency to broker worldwide agreement on AI safety.",
-      "published": "16 Dec 2026 17:58 WIB",
-      "sentiment": "Bullish",
-      "score": 0.322,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "BBC Top Stories",
-      "title": "Harry dan Meghan berbagi kartu Natal dengan Archie dan Lilibet di rumah mereka",
-      "url": "https://www.bbc.co.uk/news/articles/cmzx9l1l6191o?at_medium=RSS&at_campaign=rss",
-      "summary": "The couple's wedding photographer Chris Allerton took the Christmas picture at their new UK home.",
-      "published": "16 Dec 2026 05:01 WIB",
-      "sentiment": "Bullish",
-      "score": 0.296,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Beberapa pemimpin G20 memilih untuk tidak mendukung Trump: Mengapa hal itu penting",
-      "url": "https://www.aljazeera.com/news/2026/12/16/some-g20-leaders-chose-not-to-stay-at-trumps-resort-why-that-matters?traffic_source=rss",
-      "summary": "Analysts say spending public funds in Trump's private venues 'creates undue influence opportunities'.",
-      "published": "16 Dec 2026 21:34 WIB",
-      "sentiment": "Bullish",
-      "score": 0.586,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Turkiye sedang melakukan pembicaraan dengan Indonesia mengenai sistem S-400, kata Erdogan",
-      "url": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
-      "summary": "Turkish President says Ankara has held talks with Indonesia over its Russian-made S-400 missile defence systems.",
-      "published": "16 Dec 2026 21:16 WIB",
+      "source": "CNBC World",
+      "title": "Kathryn Minshew: Jensen Huang bukanlah masalah dengan perusahaan Amerika, dia adalah sebuah gejala",
+      "url": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+      "summary": "The Muse co-founder Kathryn Minshew explores what Jensen Huang’s return to Nvidia says about CEO power and offers a better way forward for corporate leadership.",
+      "published": "17 Dec 2026 02:40 WIB",
       "sentiment": "Netral",
-      "score": 0.023,
+      "score": -0.028,
       "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Zelenskyy menawarkan untuk mundur: Apa yang diperlukan untuk mengakhiri perang Rusia-Ukraina?",
-      "url": "https://www.aljazeera.com/news/2026/12/16/zelenskyy-offers-to-step-down-what-will-it-take-to-end-russia-ukraine-war?traffic_source=rss",
-      "summary": "Both Russia and Ukraine agree to three 48-hour ceasefires to take place this month and January.",
-      "published": "16 Dec 2026 21:04 WIB",
-      "sentiment": "Bearish",
-      "score": -0.34,
-      "emoji": "🔴",
       "impact": "high"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Ada apa di balik pembunuhan para pemimpin Muslim yang punya hubungan dengan negara di dekat perbatasan Iran?",
-      "url": "https://www.aljazeera.com/news/2026/12/16/whats-behind-killings-of-state-linked-muslim-leaders-near-irans-borders?traffic_source=rss",
-      "summary": "Dozens of armed attacks have taken place over recent months in Iran's provinces bordering Pakistan and Iraq.",
-      "published": "16 Dec 2026 20:09 WIB",
+      "source": "CNBC World",
+      "title": "“Putin ingin membuat kesepakatan,” kata Trump, namun Zelenskyy kemungkinan besar tidak akan melakukannya",
+      "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+      "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
+      "published": "16 Dec 2026 14:26 WIB",
       "sentiment": "Bearish",
-      "score": -0.893,
+      "score": -0.382,
       "emoji": "🔴",
       "impact": "low"
     },
     {
-      "source": "Al Jazeera",
-      "title": "Bagaimana kesepakatan perdagangan UE-India akan membuat coklat dan berlian lebih murah",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss",
-      "summary": "How EU-India trade deal will make chocolate and diamonds cheaper",
-      "published": "16 Dec 2026 17:55 WIB",
-      "sentiment": "Bullish",
-      "score": 0.08,
-      "emoji": "🟢",
-      "impact": "medium"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Igor Dodik menjadi PM Republika Srpska Bosnia setelah ayahnya digulingkan",
-      "url": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
-      "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
-      "published": "16 Dec 2026 17:01 WIB",
+      "source": "CNBC World",
+      "title": "CEO Utama: Tanda-tanda ‘AI terlibat’ dalam serangan siber",
+      "url": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "summary": "Principal Financial Group CEO Deanna Strable, in an exclusive interview with CNBC, said an AI cyberattack led to 401(k) provider's roughly 12-day outage.",
+      "published": "17 Dec 2026 03:33 WIB",
       "sentiment": "Netral",
-      "score": 0.0,
+      "score": 0.048,
       "emoji": "⚪",
-      "impact": "medium"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Inggris menuduh Rusia melakukan serangan siber terhadap energi: Apakah jumlahnya meningkat?",
-      "url": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
-      "summary": "Prime Minister Andy Burnham has promised a 'robust' response to the cyberattack, allegedly carried out by Russia.",
-      "published": "16 Dec 2026 16:48 WIB",
-      "sentiment": "Bullish",
-      "score": 0.477,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Principal Financial dan Allstate mengatakan pemadaman listrik bukan masalah besar. Pasar saham mengatakan sebaliknya.",
-      "url": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
-      "summary": "Cyberattacks are on the rise and investors are worried, even as companies try to play down the events.",
-      "published": "16 Dec 2026 20:45 WIB",
-      "sentiment": "Bearish",
-      "score": -0.25,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Usulan baru Rand Paul: Tidak Ada Jaminan Sosial untuk anak-anak orang kaya",
-      "url": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "summary": "The Kentucky senator said some children, such as those from low-income households or who have disabilities, would be exempt.",
-      "published": "16 Dec 2026 20:33 WIB",
-      "sentiment": "Bullish",
-      "score": 0.194,
-      "emoji": "🟢",
       "impact": "low"
     },
     {
@@ -460,61 +372,6 @@
       "score": 0.382,
       "emoji": "🟢",
       "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Terminologi AI Trump dimasukkan ke dalam deklarasi G20, yang mengabaikan perang Ukraina dan perubahan iklim",
-      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "summary": "The G20’s Doral Declaration prioritizes growth and energy security, uses Trump’s term for AI and omits climate change and the war in Ukraine.",
-      "published": "16 Dec 2026 17:21 WIB",
-      "sentiment": "Bearish",
-      "score": -0.402,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "“Putin ingin membuat kesepakatan,” kata Trump, namun Zelenskyy kemungkinan besar tidak akan melakukannya",
-      "url": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-      "summary": "Speaking after the G20 summit in Florida, Trump described his assessment of Putin and Zelenskyy as a gut feeling and acknowledged he could be wrong.",
-      "published": "16 Dec 2026 14:26 WIB",
-      "sentiment": "Bearish",
-      "score": -0.447,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Harga gas turun ke level terendah sejak awal Maret namun tetap tinggi pada pertengahan Desember",
-      "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-      "summary": "Fuel prices have eased lately, but the supply situation in the Middle East remains fragile as Iran continues to attack tankers.",
-      "published": "16 Dec 2026 01:04 WIB",
-      "sentiment": "Bearish",
-      "score": -0.899,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Pertemuan G20 menguji hubungan AS-Tiongkok yang tampaknya akan semakin memburuk",
-      "url": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
-      "summary": "The countries have a trade \"truce\" that had been extended through Jan. 10, though that date is fast approaching.",
-      "published": "15 Dec 2026 15:58 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Pemimpin siber pilihan Trump berinvestasi di Anthropic setelah membantu Pentagon memasukkan raksasa AI ke dalam daftar hitam",
-      "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
-      "published": "16 Dec 2026 01:28 WIB",
-      "sentiment": "Bearish",
-      "score": -0.103,
-      "emoji": "🔴",
-      "impact": "low"
     }
   ]
 }
