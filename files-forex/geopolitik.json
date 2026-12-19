@@ -1,59 +1,64 @@
 {
-  "generated": "18 Dec 2026 22:03 WIB",
+  "generated": "19 Dec 2026 07:01 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
-      "pair": "USD/JPY",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.257,
-      "count": 22
-    },
-    {
       "pair": "XAU/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.257,
-      "count": 22
+      "score": -0.387,
+      "count": 11
     },
     {
       "pair": "USD/CHF",
       "direction": "Tekanan Turun ▼",
-      "score": -0.164,
-      "count": 18
+      "score": -0.524,
+      "count": 10
+    },
+    {
+      "pair": "USD/JPY",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.524,
+      "count": 10
     },
     {
       "pair": "EUR/USD",
-      "direction": "Netral →",
-      "score": -0.042,
-      "count": 4
+      "direction": "Tekanan Naik ▲",
+      "score": 0.069,
+      "count": 7
     },
     {
       "pair": "AUD/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.056,
-      "count": 3
+      "score": -0.202,
+      "count": 6
     },
     {
       "pair": "USD/CNY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.056,
-      "count": 3
+      "score": -0.202,
+      "count": 6
     },
     {
-      "pair": "CAD/JPY",
+      "pair": "USD/RUB",
       "direction": "Tekanan Turun ▼",
-      "score": -0.063,
-      "count": 2
-    },
-    {
-      "pair": "NOK/SEK",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.063,
-      "count": 2
+      "score": -0.208,
+      "count": 1
     }
   ],
   "items": [
+    {
+      "source": "ForexLive",
+      "title": "Saham AS melanjutkan reli karena S&P 500 naik 1,3% lagi",
+      "url": "https://investinglive.com/stocks/us-stocks-extend-the-rally-as-the-s-p-500-climbs-another-1-3/",
+      "summary": "Yesterday I wrote that the first test of the rebound in equities would come with Micron earnings after the bell. Well, Micron is down 7% today and the Nasdaq is up another 1.4%. I think that tells you quite a bit about this market. The chipmaker beat earnings estimates but warned about headwinds fro",
+      "published": "19 Dec 2026 01:40 WIB",
+      "sentiment": "Bearish",
+      "score": -0.665,
+      "emoji": "🔴",
+      "impact": "high"
+    },
     {
       "source": "ForexLive",
       "title": "Williams mengatakan kebijakan perlu lebih ketat karena permintaan menjadi “hal baru” bagi inflasi",
@@ -66,123 +71,13 @@
       "impact": "medium"
     },
     {
-      "source": "ForexLive",
-      "title": "Minyak mentah mendapat dorongan ganda seiring meredanya kekhawatiran pertumbuhan dan meningkatnya ketegangan geopolitik",
-      "url": "https://investinglive.com/commodities/crude-oil-gets-a-double-boost-as-growth-concerns-ease-and-geopolitical-tensions-flare-up-what-s-next/",
-      "summary": "Crude oil has been surging in the past couple of days as growth concerns eased and tensions in the Strait of Hormuz intensified. In fact, Iran is reportedly expanding its attacks on commercial shipping aiming to disrupt the US-backed oil shipments and drive up global energy prices. Two more tankers ",
-      "published": "18 Dec 2026 18:02 WIB",
-      "sentiment": "Bearish",
-      "score": -0.769,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Emas masih terjebak dalam kisaran yang ketat karena hal-hal yang mendukung harga juga membatasi kenaikannya",
-      "url": "https://investinglive.com/commodities/gold-remains-stuck-in-a-tight-range-as-the-very-thing-supporting-prices-also-caps-the-upside/",
-      "summary": "Gold has been consolidating in a tight range this week as the lack of major catalysts and the proximity to the Christmas period contributed to the rangebound price action. Not even a very weak US PMI report managed to trigger a meaningful reaction, despite the data clearly pointing to a deterioratio",
-      "published": "18 Dec 2026 15:58 WIB",
-      "sentiment": "Bearish",
-      "score": -0.879,
-      "emoji": "🔴",
-      "impact": "medium"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Opsi FX kedaluwarsa pada 18 Desember pukul 10 pagi di New York",
-      "url": "https://investinglive.com/orders/fx-option-expiries-for-18-december-10am-new-york-cut/",
-      "summary": "There are quite a number of key expiry levels to take note of on the day, as highlighted in bold below. The first ones are for EUR/USD and they are layered mostly from 1.0725 through to 1.0765 (totalling €11.9 billion), with the spot price sitting just in between that at the moment. The most notable",
-      "published": "18 Dec 2026 13:22 WIB",
-      "sentiment": "Bullish",
-      "score": 0.41,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "ForexLive",
-      "title": "Inilah mengapa BOJ mungkin tidak memiliki kesabaran dalam menaikkan suku bunga tahun depan",
-      "url": "https://investinglive.com/central-banks/here-s-why-the-boj-might-not-have-the-luxury-of-patience-on-rate-hikes-next-year/",
-      "summary": "While the headlines from the BOJ policy decision today might focus on the fact that interest rates are back to its highest level since 1995, I reckon there's a warning from the vote split that is worth noting as we look to next year. And if the central bank really wants to step up its tightening pac",
-      "published": "18 Dec 2026 13:02 WIB",
-      "sentiment": "Bullish",
-      "score": 0.309,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "FXStreet",
-      "title": "Rupee India kembali turun karena harga minyak pulih dengan kuat - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQnZvTDFuajc2Szk2QUtLanBJVHdyVHZHZklFdXVFcWQ0M1pVMmJqZVRHMGxCUVN3OFlqTXh4QWVyT2NyR19hTVRuRnlQeWM5RWNsM19YeDZYR0tzd19DRE1xR3FJcGNiRndGZjlQZEpzQzk3RXo5MGZmSERRM2E0WnZNUkhicjc4dmo5YWY2UXNTZXVKVEs2UGttOHhZVGdJdFpV?oc=5",
-      "summary": "Indian Rupee falls back as oil prices recover strongly FXStreet",
-      "published": "17 Dec 2026 18:46 WIB",
-      "sentiment": "Bullish",
-      "score": 0.494,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Investing.com Forex",
-      "title": "Wall Street bervariasi setelah pembukaan karena Micron turun; opsi rekaman kedaluwarsa dalam fokus",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
-      "summary": "",
-      "published": "18 Dec 2026 21:35 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Gas Alam AS Turun karena Pandangan Nasional yang Hangat dan Surplus Penyimpanan",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-natural-gas-dips-on-warm-outlooks-nationwide-storage-surplus",
-      "summary": "US natural gas futures declined slightly after forecasts shifted to show significantly warmer weather across the US through the end of the month and the first weeks of January.",
-      "published": "18 Dec 2026 21:42 WIB",
-      "sentiment": "Bullish",
-      "score": 0.636,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Pembangunan Nuklir Melambat karena Proyek Tertunda, Kata BNEF",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-18/nuclear-buildout-to-slow-as-projects-face-delays-bnef-says",
-      "summary": "Global demand for nuclear power is rising, but construction is slowing slightly as projects face delays, according to BloombergNEF.",
-      "published": "18 Dec 2026 21:00 WIB",
-      "sentiment": "Bearish",
-      "score": -0.064,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Berita dan Analisis Pasar Minyak Terbaru 18 Desember",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
-      "summary": "Oil held its biggest two-day gain in more than three months, as traders weighed resilient Gulf flows against attacks in the Middle East amid thin liquidity.",
-      "published": "18 Dec 2026 06:01 WIB",
-      "sentiment": "Bullish",
-      "score": 0.128,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Bloomberg Markets",
-      "title": "Konsumen Berburu Barang Tawar Sebelum Natal",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-18/consumers-hunt-bargains-before-christmas-video",
-      "summary": "Consumer confidence remains weak but retail spending is up with discounts boosting retail sales. But higher interest rates and taxes could be on the horizon. Bloomberg's Morwenna Coniam speaks with Anna Edwards, Tom Mackenzie and Valerie Tytel on Bloomberg's \"The Opening Trade.\" (Source: Bloomberg)",
-      "published": "18 Dec 2026 19:29 WIB",
-      "sentiment": "Bullish",
-      "score": 0.727,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
       "source": "Google News Forex",
       "title": "Bank Sentral Eropa menaikkan suku bunga sebesar seperempat poin untuk menahan inflasi yang meningkat akibat perang Iran - The Tribune-Democrat",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQandaQm05VDhGNHZiMmFJWnhfOURjV01VWWpqN2FzOFFHbnFBLVlvNXVPY3MxU1Jjajk2dVdCbHE3aDBpMDB3MVd2WnNmZ3ZWaTJMcmtCX21leVY2T1BUa1ZEbEdjTkhxbU00LUpMNFl5Y2FIQjNUaDgzbFdORG5BdHJCa2VOcTNJb3dWbTMtREtrSWZtMnFaZTlfYzJlUU9FZTdtYzhwZk5lNEkzSDRrbUN3cWtTNWY2RkhsV0JORGRfclBmeFVzeGZKM1dDNFQwdF90djJmRV9RUTNRZU85b2dod1ZKOFNtejNMalNCbEh4VEkxaVF3bnhfSHJ1ZVU3UWxGTGY4REdBTklMSDB2RTR2VQ?oc=5",
       "summary": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war The Tribune-Democrat",
       "published": "17 Dec 2026 21:35 WIB",
       "sentiment": "Bearish",
-      "score": -0.912,
+      "score": -0.679,
       "emoji": "🔴",
       "impact": "high"
     },
@@ -193,9 +88,20 @@
       "summary": "European Central Bank raises rates again amid crippling inflation from Iran war New York Post",
       "published": "17 Dec 2026 22:26 WIB",
       "sentiment": "Bearish",
-      "score": -0.832,
+      "score": -0.599,
       "emoji": "🔴",
       "impact": "high"
+    },
+    {
+      "source": "Google News Geopolitik",
+      "title": "Serah Terima Pasar Ekuitas Eropa Lebih banyak keraguan terhadap cuitan tarif Trump - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSkF5dWFOUGJqSE0wdFgxeG1ZZF9INV90Y0l0bVdkWWw2aDJjeVpBbDlRWUVjSWladHE3MnlJQ01BdGVDY0pCbUR4ZzZxZHI2YXJDNlpidkZldnFBZFExRHMwbG1RRk9OZDUwT0poWEV5NmhpWlk1UTJwcDFXMFFDdmNwSDRid2R2ckZLSFpzaUN4YkVTOVZnbGV2WDFNZkNfbXREWnZxSUtoa0tBOXBhOFZYem5yUQ?oc=5",
+      "summary": "European Equity Market Handover More trepidation on Trump tariff tweets Forex.com",
+      "published": "18 Dec 2026 23:01 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "medium"
     },
     {
       "source": "Google News Geopolitik",
@@ -204,7 +110,7 @@
       "summary": "EUR USD may retest highs amid ECB US jobs tariff disputes FOREX.com",
       "published": "17 Dec 2026 20:39 WIB",
       "sentiment": "Bearish",
-      "score": -0.494,
+      "score": -0.273,
       "emoji": "🔴",
       "impact": "medium"
     },
@@ -215,31 +121,31 @@
       "summary": "Gold seems vulnerable below $3,700 as Fed hike bets and geopolitical risks favor USD bulls FXStreet",
       "published": "18 Dec 2026 14:59 WIB",
       "sentiment": "Bearish",
-      "score": -0.233,
+      "score": -0.157,
       "emoji": "🔴",
-      "impact": "medium"
-    },
-    {
-      "source": "Google News Geopolitik",
-      "title": "Bagaimana Dampak Pemilu AS 2020 terhadap Emas - FOREX.com",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMTlXM1BnSkZyZVZNai01ei1ESWNNaENOakxBNGhINUtxME5FZGdpYTV6bi15OXBIS3FES3BsejFDVkxRbEhsRE9EN1M2Yk1fWFBsYmE0M2ZCTC15SWdOTHZNY3B0R0dDdk5VWVdDSXhMREVrSlV2VFBGNDdpU040MUIyVjJUN1lCMkd2WDVZcnkwUQ?oc=5",
-      "summary": "How Will the 2020 US Election Impact Gold FOREX.com",
-      "published": "17 Dec 2026 11:25 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
       "impact": "medium"
     },
     {
       "source": "BBC World",
-      "title": "Delapan orang tewas ketika banjir melanda kota utama Tanzania",
-      "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "published": "18 Dec 2026 19:34 WIB",
+      "title": "'Semangat baru saja keluar dari tubuhku' - Detail Rihanna merangkak di lantai saat tembakan menghantam rumah LA dalam kesaksian baru",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "published": "19 Dec 2026 06:55 WIB",
       "sentiment": "Bearish",
-      "score": -0.878,
+      "score": -0.42,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "medium"
+    },
+    {
+      "source": "BBC World",
+      "title": "Pasukan penjaga perdamaian PBB akan menghentikan penarikan dari Lebanon secara bertahap pada tahun depan",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
+      "published": "19 Dec 2026 02:57 WIB",
+      "sentiment": "Bullish",
+      "score": 0.811,
+      "emoji": "🟢",
+      "impact": "low"
     },
     {
       "source": "BBC World",
@@ -276,65 +182,131 @@
     },
     {
       "source": "BBC Top Stories",
-      "title": "Trump mengatakan dia 'tidak menyembunyikan apa pun' setelah Kongres membatalkan veto yang diajukan Epstein",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-      "summary": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "published": "18 Dec 2026 17:44 WIB",
+      "title": "Pemerintah mempublikasikan data mengenai keyakinan warga negara asing setelah adanya tantangan hukum",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
+      "published": "19 Dec 2026 02:55 WIB",
       "sentiment": "Bearish",
-      "score": -0.977,
+      "score": -0.637,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Drone menghantam tiga kapal di lepas pantai Rumania, menyebabkan satu kapten hilang",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
+      "summary": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "published": "19 Dec 2026 06:24 WIB",
+      "sentiment": "Bearish",
+      "score": -0.785,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Sampah menumpuk di Beirut di tengah protes Hizbullah",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/garbage-piles-up-in-beirut-amid-hezbollah-protests?traffic_source=rss",
-      "summary": "Political tensions between Hezbollah and the Lebanese government have triggered a garbage crisis in Beirut.",
-      "published": "18 Dec 2026 21:22 WIB",
+      "title": "PDB Kuba anjlok, AS menjatuhkan sanksi baru: Apa yang kita ketahui",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
+      "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
+      "published": "19 Dec 2026 05:43 WIB",
       "sentiment": "Bearish",
-      "score": -0.987,
+      "score": -0.208,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Pemerintah AS akan memperluas pengembalian tarif Trump kepada importir kecil",
+      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+      "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
+      "published": "19 Dec 2026 05:14 WIB",
+      "sentiment": "Bearish",
+      "score": -0.34,
+      "emoji": "🔴",
+      "impact": "medium"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Luigi Mangione dijatuhi hukuman lebih dari 35 tahun setelah pembunuhan eksekutif kesehatan",
+      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
+      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
+      "published": "19 Dec 2026 04:38 WIB",
+      "sentiment": "Bearish",
+      "score": -0.928,
+      "emoji": "🔴",
+      "impact": "high"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "‘Kami adalah satu’: Ratusan orang berkumpul di NYC untuk berduka atas imigran Tiongkok Jacky Liang",
+      "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
+      "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
+      "published": "19 Dec 2026 04:29 WIB",
+      "sentiment": "Bearish",
+      "score": -0.823,
       "emoji": "🔴",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Mengapa Iran menuntut kompensasi dari lima negara Arab atas perang Iran",
-      "url": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
-      "summary": "Tehran has also warned it will act against any country supporting the US naval blockade of its ports.",
-      "published": "18 Dec 2026 20:38 WIB",
+      "title": "Kebutuhan bantuan meningkat di Chad ketika puluhan ribu orang melarikan diri dari konflik Sudan: PBB",
+      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
+      "summary": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
+      "published": "19 Dec 2026 03:47 WIB",
       "sentiment": "Bearish",
-      "score": -0.612,
+      "score": -1.0,
       "emoji": "🔴",
       "impact": "high"
     },
     {
       "source": "Al Jazeera",
-      "title": "Putin membela perang. Beberapa hari kemudian, Ukraina menabrak jembatan Krimea yang berharga",
-      "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-      "summary": "Meanwhile, Russian troops appear to be failing to gain territory and losing forward positions.",
-      "published": "18 Dec 2026 19:30 WIB",
-      "sentiment": "Bearish",
-      "score": -0.459,
-      "emoji": "🔴",
-      "impact": "high"
+      "title": "Eisenkot: Pasukan Israel akan tetap di Gaza, bersumpah untuk ‘membongkar’ Hamas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+      "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+      "published": "19 Dec 2026 03:06 WIB",
+      "sentiment": "Netral",
+      "score": 0.0,
+      "emoji": "⚪",
+      "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Bayi perempuan berusia satu bulan meninggal karena kedinginan di Gaza di tengah blokade Israel yang sedang berlangsung",
-      "url": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-      "summary": "Raja Abu Hatab is third infant in Gaza to die from extreme cold this winter, as officials warn figure is likely to rise.",
-      "published": "18 Dec 2026 19:17 WIB",
+      "title": "Lebanon dengan hati-hati menyambut baik resolusi PBB mengenai penarikan pasukan penjaga perdamaian secara bertahap",
+      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
+      "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
+      "published": "19 Dec 2026 03:06 WIB",
+      "sentiment": "Bullish",
+      "score": 0.979,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Mauritius menyetujui 'peta jalan' dengan Inggris mengenai kepulauan Chagos: PM",
+      "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
+      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
+      "published": "19 Dec 2026 01:50 WIB",
+      "sentiment": "Bullish",
+      "score": 0.08,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Para pengunjuk rasa berkumpul di luar Kedutaan Besar Israel di Kathmandu",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
+      "summary": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
+      "published": "19 Dec 2026 01:46 WIB",
       "sentiment": "Bearish",
-      "score": -0.729,
+      "score": -0.752,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "low"
     },
     {
       "source": "MarketWatch",
       "title": "‘Hal ini membuat saya tetap terjaga di malam hari’: Bisakah agen AI jahat mengosongkan rekening bank dan tabungan hidup saya?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
       "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-      "published": "18 Dec 2026 21:04 WIB",
+      "published": "19 Dec 2026 06:32 WIB",
       "sentiment": "Bearish",
       "score": -0.666,
       "emoji": "🔴",
@@ -342,13 +314,35 @@
     },
     {
       "source": "MarketWatch",
-      "title": "Untuk pertama kalinya sejak tahun 1930-an, lebih banyak orang yang meninggalkan AS dibandingkan pindah ke sini. Inilah artinya bagi Jaminan Sosial.",
-      "url": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-      "summary": "Census data flash a warning sign for an aging America",
-      "published": "18 Dec 2026 20:33 WIB",
-      "sentiment": "Bearish",
-      "score": -0.08,
-      "emoji": "🔴",
+      "title": "Mengapa saham keamanan siber merupakan ‘perdagangan kontra-AI’ yang dirancang untuk menang di hampir semua skenario, menurut BofA",
+      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
+      "published": "19 Dec 2026 05:01 WIB",
+      "sentiment": "Bullish",
+      "score": 0.671,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Stok ganja merosot setelah hakim merekomendasikan agar penjadwalan ulang ganja rekreasional tidak dilakukan",
+      "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
+      "published": "19 Dec 2026 04:37 WIB",
+      "sentiment": "Bullish",
+      "score": 0.306,
+      "emoji": "🟢",
+      "impact": "low"
+    },
+    {
+      "source": "MarketWatch",
+      "title": "Surat wasiat Warren Buffett penuh dengan informasi — tetapi apakah terlalu banyak informasi?",
+      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
+      "published": "19 Dec 2026 01:37 WIB",
+      "sentiment": "Bullish",
+      "score": 0.754,
+      "emoji": "🟢",
       "impact": "high"
     },
     {
@@ -364,57 +358,13 @@
     },
     {
       "source": "CNBC World",
-      "title": "Minyak Brent bertahan mendekati $90 karena serangan kapal tanker Iran menyebar ke luar Selat Hormuz",
-      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.",
-      "published": "18 Dec 2026 21:05 WIB",
+      "title": "Gugatan tersebut berupaya untuk membatalkan perubahan nama Trump dari Danau Ontario menjadi 'Danau Amerika'",
+      "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "published": "19 Dec 2026 04:47 WIB",
       "sentiment": "Bearish",
-      "score": -0.62,
+      "score": -0.925,
       "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "CNBC World",
-      "title": "'Itu tidak baik': Enam pendapat dari Howard Lutnick yang diajukan pembelaan di hadapan panel Senat",
-      "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
-      "summary": "Commerce Secretary Howard Lutnick testified before the Senate banking committee on Thursday as part of Congress' investigation into the Nvidia scandal.",
-      "published": "18 Dec 2026 04:15 WIB",
-      "sentiment": "Bearish",
-      "score": -0.656,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Kesepakatan perdagangan besar yang dilakukan Modi dapat mengubah India menjadi kekuatan ekspor senilai $2 triliun",
-      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-      "summary": "New Delhi has been aggressively working to pivot the Indian economy toward exports, diversifying it from domestic consumption-led growth.",
-      "published": "17 Dec 2026 15:56 WIB",
-      "sentiment": "Bullish",
-      "score": 0.157,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "Opsi Nvidia melakukan sesuatu yang menarik selama kesaksian Lutnick",
-      "url": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-      "summary": "Traders' response to Commerce Secretary Howard Lutnick's testimony to congress could not be more different than during Nvidia CEO Jensen Huang's two weeks ago, judging by options flows around Nvidia",
-      "published": "18 Dec 2026 02:19 WIB",
-      "sentiment": "Bullish",
-      "score": 0.322,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC World",
-      "title": "ExxonMobil berinvestasi $14,5 miliar di Papua Nugini seiring negara tersebut mengincar pasar energi Asia",
-      "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
-      "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-      "published": "18 Dec 2026 09:24 WIB",
-      "sentiment": "Bullish",
-      "score": 0.193,
-      "emoji": "🟢",
       "impact": "high"
     }
   ]
