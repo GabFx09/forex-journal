@@ -1,50 +1,56 @@
 {
-  "generated": "19 Dec 2026 07:01 WIB",
+  "generated": "19 Dec 2026 22:02 WIB",
   "risk_level": "TINGGI",
   "risk_color": "#ef4444",
   "risk_emoji": "🔴",
   "pairs_affected": [
     {
-      "pair": "XAU/USD",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.387,
-      "count": 11
-    },
-    {
-      "pair": "USD/CHF",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.524,
-      "count": 10
-    },
-    {
       "pair": "USD/JPY",
       "direction": "Tekanan Turun ▼",
-      "score": -0.524,
-      "count": 10
+      "score": -0.637,
+      "count": 4
     },
     {
-      "pair": "EUR/USD",
-      "direction": "Tekanan Naik ▲",
-      "score": 0.069,
-      "count": 7
+      "pair": "XAU/USD",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.637,
+      "count": 4
     },
     {
       "pair": "AUD/USD",
       "direction": "Tekanan Turun ▼",
-      "score": -0.202,
-      "count": 6
+      "score": -0.077,
+      "count": 4
+    },
+    {
+      "pair": "EUR/USD",
+      "direction": "Netral →",
+      "score": 0.029,
+      "count": 4
     },
     {
       "pair": "USD/CNY",
-      "direction": "Tekanan Turun ▼",
-      "score": -0.202,
-      "count": 6
+      "direction": "Netral →",
+      "score": -0.009,
+      "count": 3
     },
     {
-      "pair": "USD/RUB",
+      "pair": "EUR",
       "direction": "Tekanan Turun ▼",
-      "score": -0.208,
-      "count": 1
+      "score": -0.515,
+      "count": 3
+    },
+    {
+      "pair": "USD",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.515,
+      "count": 3
+    },
+    {
+      "pair": "USD/CHF",
+      "direction": "Tekanan Turun ▼",
+      "score": -0.795,
+      "count": 2
     }
   ],
   "items": [
@@ -71,26 +77,37 @@
       "impact": "medium"
     },
     {
-      "source": "Google News Forex",
-      "title": "Bank Sentral Eropa menaikkan suku bunga sebesar seperempat poin untuk menahan inflasi yang meningkat akibat perang Iran - The Tribune-Democrat",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQandaQm05VDhGNHZiMmFJWnhfOURjV01VWWpqN2FzOFFHbnFBLVlvNXVPY3MxU1Jjajk2dVdCbHE3aDBpMDB3MVd2WnNmZ3ZWaTJMcmtCX21leVY2T1BUa1ZEbEdjTkhxbU00LUpMNFl5Y2FIQjNUaDgzbFdORG5BdHJCa2VOcTNJb3dWbTMtREtrSWZtMnFaZTlfYzJlUU9FZTdtYzhwZk5lNEkzSDRrbUN3cWtTNWY2RkhsV0JORGRfclBmeFVzeGZKM1dDNFQwdF90djJmRV9RUTNRZU85b2dod1ZKOFNtejNMalNCbEh4VEkxaVF3bnhfSHJ1ZVU3UWxGTGY4REdBTklMSDB2RTR2VQ?oc=5",
-      "summary": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war The Tribune-Democrat",
-      "published": "17 Dec 2026 21:35 WIB",
+      "source": "Bloomberg Markets",
+      "title": "Bisakah Trump Mempertahankan Keterlibatannya pada Xi?",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+      "summary": "The G20 meetings in Miami offered a fresh look at the strains running through America’s relationships with traditional allies. Former Canadian Foreign Minister Chrystia Freeland and Centerview Partners Senior Counselor Richard Haass argue that questions over Ukraine, China, tariffs and defense are i",
+      "published": "19 Dec 2026 20:03 WIB",
       "sentiment": "Bearish",
-      "score": -0.679,
+      "score": -0.282,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "medium"
     },
     {
-      "source": "Google News Forex",
-      "title": "Bank Sentral Eropa kembali menaikkan suku bunga di tengah melemahnya inflasi akibat perang Iran - New York Post",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGl2LWc2UlhXRVNtVzFEbE1wajM3ZFV6RHhiaUJrb050QUt5d1hqc25peFFzTUxQdU95MGpCTEdrRV9XcWpGMFRmTGpiU19hR2lLdnJFbjBsemVoOGFXM0U0QWxtaU44bFlfeGhHTFlVSGpvQTBCcVlmN0tZekJJZVVJZ0ZsWU5SNzJTcmJzUG8yNVdvOTFrY2xRaHVEUzRNT0VZU01hTkdTUXhlcXlHeVZpQWk0bjRfZnp2TkRB?oc=5",
-      "summary": "European Central Bank raises rates again amid crippling inflation from Iran war New York Post",
-      "published": "17 Dec 2026 22:26 WIB",
+      "source": "Bloomberg Markets",
+      "title": "IMF Meningkatkan Program Pinjaman Kongo sebesar $530 Juta untuk Melawan Ebola",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-19/imf-boosts-congo-loan-programs-by-530-million-to-fight-ebola",
+      "summary": "The International Monetary Fund increased funding available to the Democratic Republic of Congo by around $530 million, bringing its two lending programs to more than $3 billion as the nation battles an Ebola outbreak and an armed conflict in its mineral-rich east.",
+      "published": "19 Dec 2026 17:57 WIB",
       "sentiment": "Bearish",
-      "score": -0.599,
+      "score": -0.501,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "low"
+    },
+    {
+      "source": "Bloomberg Markets",
+      "title": "Pekan Wall Street | Membuat Kota Menjadi Investasi, Teh Susu Mendunia, Tahun Peninjauan AI",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
+      "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does America’s milk tea boom tell us about China’s consumer economy. Later, after anoth",
+      "published": "19 Dec 2026 07:12 WIB",
+      "sentiment": "Bearish",
+      "score": -0.762,
+      "emoji": "🔴",
+      "impact": "low"
     },
     {
       "source": "Google News Geopolitik",
@@ -101,17 +118,6 @@
       "sentiment": "Netral",
       "score": 0.0,
       "emoji": "⚪",
-      "impact": "medium"
-    },
-    {
-      "source": "Google News Geopolitik",
-      "title": "EUR USD mungkin menguji kembali level tertinggi di tengah perselisihan tarif pekerjaan ECB AS - FOREX.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcnVPS3ljQ181Z3V3Q0pjb3p3d19CUVpwaEt2UVI5V1lLV1Itbkhlc1VBcXQtTjJrZEZ0dXkyTzVQTHpVTktJaC1Zb0NOSTdLQ3ByazNwZ2Zaako4NTZxYS1FRnFnZHlLSFZuM2dsclNEUnVkMzgwdnBBMkQ2NlBOTGtZV2ZZUkdhUElid0stbkJYWDZJbVNscVdPNmRjTWVHdDlB?oc=5",
-      "summary": "EUR USD may retest highs amid ECB US jobs tariff disputes FOREX.com",
-      "published": "17 Dec 2026 20:39 WIB",
-      "sentiment": "Bearish",
-      "score": -0.273,
-      "emoji": "🔴",
       "impact": "medium"
     },
     {
@@ -127,10 +133,32 @@
     },
     {
       "source": "BBC World",
+      "title": "Rumania menuduh Rusia menyerang tiga kapal kargo di perairan negara NATO",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "published": "19 Dec 2026 21:58 WIB",
+      "sentiment": "Bearish",
+      "score": -0.758,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
+      "title": "AS mengatakan ribuan pengungsi Somalia bisa dideportasi",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "published": "19 Dec 2026 14:27 WIB",
+      "sentiment": "Bearish",
+      "score": -0.844,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "BBC World",
       "title": "'Semangat baru saja keluar dari tubuhku' - Detail Rihanna merangkak di lantai saat tembakan menghantam rumah LA dalam kesaksian baru",
       "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The newly unsealed court testimony also details the suspect's alleged motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "published": "19 Dec 2026 06:55 WIB",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "published": "19 Dec 2026 07:33 WIB",
       "sentiment": "Bearish",
       "score": -0.42,
       "emoji": "🔴",
@@ -148,156 +176,46 @@
       "impact": "low"
     },
     {
-      "source": "BBC World",
-      "title": "Tonton: Mengapa pertumbuhan populasi AS berada pada tingkat terendah dalam sejarah?",
-      "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
-      "published": "18 Dec 2026 05:41 WIB",
-      "sentiment": "Bearish",
-      "score": -0.306,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "BBC Business",
-      "title": "Lutnick menghadapi seruan untuk mundur karena ia menolak tuduhan atas penyelundupan chip Nvidia dalam sidang yang berapi-api",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "published": "18 Dec 2026 06:22 WIB",
-      "sentiment": "Bearish",
-      "score": -0.942,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "BBC Business",
-      "title": "Anggota parlemen AS memilih untuk melarang penjualan kendaraan Tiongkok hingga tahun 2042",
-      "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "published": "17 Dec 2026 23:30 WIB",
-      "sentiment": "Bearish",
-      "score": -0.572,
-      "emoji": "🔴",
-      "impact": "medium"
-    },
-    {
       "source": "BBC Top Stories",
-      "title": "Pemerintah mempublikasikan data mengenai keyakinan warga negara asing setelah adanya tantangan hukum",
-      "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
-      "published": "19 Dec 2026 02:55 WIB",
-      "sentiment": "Bearish",
-      "score": -0.637,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Drone menghantam tiga kapal di lepas pantai Rumania, menyebabkan satu kapten hilang",
-      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss",
-      "summary": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
-      "published": "19 Dec 2026 06:24 WIB",
-      "sentiment": "Bearish",
-      "score": -0.785,
-      "emoji": "🔴",
+      "title": "Anda mencintai pasangan Anda, tetapi keluarga siapa yang menyambut Anda saat Natal?",
+      "url": "https://www.bbc.co.uk/news/articles/c65y112nrr1vo?at_medium=RSS&at_campaign=rss",
+      "summary": "From alternating between families to going separate ways - couples tell us how they're spending it.",
+      "published": "19 Dec 2026 08:09 WIB",
+      "sentiment": "Bullish",
+      "score": 0.382,
+      "emoji": "🟢",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "PDB Kuba anjlok, AS menjatuhkan sanksi baru: Apa yang kita ketahui",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss",
-      "summary": "The US announced new sanctions targeting financial services, manufacturing and energy sectors in Cuba.",
-      "published": "19 Dec 2026 05:43 WIB",
-      "sentiment": "Bearish",
-      "score": -0.208,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Pemerintah AS akan memperluas pengembalian tarif Trump kepada importir kecil",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
-      "summary": "Small importers previously excluded from the government's electronic tariff refund system will now be given access.",
-      "published": "19 Dec 2026 05:14 WIB",
-      "sentiment": "Bearish",
-      "score": -0.34,
-      "emoji": "🔴",
-      "impact": "medium"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Luigi Mangione dijatuhi hukuman lebih dari 35 tahun setelah pembunuhan eksekutif kesehatan",
-      "url": "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss",
-      "summary": "The case has fuelled a broader debate over public anger towards the US healthcare industry.",
-      "published": "19 Dec 2026 04:38 WIB",
-      "sentiment": "Bearish",
-      "score": -0.928,
-      "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "‘Kami adalah satu’: Ratusan orang berkumpul di NYC untuk berduka atas imigran Tiongkok Jacky Liang",
-      "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss",
-      "summary": "Liang’s family and New York officials, including Mamdani, honoured the chef who died after a subway attack in November.",
-      "published": "19 Dec 2026 04:29 WIB",
-      "sentiment": "Bearish",
-      "score": -0.823,
-      "emoji": "🔴",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Kebutuhan bantuan meningkat di Chad ketika puluhan ribu orang melarikan diri dari konflik Sudan: PBB",
-      "url": "https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss",
-      "summary": "Chad on 'the front line of the world's largest displacement crisis', UN Refugee Agency official warns.",
-      "published": "19 Dec 2026 03:47 WIB",
+      "title": "Rusia membunuh satu orang, melukai tiga orang dalam serangan di Zaporizhzhia, Ukraina",
+      "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss",
+      "summary": "Ukrainian drone attacks overnight injured several people in Russia's Rostov region and damaged power lines.",
+      "published": "19 Dec 2026 20:21 WIB",
       "sentiment": "Bearish",
       "score": -1.0,
       "emoji": "🔴",
-      "impact": "high"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Eisenkot: Pasukan Israel akan tetap di Gaza, bersumpah untuk ‘membongkar’ Hamas",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
-      "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
-      "published": "19 Dec 2026 03:06 WIB",
-      "sentiment": "Netral",
-      "score": 0.0,
-      "emoji": "⚪",
       "impact": "low"
     },
     {
       "source": "Al Jazeera",
-      "title": "Lebanon dengan hati-hati menyambut baik resolusi PBB mengenai penarikan pasukan penjaga perdamaian secara bertahap",
-      "url": "https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss",
-      "summary": "PM says deal will help avert a security vacuum, but rues lack of permanent ceasefire agreement from Israel.",
-      "published": "19 Dec 2026 03:06 WIB",
-      "sentiment": "Bullish",
-      "score": 0.979,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Mauritius menyetujui 'peta jalan' dengan Inggris mengenai kepulauan Chagos: PM",
-      "url": "https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss",
-      "summary": "US opposition stalled a deal for UK to return the islands to Mauritius and lease back military base.",
-      "published": "19 Dec 2026 01:50 WIB",
-      "sentiment": "Bullish",
-      "score": 0.08,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "Al Jazeera",
-      "title": "Para pengunjuk rasa berkumpul di luar Kedutaan Besar Israel di Kathmandu",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss",
-      "summary": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-      "published": "19 Dec 2026 01:46 WIB",
+      "title": "48 tahun UNIFIL di Lebanon: Sejarah misi PBB yang paling mematikan",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/unifils-48-years-in-lebanon-a-history-of-the-uns-deadliest-mission?traffic_source=rss",
+      "summary": "UNIFIL is set to withdraw from Lebanon after 48 years. Al Jazeera revisits some of the deadliest attacks on its force.",
+      "published": "19 Dec 2026 18:20 WIB",
       "sentiment": "Bearish",
-      "score": -0.752,
+      "score": -0.6,
+      "emoji": "🔴",
+      "impact": "low"
+    },
+    {
+      "source": "Al Jazeera",
+      "title": "Berapa skala ‘operasi’ Israel di Tepi Barat yang diduduki?",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/what-is-the-scale-of-israels-operation-in-the-occupied-west-bank?traffic_source=rss",
+      "summary": "Israel has launched a major military operation across the occupied West Bank, citing alleged ‘security threats'.",
+      "published": "19 Dec 2026 18:08 WIB",
+      "sentiment": "Bearish",
+      "score": -0.318,
       "emoji": "🔴",
       "impact": "low"
     },
@@ -305,56 +223,23 @@
       "source": "MarketWatch",
       "title": "‘Hal ini membuat saya tetap terjaga di malam hari’: Bisakah agen AI jahat mengosongkan rekening bank dan tabungan hidup saya?",
       "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "summary": "“I’m referring to banks and other institutions being cyber attacked, not me being scammed personally.”",
-      "published": "19 Dec 2026 06:32 WIB",
+      "summary": "“I’m referring to banks and other institutions being cyber attacked.”",
+      "published": "19 Dec 2026 21:30 WIB",
       "sentiment": "Bearish",
-      "score": -0.666,
+      "score": -0.282,
       "emoji": "🔴",
       "impact": "low"
     },
     {
-      "source": "MarketWatch",
-      "title": "Mengapa saham keamanan siber merupakan ‘perdagangan kontra-AI’ yang dirancang untuk menang di hampir semua skenario, menurut BofA",
-      "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-      "summary": "“Demand holds whether AI spending accelerates, flattens or slows, because capable models stay in the hands of attackers,” an analyst says.",
-      "published": "19 Dec 2026 05:01 WIB",
-      "sentiment": "Bullish",
-      "score": 0.671,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Stok ganja merosot setelah hakim merekomendasikan agar penjadwalan ulang ganja rekreasional tidak dilakukan",
-      "url": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-      "summary": "One cannabis ETF finished down by 25% on Friday following the DEA judge’s recommendation.",
-      "published": "19 Dec 2026 04:37 WIB",
-      "sentiment": "Bullish",
-      "score": 0.306,
-      "emoji": "🟢",
-      "impact": "low"
-    },
-    {
-      "source": "MarketWatch",
-      "title": "Surat wasiat Warren Buffett penuh dengan informasi — tetapi apakah terlalu banyak informasi?",
-      "url": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-      "summary": "When you’re planning for yourself, you might choose a trust instead to protect your heirs.",
-      "published": "19 Dec 2026 01:37 WIB",
-      "sentiment": "Bullish",
-      "score": 0.754,
-      "emoji": "🟢",
-      "impact": "high"
-    },
-    {
-      "source": "CNBC Economy",
-      "title": "'Dunesday' mempertemukan Disney melawan Warner Bros. pada akhir pekan pembukaan Hollywood yang sangat dinantikan",
-      "url": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
-      "summary": "\"Avengers: Doomsday,\" from Disney and Marvel, and \"Dune: Part Three\" from Warner Bros. both debut in theaters on Friday.",
-      "published": "18 Dec 2026 02:03 WIB",
+      "source": "CNBC World",
+      "title": "Negara-negara berlomba membangun reaktor nuklir kecil. Mereka tidak sepakat mengenai siapa yang harus membayar",
+      "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
+      "published": "19 Dec 2026 13:00 WIB",
       "sentiment": "Bearish",
-      "score": -0.25,
+      "score": -0.459,
       "emoji": "🔴",
-      "impact": "high"
+      "impact": "low"
     },
     {
       "source": "CNBC World",
